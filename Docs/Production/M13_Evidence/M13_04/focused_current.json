@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "duration": 1.28,
+  "summary": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.PageCounts_FollowPhysicalSlotAllocation(Manual,2)",
+      "Status": "Passed",
+      "Duration": 0.0116448,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.PageCounts_FollowPhysicalSlotAllocation(Auto,1)",
+      "Status": "Passed",
+      "Duration": 7.03E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.PageCounts_FollowPhysicalSlotAllocation(Quick,1)",
+      "Status": "Passed",
+      "Duration": 4.02E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.SlotPrefab_ContainsIndependentSelectedAndFocusVisuals",
+      "Status": "Passed",
+      "Duration": 0.0139332,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.SlotThumbnail_UsesAspectPreservingFitter",
+      "Status": "Passed",
+      "Duration": 0.0010836,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.Confirmation_DisablesParentAndRestoresItOnCancel",
+      "Status": "Passed",
+      "Duration": 0.2101579,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.CorruptedAndUnsupportedManualSlots_AreNotOverwritten",
+      "Status": "Passed",
+      "Duration": 0.1374495,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.SelectAutoInSaveMode_CannotExecuteOrCreateSlot",
+      "Status": "Passed",
+      "Duration": 0.1119039,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.SelectEmptyManual_DoesNotWrite_AndPageChangeClearsSelection",
+      "Status": "Passed",
+      "Duration": 0.1099063,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.ThumbnailSuppression_RestoresModalVisibilityAndInput",
+      "Status": "Passed",
+      "Duration": 0.1158627,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.TitleLoad_CannotSwitchToSave",
+      "Status": "Passed",
+      "Duration": 0.1192337,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

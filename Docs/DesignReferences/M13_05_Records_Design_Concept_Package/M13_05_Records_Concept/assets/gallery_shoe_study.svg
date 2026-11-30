@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+<defs><linearGradient id="bg" x1="0" y1="0" y2="1"><stop stop-color="#998474"/><stop offset="1" stop-color="#6c6156"/></linearGradient><linearGradient id="shoe" x1="0" y1="0" y2="1"><stop stop-color="#cdc8b9"/><stop offset="1" stop-color="#888f8a"/></linearGradient></defs>
+<rect width="900" height="520" fill="url(#bg)"/><path d="M0 360L900 260V520H0Z" fill="#7b6757"/><g stroke="#c1a58b" opacity=".45" stroke-width="5"><path d="M0 400L900 300"/><path d="M0 495L900 395"/><path d="M180 290L280 520"/><path d="M680 240L770 520"/></g>
+<ellipse cx="460" cy="391" rx="276" ry="60" fill="#312d2c" opacity=".3"/><path d="M228 326Q240 241 332 248L444 280Q483 309 535 330L638 341Q702 343 714 386Q697 432 599 431H252Q193 422 200 381Z" fill="url(#shoe)" stroke="#665f58" stroke-width="9"/><path d="M209 388 Q470 411 713 380" fill="none" stroke="#eee9db" stroke-width="20"/><g fill="none" stroke="#f3e5d2" stroke-width="8"><path d="M358 273L438 320"/><path d="M387 256L472 308"/><path d="M415 270L493 317"/></g><rect width="900" height="520" fill="#101b22" opacity=".11"/>
+</svg>

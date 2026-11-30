@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "duration": 0.33,
+  "summary": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.PageCounts_FollowPhysicalSlotAllocation(Manual,2)",
+      "Status": "Passed",
+      "Duration": 0.0001216,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.PageCounts_FollowPhysicalSlotAllocation(Auto,1)",
+      "Status": "Passed",
+      "Duration": 4.68E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.PageCounts_FollowPhysicalSlotAllocation(Quick,1)",
+      "Status": "Passed",
+      "Duration": 3.74E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.SlotPrefab_ContainsIndependentSelectedAndFocusVisuals",
+      "Status": "Passed",
+      "Duration": 0.0069775,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SaveLoadRedesignTests.SlotThumbnail_UsesAspectPreservingFitter",
+      "Status": "Passed",
+      "Duration": 9.51E-05,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

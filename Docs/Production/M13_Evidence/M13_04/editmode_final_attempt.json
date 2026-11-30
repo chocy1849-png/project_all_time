@@ -1,0 +1,2491 @@
+{
+  "status": "completed",
+  "duration": 47.6,
+  "summary": {
+    "total": 585,
+    "passed": 584,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.ExpandedGraph_ValidatesAndRestoresReconstructedS005SaveThroughCoordinator",
+      "Status": "Failed",
+      "Duration": 43.5333299,
+      "Message": "M10-15 integration did not reach: integration coroutine",
+      "StackTrace": "at ProjectAllTime.Tests.Editor.VNFullSnapshotTests+<WaitForM1015>d__15.MoveNext () [0x0006a] in C:\\Dev\\project_all_time\\Assets\\_Project\\Scripts\\Tests\\Editor\\VNFullSnapshotTests.cs:542\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@bd7f943e9647\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.FullComposition_UsesRealM3M4StateAndRejectsUnstableOperations",
+      "Status": "Passed",
+      "Duration": 0.0407116,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.FullLoadValidation_RejectsPresentationAndAudioBeforeRuntimeMutation",
+      "Status": "Passed",
+      "Duration": 0.0153116,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.PresentationCapture_UsesLogicalIdsAndDeterministicVisibleSlotOrder",
+      "Status": "Passed",
+      "Duration": 0.0057462,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.PresentationRestore_ClearsUnsavedStateAndNormalizesM4VisualChannels",
+      "Status": "Passed",
+      "Duration": 0.0069758,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.PresentationValidation_RejectsUnknownAndDuplicateLogicalStateBeforeRestore",
+      "Status": "Passed",
+      "Duration": 0.0041729,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.ProductionLine_ComposesV2ToDiskAndRejectsMismatchedResumeBeforeMutation",
+      "Status": "Passed",
+      "Duration": 1.001427,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.ProductionMorningSixCharacterSnapshot_RoundTripsAndLegacyFiveSlotStateRemainsCompatible(\"rope_memory\")",
+      "Status": "Passed",
+      "Duration": 0.0425316,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.ProductionMorningSixCharacterSnapshot_RoundTripsAndLegacyFiveSlotStateRemainsCompatible(\"rope\")",
+      "Status": "Passed",
+      "Duration": 0.0083611,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNFullSnapshotTests.SemanticSpeakerAliases_SharePhysicalIdentity_AndThoughtsNeverShowHiddenCharacters",
+      "Status": "Passed",
+      "Duration": 0.0053782,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.DefaultStartupApply_UsesReadOnlyAndDefaultScreenShakeWithoutWriting",
+      "Status": "Passed",
+      "Duration": 0.0029648,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.FrozenMapping_UsesOnlyExistingM6Policies",
+      "Status": "Passed",
+      "Duration": 0.0002664,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.M7PolicyMapping_DelegatesToExistingM6SkipAndDoesNotFabricateReadHistory",
+      "Status": "Passed",
+      "Duration": 0.0125361,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.PolicyChanges_DoNotToggleExistingAutoOrSkipModes",
+      "Status": "Passed",
+      "Duration": 0.0104074,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.ScreenShakeGate_TracksPersistedPreferenceWithoutConsumer",
+      "Status": "Passed",
+      "Duration": 0.0097451,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.StoredSkipUnreadEnabled_StartupMapsToAllWithoutAdditionalWrite",
+      "Status": "Passed",
+      "Duration": 0.0052333,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.UserSkipUnreadChanges_PersistOnlyThatFieldThenApplyPolicy",
+      "Status": "Passed",
+      "Duration": 0.0139079,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.WriteProtectedScreenShakeChange_LeavesGateAndFileUnchanged",
+      "Status": "Passed",
+      "Duration": 0.0027953,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.WriteProtectedSkipChange_LeavesSettingAndPolicyUnchanged",
+      "Status": "Passed",
+      "Duration": 0.0031979,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNGameplaySettingsControllerTests.WriteProtectedStartupApply_UsesEffectiveDefaultsWithoutWriting",
+      "Status": "Passed",
+      "Duration": 0.0025382,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.BeginRebind_ClosesActiveCtrlSkipHoldBeforeSuspendingRouter",
+      "Status": "Passed",
+      "Duration": 0.0224225,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.EmptyStartupSettings_RemoveStaleRuntimeOverridesWithoutWriting",
+      "Status": "Passed",
+      "Duration": 0.0116101,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.EscapeAndDuplicateCandidate_LeaveBindingsUnchangedAndDoNotRouteM6Shortcut",
+      "Status": "Passed",
+      "Duration": 0.0251161,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.FixedBindingAndDuplicatePayloads_AreRejectedAndRolledBack",
+      "Status": "Passed",
+      "Duration": 0.0161202,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.InteractiveKeyboardCapture_PersistsOverrideAndRestoresRouterAndActionState",
+      "Status": "Passed",
+      "Duration": 0.0120864,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.MalformedNestedJson_RollsBackRuntimeWithoutTouchingSettingsFile",
+      "Status": "Passed",
+      "Duration": 0.0113858,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.OfficialOverrideJsonRoundTrip_RestoresEffectivePath",
+      "Status": "Passed",
+      "Duration": 0.0105857,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.PersistenceFailure_ResetRollsRuntimeOverridesBack",
+      "Status": "Passed",
+      "Duration": 0.00876,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.ProcessorAndInteractionTampering_IsRejectedAndRolledBackForFrozenBindings",
+      "Status": "Passed",
+      "Duration": 0.0261311,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.ResetAll_RestoresDefaultsAndPersistsCanonicalEmptyString",
+      "Status": "Passed",
+      "Duration": 0.0148763,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.ServiceDispose_CleansActiveCapture",
+      "Status": "Passed",
+      "Duration": 0.0062368,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.SkipHoldCustomReset_RestoresBothCtrlsAndPreservesOtherOverride",
+      "Status": "Passed",
+      "Duration": 0.0132705,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.StableInventoryAndDefaultDisplays_UseFrozenIdsAndFixedControlsStayOutsideTargets",
+      "Status": "Passed",
+      "Duration": 0.0078199,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNInputRebindServiceTests.StartupOverrides_WithRouterEnabledActions_PreserveEnablementWithoutCallbacks",
+      "Status": "Passed",
+      "Duration": 0.0130508,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.AuthoritativeRunnerPresenter_OverridesStaleSerializedPresenter",
+      "Status": "Passed",
+      "Duration": 0.0612743,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.CallbackPrimaryAuthority_AndLoadBarrierVisualStateStillPasses",
+      "Status": "Passed",
+      "Duration": 0.0020077,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.IncompleteMatchingVisualText_IsNotFullDisplayed_UntilVisibleCountReachesCharacterCount",
+      "Status": "Passed",
+      "Duration": 0.001234,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.MatchingVisualText_AtOrAboveCharacterCount_RecordsOncePerOccurrence",
+      "Status": "Passed",
+      "Duration": 0.0012693,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.MultipleEnabledRunnerLinePresenters_RefuseFullDisplayAuthorization",
+      "Status": "Passed",
+      "Duration": 0.0028972,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.NextContentCancellation_DoesNotCreateVisualFullDisplayBacklog",
+      "Status": "Passed",
+      "Duration": 0.0013304,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.StaleOrSameFrameVisualState_CannotAuthorizeNewOccurrence",
+      "Status": "Passed",
+      "Duration": 0.0013753,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.VisualFullDisplay_DrivesAutoAndReadOnlySkipForExactYarnTextId",
+      "Status": "Passed",
+      "Duration": 0.0035391,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLocalizedEffectTests.Load_ClearsEffect_AndStaleExternalEnumeratorCannotResurrectItOrEndANewOperation",
+      "Status": "Passed",
+      "Duration": 0.0027519,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNLocalizedEffectTests.LocalDoor_Lifecycle_KeepsOrdinaryExitAndUiStable_AndBlocksSaveUntilHidden",
+      "Status": "Passed",
+      "Duration": 0.0013601,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM6WiringAuditTests.VNMain_UsesOneAuthoritativePresenterAndFinalM6Baseline",
+      "Status": "Passed",
+      "Duration": 0.5649662,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM7SettingsWiringAuditTests.Bootstrap_IsWiredOnceToAuthoritativeProductionObjects",
+      "Status": "Passed",
+      "Duration": 0.0931911,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM7SettingsWiringAuditTests.CanvasInputAndDialogue_RetainProductionBaseline",
+      "Status": "Passed",
+      "Duration": 0.094679,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM7SettingsWiringAuditTests.CategoryControls_HaveExactContractsAndNoPersistentMutationEvents",
+      "Status": "Passed",
+      "Duration": 0.092911,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM7SettingsWiringAuditTests.Controls_HaveExactlySixUniqueTargetsAndRuntimeOwnedButtons",
+      "Status": "Passed",
+      "Duration": 0.0950764,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM7SettingsWiringAuditTests.MetaProgressBootstrap_IsWiredOnceToTheAuthoritativeRuntimeComposition",
+      "Status": "Passed",
+      "Duration": 0.0897852,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM7SettingsWiringAuditTests.RealMixer_ResolvesAllGroupsAndExactExposedParameters_ReadOnly",
+      "Status": "Passed",
+      "Duration": 0.0892811,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM7SettingsWiringAuditTests.SettingsGraph_HasFiveDistinctCategoriesAndHiddenActiveModal",
+      "Status": "Passed",
+      "Duration": 0.09384,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.Composition_UsesOneRuntimeOwnerAndAllAuthoritativeReferences",
+      "Status": "Passed",
+      "Duration": 0.107263,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.DomainViews_ValidateTheirInactiveTemplatesAndScrollContracts",
+      "Status": "Passed",
+      "Duration": 0.0890595,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.ExistingSceneAuthorities_KeepTheirBaselineAndHaveNoMissingScripts",
+      "Status": "Passed",
+      "Duration": 0.0906596,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.Modal_HasFourDistinctInactiveRootsAndRuntimeOwnedControls",
+      "Status": "Passed",
+      "Duration": 0.090673,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.ProductionCatalogs_AreTheFourAuthoritativePopulatedAssetsAndValidate",
+      "Status": "Passed",
+      "Duration": 0.0899252,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.QuickControl_RetainsNineDistinctButtonsAndTheRecordsEntryPoint",
+      "Status": "Passed",
+      "Duration": 0.089079,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.Replay_IsAnInactiveOverlayWithEntirelyLocalPresentationAndControls",
+      "Status": "Passed",
+      "Duration": 0.0904999,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressChangeTests.FailedAndWriteProtectedMutations_DoNotPublishOrCommit",
+      "Status": "Passed",
+      "Duration": 0.0090324,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressChangeTests.InvalidCurrentCandidate_FailsCanonicalValidationWithoutWritingOrPublishing",
+      "Status": "Passed",
+      "Duration": 0.0008181,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressChangeTests.NewMutations_PublishImmutableCategoriesAfterCommit_AndDuplicatesOrLoadDoNotPublish",
+      "Status": "Passed",
+      "Duration": 0.0332914,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressChangeTests.ObserverException_DoesNotChangeSuccessfulMutationResultOrStopOtherObservers",
+      "Status": "Passed",
+      "Duration": 0.0054024,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.AllCategories_RoundTripAndPreserveOrdinalCaseSensitivity",
+      "Status": "Passed",
+      "Duration": 0.032727,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.AtomicFirstWriteAndReplace_LeaveNoOwnedTemporaryFiles",
+      "Status": "Passed",
+      "Duration": 0.0107771,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Defaults_AreSchemaOneEmptyAndIndependent_AndMissingLoadCreatesNothing",
+      "Status": "Passed",
+      "Duration": 0.0009979,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(\"schemaVersion\")",
+      "Status": "Passed",
+      "Duration": 0.003412,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(\"readLineIds\")",
+      "Status": "Passed",
+      "Duration": 0.0027463,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(\"unlockedCGs\")",
+      "Status": "Passed",
+      "Duration": 0.0025998,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(\"unlockedChapters\")",
+      "Status": "Passed",
+      "Duration": 0.0025921,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(\"unlockedArchiveEntries\")",
+      "Status": "Passed",
+      "Duration": 0.0025401,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(\"unlockedAchievements\")",
+      "Status": "Passed",
+      "Duration": 0.002426,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(\"completedEndings\")",
+      "Status": "Passed",
+      "Duration": 0.0023719,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.ExtraSchemaV1RootFields_AreAccepted",
+      "Status": "Passed",
+      "Duration": 0.0083115,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.FailedQuarantine_PreservesAuthoritativeFileAndBlocksWrites",
+      "Status": "Passed",
+      "Duration": 0.0028313,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.FailedWrite_CleansOnlyOwnedTempAndDoesNotCommitServiceCandidate",
+      "Status": "Passed",
+      "Duration": 0.0059896,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.FutureSchema_IsPreservedAndBlocksWrites",
+      "Status": "Passed",
+      "Duration": 0.0028952,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.InvalidIds_AreRejectedForEveryMutationWithoutWriteOrStateChange",
+      "Status": "Passed",
+      "Duration": 0.0011429,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.MalformedJson_IsQuarantinedWithExactOriginalBytes",
+      "Status": "Passed",
+      "Duration": 0.0029824,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.NullCollectionsAndBlankIds_AreRejectedAndQuarantined",
+      "Status": "Passed",
+      "Duration": 0.005048,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.ProductionRoot_IsDedicatedToMetaProgress",
+      "Status": "Passed",
+      "Duration": 0.0009737,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.RepeatedMutation_IsSuccessfulNoOpWithoutSecondWrite",
+      "Status": "Passed",
+      "Duration": 0.0048561,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.SnapshotsAndInputData_DoNotRetainAuthoritativeCollectionReferences",
+      "Status": "Passed",
+      "Duration": 0.005373,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(\"schemaVersion\")",
+      "Status": "Passed",
+      "Duration": 0.0005715,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(\"readLineIds\")",
+      "Status": "Passed",
+      "Duration": 0.0002779,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(\"unlockedCGs\")",
+      "Status": "Passed",
+      "Duration": 0.0001384,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(\"unlockedChapters\")",
+      "Status": "Passed",
+      "Duration": 0.0001408,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(\"unlockedArchiveEntries\")",
+      "Status": "Passed",
+      "Duration": 0.0001342,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(\"unlockedAchievements\")",
+      "Status": "Passed",
+      "Duration": 0.0001306,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(\"completedEndings\")",
+      "Status": "Passed",
+      "Duration": 0.0001302,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Write_CanonicalizesDedupesAndSerializesDeterministically",
+      "Status": "Passed",
+      "Duration": 0.0099408,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.AuthorizedConsume_PersistsThenPromotesAndClearSessionRetainsDurableRead",
+      "Status": "Passed",
+      "Duration": 0.0072006,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.AuthorizedSessionRead_RemainsOverlayOnlyUntilTheBridgePersistsIt",
+      "Status": "Passed",
+      "Duration": 0.000888,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.DuplicateOccurrence_DoesNotEmitAnotherPersistenceWrite",
+      "Status": "Passed",
+      "Duration": 0.0049109999999999996,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.InitializationIsIdempotent_AndDisposalStopsWrites",
+      "Status": "Passed",
+      "Duration": 0.0051945,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.M5TransientInvalidation_DoesNotRollBackPersistentBaselineOrMetaProgress",
+      "Status": "Passed",
+      "Duration": 0.0050935,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.OptionsAndInvalidOrFullDisplayOnlyPaths_DoNotPersist",
+      "Status": "Passed",
+      "Duration": 0.0015041,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.PersistenceFailure_LeavesReadSessionOnlyUntilClearSession",
+      "Status": "Passed",
+      "Duration": 0.0058623,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.PersistentSeed_AndReadOnlySkipTreatPersistedIdsAsRead",
+      "Status": "Passed",
+      "Duration": 0.0059429,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.PersistentSeed_IsEffectiveOrdinalUnionAndDoesNotClearSessionOverlay",
+      "Status": "Passed",
+      "Duration": 0.0013414,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.Restart_ReseedsDurableReadWithoutSecondConsume",
+      "Status": "Passed",
+      "Duration": 0.0058705,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressReadHistoryIntegrationTests.SameFrameAdvanceRejection_DoesNotPersist",
+      "Status": "Passed",
+      "Duration": 0.0014329,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressRuntimeBootstrapTests.CommandCollision_RollsBackBridgeAndLeavesNoPartialM8Commands",
+      "Status": "Passed",
+      "Duration": 0.0084605,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressRuntimeBootstrapTests.Destruction_RemovesOwnedHandlersAndUnsubscribesBridge_AndIsSafeBeforeComposition",
+      "Status": "Passed",
+      "Duration": 0.0033023,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressRuntimeBootstrapTests.ExecutionOrder_LeavesSettingsAtMinusOneAndMetaProgressAtMinusTwo",
+      "Status": "Passed",
+      "Duration": 0.0004091,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressRuntimeBootstrapTests.FutureSchemaAndRecoverableCorruption_ComposeSafelyWithDiagnostics",
+      "Status": "Passed",
+      "Duration": 0.0062171,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressRuntimeBootstrapTests.Initialization_IsStableAndMissingFileDoesNotCreateStorage",
+      "Status": "Passed",
+      "Duration": 0.0011679,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressRuntimeBootstrapTests.MissingWiring_FailsBeforeRepositoryCreation",
+      "Status": "Passed",
+      "Duration": 0.0006266,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressRuntimeBootstrapTests.SuccessfulComposition_LoadsSeedsSubscribesAndRegistersCommandsBeforeUse",
+      "Status": "Passed",
+      "Duration": 0.0187001,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressSmokeFixtureTests.GameNarrative_CompilesWithOnlyExplicitUniqueLineIds",
+      "Status": "Passed",
+      "Duration": 0.292925,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressSmokeFixtureTests.SmokeFixture_CompilesAndMatchesTheTechnicalContract",
+      "Status": "Passed",
+      "Duration": 0.1889077,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.Commands_InvalidAndWriteFailureLogDiagnosticsWithoutFalseUnlocks",
+      "Status": "Passed",
+      "Duration": 0.0105925,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.Commands_RegisterExactNamesDispatchToCorrectCollectionsAndDoNotTouchReadHistory",
+      "Status": "Passed",
+      "Duration": 0.030422,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.Dispose_RemovesOnlyOwnedHandlersAndIsIdempotent",
+      "Status": "Passed",
+      "Duration": 0.0012866,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.ReadAndUnlockAuthoritiesRemainIndependent",
+      "Status": "Passed",
+      "Duration": 0.0272255,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.ServiceQueries_RespectPersistenceFirstOrdinalSetSemantics(\"cg\")",
+      "Status": "Passed",
+      "Duration": 0.0138962,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.ServiceQueries_RespectPersistenceFirstOrdinalSetSemantics(\"chapter\")",
+      "Status": "Passed",
+      "Duration": 0.0131409,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.ServiceQueries_RespectPersistenceFirstOrdinalSetSemantics(\"archive\")",
+      "Status": "Passed",
+      "Duration": 0.0132861,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.ServiceQueries_RespectPersistenceFirstOrdinalSetSemantics(\"achievement\")",
+      "Status": "Passed",
+      "Duration": 0.0137824,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNMetaProgressUnlockCommandTests.ServiceQueries_RespectPersistenceFirstOrdinalSetSemantics(\"ending\")",
+      "Status": "Passed",
+      "Duration": 0.0134412,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPresentationAudioSpikeTests.FiniteHandoff_AndSeparateFollowingOneShots_UseExistingSource_AndLoadStopsThem",
+      "Status": "Passed",
+      "Duration": 0.0027235,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPresentationAudioSpikeTests.SourceOnlyLowering_IsLostByExistingSnapshotRestore_RequiresDecision",
+      "Status": "Passed",
+      "Duration": 0.0019562,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueContinuationTests.CanonicalParagraphs_KeepExactOrderTextAndSpeaker",
+      "Status": "Passed",
+      "Duration": 0.0074494,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueContinuationTests.Catalogs_ResolveAllContinuationResourcesAndDistinctRopeAliases",
+      "Status": "Passed",
+      "Duration": 0.0007142,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueContinuationTests.LocalEffectAdapter_InvalidInputReportsDiagnostic",
+      "Status": "Passed",
+      "Duration": 0.0017103,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueContinuationTests.ManualHoldAdapter_ArmsSessionAndDisableClearsTransientHold",
+      "Status": "Passed",
+      "Duration": 0.0008501,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueContinuationTests.NodesAndCues_KeepManualAgencyMusicAndRopeRevealOrder",
+      "Status": "Passed",
+      "Duration": 0.0113054,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueContinuationTests.ProductionFont_CoversContinuationText",
+      "Status": "Passed",
+      "Duration": 0.0040159,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueFinalTests.BeatsAndEnding_ArePresentWithoutChoicesOrUnlocks",
+      "Status": "Passed",
+      "Duration": 0.0105375,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueFinalTests.CanonicalParagraphs_MatchTextAndSpeaker",
+      "Status": "Passed",
+      "Duration": 0.0046665,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueFinalTests.Panels_DiagramLoadAndTitleLifecycle_AreTransient",
+      "Status": "Passed",
+      "Duration": 0.0034211,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueFinalTests.ProductionCatalogs_ResolveNewIds",
+      "Status": "Passed",
+      "Duration": 0.0004637,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueFinalTests.ProductionFont_CoversNewYarn",
+      "Status": "Passed",
+      "Duration": 0.0018585,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueSliceTests.CanonicalParagraphs_ExactOrderedSpeakerAndText_NoDirectionsOrAddedLines",
+      "Status": "Passed",
+      "Duration": 0.0043576,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueSliceTests.CueOrder_NoS002RestartOrGain_FirstInformationAfterIdentity_IdenticalLaughTwice",
+      "Status": "Passed",
+      "Duration": 0.000751,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueSliceTests.InformationCommand_ExactFacts_NoHistory_AndDisableClears",
+      "Status": "Passed",
+      "Duration": 0.0037737,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueSliceTests.InformationCommand_MissingReferencesDiagnosed",
+      "Status": "Passed",
+      "Duration": 0.0020512,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueSliceTests.Nodes_CoverAll33Beats_AndLinkToS004",
+      "Status": "Passed",
+      "Duration": 0.0089294,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueSliceTests.ProductionCatalogs_AllAuthoredLookupsResolve_AndHaveRealImportedResources",
+      "Status": "Passed",
+      "Duration": 0.0018278,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueSliceTests.Scene_AllFiveCatalogReferencesMatch_ProductionStartUnchanged",
+      "Status": "Passed",
+      "Duration": 0.0055364,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNPrologueSliceTests.StaticFont_CoversEveryProductionGlyphWithoutRuntimeAtlasMutation",
+      "Status": "Passed",
+      "Duration": 0.0022877,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNQuickControlModalTests.Backlog_BindsInsertionOrder_ReusesPool_AndPreservesSessionData",
+      "Status": "Passed",
+      "Duration": 0.0084309,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNQuickControlModalTests.BacklogEmptyState_OnlyChangesVisibilityAndPreservesAuthoredText",
+      "Status": "Passed",
+      "Duration": 0.0020751,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNQuickControlModalTests.Cancel_ClosesConvenienceModalBeforeRestoringHiddenUi_AndNeverAdvances",
+      "Status": "Passed",
+      "Duration": 0.0025697,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNQuickControlModalTests.ModalArbitration_OptionsMayOpenBacklog_AndCloseClearsOnlyConvenienceBlock",
+      "Status": "Passed",
+      "Duration": 0.0086642,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNQuickControlModalTests.ModalCloseButtons_DelegateClosureToTheCoordinator",
+      "Status": "Passed",
+      "Duration": 0.0022185,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNQuickControlModalTests.QuickControl_DispatchesOnce_AndModeIndicatorsMirrorRuntimeTruth",
+      "Status": "Passed",
+      "Duration": 0.0033282,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNQuickControlModalTests.SettingsShell_UsesCanvasGroupAndLoadSafeStateClosesIt",
+      "Status": "Passed",
+      "Duration": 0.0021232,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_AllConditionsRejectEmptyReferencedCatalogs",
+      "Status": "Passed",
+      "Duration": 0.0092953,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_AllOfRequiresExistingUniqueNonSelfPrerequisites",
+      "Status": "Passed",
+      "Duration": 0.0030368,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_CGAndArchiveThresholdsMustFitAuthoredTotals",
+      "Status": "Passed",
+      "Duration": 0.0027114,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_ChapterUnlockedMustResolveTimelineChapter",
+      "Status": "Passed",
+      "Duration": 0.0015938,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_ManualAndKnownEndingDefinitionsAreValid",
+      "Status": "Passed",
+      "Duration": 0.0021917,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsDuplicateStableIds",
+      "Status": "Passed",
+      "Duration": 0.0008253,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(Manual)",
+      "Status": "Passed",
+      "Duration": 0.0016201,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(EndingCompleted)",
+      "Status": "Passed",
+      "Duration": 0.0007478,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(ChapterUnlocked)",
+      "Status": "Passed",
+      "Duration": 0.0006994,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(CGCountAtLeast)",
+      "Status": "Passed",
+      "Duration": 0.0007035,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(ArchiveCountAtLeast)",
+      "Status": "Passed",
+      "Duration": 0.0007047,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(AllCGsUnlocked)",
+      "Status": "Passed",
+      "Duration": 0.0007183,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(AllArchiveEntriesUnlocked)",
+      "Status": "Passed",
+      "Duration": 0.0006794,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(AllOfAchievements)",
+      "Status": "Passed",
+      "Duration": 0.0006992,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsTwoNodeAndMultiNodeCycles",
+      "Status": "Passed",
+      "Duration": 0.0013866,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.ActualYarnAuthority_ContainsExactM8NodeAndRuntimeLineIds",
+      "Status": "Passed",
+      "Duration": 0.001183,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_EmptyAndOptionalImageAndLockDisclosurePoliciesAreValid",
+      "Status": "Passed",
+      "Duration": 0.0025061,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsBlankRequiredText(\"DisplayTitle\")",
+      "Status": "Passed",
+      "Duration": 0.0015832,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsBlankRequiredText(\"Summary\")",
+      "Status": "Passed",
+      "Duration": 0.0007433,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsBlankRequiredText(\"Body\")",
+      "Status": "Passed",
+      "Duration": 0.0006806,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsDuplicateCategoryAndEntryIdsAndUnknownCategory",
+      "Status": "Passed",
+      "Duration": 0.0021088,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.CatalogLookups_AreOrdinalAndDefinitionCollectionsAreReadOnly",
+      "Status": "Passed",
+      "Duration": 0.0029592,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.CurrentProjectAuthorities_ValidateCompleteInMemoryTechnicalCatalogs",
+      "Status": "Passed",
+      "Duration": 0.0009449,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.EmptyCatalogs_AreValidAndAllLookupApisReturnFalseForUnknownIds",
+      "Status": "Passed",
+      "Duration": 0.0009932,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Gallery_RejectsDuplicateAndUnresolvedPresentationCGs",
+      "Status": "Passed",
+      "Duration": 0.0012685,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Gallery_UsesPresentationCatalogForSpriteAuthorityAndAllowsLockedTitleMetadata",
+      "Status": "Passed",
+      "Duration": 0.001136,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"chapter_prologue\",True)",
+      "Status": "Passed",
+      "Duration": 0.0006059,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"chapter9\",True)",
+      "Status": "Passed",
+      "Duration": 0.000108,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"a1_b2\",True)",
+      "Status": "Passed",
+      "Duration": 9.91E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(null,False)",
+      "Status": "Passed",
+      "Duration": 0.0003362,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"\",False)",
+      "Status": "Passed",
+      "Duration": 0.0002021,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"   \",False)",
+      "Status": "Passed",
+      "Duration": 0.0001187,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"Chapter_prologue\",False)",
+      "Status": "Passed",
+      "Duration": 0.0001153,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"chapter prologue\",False)",
+      "Status": "Passed",
+      "Duration": 9.72E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"_chapter\",False)",
+      "Status": "Passed",
+      "Duration": 9.96E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"chapter_\",False)",
+      "Status": "Passed",
+      "Duration": 9.64E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"chapter__one\",False)",
+      "Status": "Passed",
+      "Duration": 0.0001527,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(\"chapter-1\",False)",
+      "Status": "Passed",
+      "Duration": 9.94E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_AllowsSingleStepDiscoveryAndCompletion",
+      "Status": "Passed",
+      "Duration": 0.0012853,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsDuplicateChapterIds",
+      "Status": "Passed",
+      "Duration": 0.0008891,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsDuplicateEntryIdsUsingOrdinalIdentity",
+      "Status": "Passed",
+      "Duration": 0.0008595,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsDuplicateMilestoneLine",
+      "Status": "Passed",
+      "Duration": 0.0007458,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsMissingDiscoveryAndCompletionLines",
+      "Status": "Passed",
+      "Duration": 0.0012714,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsMissingSelfAndCrossChapterParents",
+      "Status": "Passed",
+      "Duration": 0.0018537,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsNullBlankAndMissingMilestonesAndInvalidMetadata",
+      "Status": "Passed",
+      "Duration": 0.0029177,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsParentCycles",
+      "Status": "Passed",
+      "Duration": 0.001304,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsUnknownChapterReference",
+      "Status": "Passed",
+      "Duration": 0.0007828,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsUnknownReplayNodeAndRelatedCG",
+      "Status": "Passed",
+      "Duration": 0.0013103,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RequiresDiscoveryAndCompletionInMilestones",
+      "Status": "Passed",
+      "Duration": 0.001394,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.ButtonCallbacks_MapToTabsAndAreRemovedAndReRegisteredOnce",
+      "Status": "Passed",
+      "Duration": 0.0044539,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.Close_IsIdempotentAndClosedEventObservesHiddenShell",
+      "Status": "Passed",
+      "Duration": 0.001999,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.CloseButtonCancelAndLoadSafeStateUseCoordinatorOwnership",
+      "Status": "Passed",
+      "Duration": 0.0016458,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.Controller_ArbitratesRecordsWithBacklogAndSettingsAndUsesTheExistingGate",
+      "Status": "Passed",
+      "Duration": 0.0022483,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.Controller_RejectsRecordsForM5ModalLoadAndHiddenUi",
+      "Status": "Passed",
+      "Duration": 0.0012997,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.Controller_RollsBackGateWhenRecordsWiringIsInvalid",
+      "Status": "Passed",
+      "Duration": 0.0009479,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.InitialState_IsClosedAndAllDomainRootsAreInactive",
+      "Status": "Passed",
+      "Duration": 0.001174,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.OpenAndTabSwitch_UpdateShellBeforeEventsAndSelectOneRoot",
+      "Status": "Passed",
+      "Duration": 0.0027325,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.QuickControlRecordsListenerIsSingleAndSurvivesDisableEnable",
+      "Status": "Passed",
+      "Duration": 0.0027334,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator(\"timelineSelectedIndicator\",\"Timeline\")",
+      "Status": "Passed",
+      "Duration": 0.0016324,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator(\"gallerySelectedIndicator\",\"Gallery\")",
+      "Status": "Passed",
+      "Duration": 0.0008789,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator(\"archiveSelectedIndicator\",\"Archive\")",
+      "Status": "Passed",
+      "Duration": 0.0008802,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator(\"achievementsSelectedIndicator\",\"Achievements\")",
+      "Status": "Passed",
+      "Duration": 0.0008501,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,1)",
+      "Status": "Passed",
+      "Duration": 0.0016854,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,2)",
+      "Status": "Passed",
+      "Duration": 0.0009352,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,3)",
+      "Status": "Passed",
+      "Duration": 0.000826,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(1,2)",
+      "Status": "Passed",
+      "Duration": 0.0008307,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(1,3)",
+      "Status": "Passed",
+      "Duration": 0.0008405,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(2,3)",
+      "Status": "Passed",
+      "Duration": 0.0008558,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_ReportsMissingReferencesAndDuplicateRoots",
+      "Status": "Passed",
+      "Duration": 0.0015143,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Achievement_UsesPersistedUnlockAndHidesLockedHiddenMetadata",
+      "Status": "Passed",
+      "Duration": 0.0169533,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.AllDomains_IgnorePreserveUnknownIdsAndRepeatedCallsAreSideEffectFree",
+      "Status": "Passed",
+      "Duration": 0.0324468,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Archive_HidesLockedFieldsCountsOnlyByOptInAndSortsDeterministically",
+      "Status": "Passed",
+      "Duration": 0.009453,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Archive_StaleUnlockDoesNotCreateAnEntryOrInflateCompletionCount",
+      "Status": "Passed",
+      "Duration": 0.0069283,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Gallery_LockMetadataProtectsTitleAndArtworkAndFreshQueriesSeeUnlocks",
+      "Status": "Passed",
+      "Duration": 0.0069719,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Gallery_UnlockedMissingSpriteReturnsDeterministicDiagnostic",
+      "Status": "Passed",
+      "Duration": 0.0064584,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Gallery_UsesActualM3SpriteAndIgnoresStaleUnlockIds",
+      "Status": "Passed",
+      "Duration": 0.0337829,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.ProjectionCollectionsAreReadOnlySnapshots",
+      "Status": "Passed",
+      "Duration": 0.0277185,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.ServiceConstructors_RejectNullDependencies",
+      "Status": "Passed",
+      "Duration": 0.0025108,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Timeline_CompletionWinsAndMilestonesAloneRemainHidden",
+      "Status": "Passed",
+      "Duration": 0.0201652,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Timeline_HidesLockedChaptersAndProjectsOnlyDurablyDiscoveredEntries",
+      "Status": "Passed",
+      "Duration": 0.0307538,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Timeline_OrdersChaptersAndEntriesBySortThenOrdinalId",
+      "Status": "Passed",
+      "Duration": 0.0256989,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Timeline_UsesExactM8LineIdsForHiddenDiscoveredCompletedTransitions",
+      "Status": "Passed",
+      "Duration": 0.0243443,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.UnlockMapping_UsesCommittedHistoryAndCatchesUpIdempotently",
+      "Status": "Passed",
+      "Duration": 0.0245477,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.Destroy_DisposesOnlyTheOwnedEvaluatorAndRetainsM8AndSceneUi",
+      "Status": "Passed",
+      "Duration": 0.1168447,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.EvaluatorFailure_PreservesDiagnosticAndDoesNotInitializeViews",
+      "Status": "Passed",
+      "Duration": 0.1057266,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.FailedAttempt_DoesNotRetryAfterWiringIsRepaired",
+      "Status": "Passed",
+      "Duration": 0.1001147,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.InvalidCatalog_PropagatesTheExistingValidatorDiagnostic",
+      "Status": "Passed",
+      "Duration": 0.0991893,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.InvalidView_IsRejectedBeforeEvaluatorSubscription",
+      "Status": "Passed",
+      "Duration": 0.1033808,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.MetaProgress_MustAlreadyBeInitializedAndMustExposeItsSingleAuthority",
+      "Status": "Passed",
+      "Duration": 0.1028288,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.MissingMetaProgressService_IsRejectedWithoutCreatingAnotherAuthority",
+      "Status": "Passed",
+      "Duration": 0.1059071,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"metaProgressBootstrap\")",
+      "Status": "Passed",
+      "Duration": 0.0957369,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"yarnProject\")",
+      "Status": "Passed",
+      "Duration": 0.0986846,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"presentationCatalog\")",
+      "Status": "Passed",
+      "Duration": 0.0964341,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"timelineCatalog\")",
+      "Status": "Passed",
+      "Duration": 0.0993399,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"galleryCatalog\")",
+      "Status": "Passed",
+      "Duration": 0.1018176,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"archiveCatalog\")",
+      "Status": "Passed",
+      "Duration": 0.0981844,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"achievementCatalog\")",
+      "Status": "Passed",
+      "Duration": 0.1045053,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"timelineView\")",
+      "Status": "Passed",
+      "Duration": 0.1070238,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"galleryView\")",
+      "Status": "Passed",
+      "Duration": 0.1059958,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"archiveView\")",
+      "Status": "Passed",
+      "Duration": 0.1306526,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"achievementsView\")",
+      "Status": "Passed",
+      "Duration": 0.1585575,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(\"replayController\")",
+      "Status": "Passed",
+      "Duration": 0.1371537,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.SameBootstrap_InitializesServicesAndEvaluatorExactlyOnce",
+      "Status": "Passed",
+      "Duration": 0.104079,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.ValidComposition_UsesM8ServiceAndInitializesEvaluationBeforeFirstViewProjection",
+      "Status": "Passed",
+      "Duration": 1.1922276,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNReplayIntegrationTests.ControllerInitializationAndEligibility_AreFreshFailClosedAndWriteFree",
+      "Status": "Passed",
+      "Duration": 0.0789329,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNReplayIntegrationTests.ReplayView_ValidatesOwnedWiringAndButtonRebindingDoesNotAccumulateListeners",
+      "Status": "Passed",
+      "Duration": 0.0413761,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNReplayIntegrationTests.StaleTimelineRow_RechecksFreshSnapshotBeforeCreatingRunner",
+      "Status": "Passed",
+      "Duration": 0.0493758,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNReplayIntegrationTests.TimelineReplayFlow_UsesManualNextAndCleansUpOnCompletionCloseTabAndRecordsClose",
+      "Status": "Passed",
+      "Duration": 2.6279331,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNReplayRuntimeIsolationTests.CompiledProgramValidator_AcceptsOnlyExplicitLinearVisualClosure",
+      "Status": "Passed",
+      "Duration": 0.0024171,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNReplayRuntimeIsolationTests.ConcurrentProductionAndReplayRunnersRemainIsolatedInRealPlayMode",
+      "Status": "Passed",
+      "Duration": 2.6838576,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveLoadUiTests.AutoModels_AreNewestFirstThenAllNonValidPhysicalSlots",
+      "Status": "Passed",
+      "Duration": 0.0176804,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveLoadUiTests.AutosaveGuard_ConsumesOnlyOneMatchingLoadResumeCheckpoint",
+      "Status": "Passed",
+      "Duration": 0.0004221,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveLoadUiTests.ManualPages_MapPhysicalIndicesAndDisplayOneBasedLabels",
+      "Status": "Passed",
+      "Duration": 0.0031988,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveLoadUiTests.MetadataFormat_UsesExplicitTimezoneAndUnwrappedHours",
+      "Status": "Passed",
+      "Duration": 0.000335,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveLoadUiTests.QuickModelsAndInteractionPolicy_RespectManualAutoQuickRules",
+      "Status": "Passed",
+      "Duration": 0.0028969,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveLoadUiTests.QuickSave_PreservesCorruptAndFutureVersionFiles",
+      "Status": "Passed",
+      "Duration": 0.0045239,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveLoadUiTests.ThumbnailCrop_PreservesAspectByCenterCropping",
+      "Status": "Passed",
+      "Duration": 0.0010532,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveLoadUiTests.ThumbnailJpgSidecar_IsCanonicalOptionalAndDoesNotInvalidateJson",
+      "Status": "Passed",
+      "Duration": 0.0144491,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.AutoAllocation_BreaksEqualTimestampTiesByLowestIndex_AndFailsWhenNoSafeCandidateExists",
+      "Status": "Passed",
+      "Duration": 0.0207736,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.AutoAllocation_SkipsIncompatibleValidSlotsAndPreservesTheirBytes",
+      "Status": "Passed",
+      "Duration": 0.0217536,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.AutoAllocation_UsesLowestEmptyThenOldestValidAndPreservesUnsupportedSlots",
+      "Status": "Passed",
+      "Duration": 0.0177965,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.AutoAndQuickSlotPaths_RespectTheirFixedRanges",
+      "Status": "Passed",
+      "Duration": 0.0007666,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.Delete_MakesOccupiedSlotEmpty",
+      "Status": "Passed",
+      "Duration": 0.004577,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.EmptyThumbnail_IsValid_AndNeverRequiresAFile",
+      "Status": "Passed",
+      "Duration": 0.0036652,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.ExactLineV2_RejectsIncompleteResumeIdentityWithoutReplacingValidFile",
+      "Status": "Passed",
+      "Duration": 0.0053368,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.ExactLineV2_RoundTripsThroughDiskWithoutCheckpointMetadata",
+      "Status": "Passed",
+      "Duration": 0.0046741,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.FirstWrite_CreatesAuthoritativeFile_AndOverwriteReplacesIt",
+      "Status": "Passed",
+      "Duration": 0.0069245,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.FullSaveData_RoundTripsEveryM5StorageField",
+      "Status": "Passed",
+      "Duration": 0.0050111,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.FutureSchema_IsUnsupported_AndStoredKeyMismatchIsCorrupted",
+      "Status": "Passed",
+      "Duration": 0.0033804,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.InvalidNumbersTimestampAndUnsafeThumbnail_AreRejected",
+      "Status": "Passed",
+      "Duration": 0.0007114,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.MalformedAndMissingFieldJson_AreCorrupted_WithoutAffectingOtherSlots",
+      "Status": "Passed",
+      "Duration": 0.0058077,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.ManualSlotPaths_MapBoundaryIndices_AndRejectInvalidIndices",
+      "Status": "Passed",
+      "Duration": 0.0004861,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.PlayTimeTracker_RestoresAndAdvancesOnlyFiniteNonNegativeValues",
+      "Status": "Passed",
+      "Duration": 0.0004229,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.QuickSlot_AlwaysOverwritesQuickZero",
+      "Status": "Passed",
+      "Duration": 0.0068377,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.RejectedOverwrite_LeavesKnownGoodAuthoritativeSaveReadable",
+      "Status": "Passed",
+      "Duration": 0.0040858,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSaveRepositoryTests.StaleOwnedTemporaryFile_IsIgnoredAndRemovedByDelete",
+      "Status": "Passed",
+      "Duration": 0.0050894,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.CompleteSchemaV1_ExplicitZeroAndFalseValuesRemainValid",
+      "Status": "Passed",
+      "Duration": 0.0032228,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.CompleteSchemaV1_ExtraFieldRemainsAccepted",
+      "Status": "Passed",
+      "Duration": 0.0024256,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.CompleteSettings_RoundTripEveryField",
+      "Status": "Passed",
+      "Duration": 0.0050195,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.Defaults_AreExactAndIndependent",
+      "Status": "Passed",
+      "Duration": 0.0005809,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.FailedQuarantine_PreservesCanonicalBytesAndBlocksServiceWrites",
+      "Status": "Passed",
+      "Duration": 0.0035353,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.FutureSchema_IsPreservedAndBlocksRepositoryAndServiceWrites",
+      "Status": "Passed",
+      "Duration": 0.0039177,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.InvalidSchemaOneJson_IsQuarantined",
+      "Status": "Passed",
+      "Duration": 0.0030604,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.MalformedJson_IsQuarantinedWithExactOriginalBytes",
+      "Status": "Passed",
+      "Duration": 0.002956,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.MissingRead_ReturnsMissingAndDoesNotCreateFiles",
+      "Status": "Passed",
+      "Duration": 0.0006034,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.Overwrite_ReplacesCanonicalFileWithoutTemporaryResidue",
+      "Status": "Passed",
+      "Duration": 0.0103013,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.PartialSchemaV1_MissingBooleanField_IsQuarantined",
+      "Status": "Passed",
+      "Duration": 0.0031911,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.PartialSchemaV1_MissingNormalizedField_IsQuarantined",
+      "Status": "Passed",
+      "Duration": 0.0025778,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.ProductionSettingsRoot_IsSeparateFromM5SaveData_AndTestsUseInjectedRoot",
+      "Status": "Passed",
+      "Duration": 0.0008161,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsPersistenceTests.Validation_RejectsEveryRequiredInvalidValue",
+      "Status": "Passed",
+      "Duration": 0.00037,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.Destruction_BeforeComposition_IsSafe",
+      "Status": "Passed",
+      "Duration": 0.0026641,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.Destruction_DisposesOwnedCaptureAndReleasesRouterSuspension",
+      "Status": "Passed",
+      "Duration": 0.0022386,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.InvalidPanel_IsFatalBeforeLoadingSettings",
+      "Status": "Passed",
+      "Duration": 0.0016298,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.MissingSerializedDependency_FailsBeforePersistenceOrApplication(\"dialogueRunner\",\"Dialogue Runner\")",
+      "Status": "Passed",
+      "Duration": 0.0010611,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.MissingSerializedDependency_FailsBeforePersistenceOrApplication(\"settingsPanel\",\"Settings Panel\")",
+      "Status": "Passed",
+      "Duration": 0.0004603,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.MissingSerializedDependency_FailsBeforePersistenceOrApplication(\"audioMixer\",\"Audio Mixer\")",
+      "Status": "Passed",
+      "Duration": 0.0004371,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.MissingSerializedDependency_FailsBeforePersistenceOrApplication(\"inputActions\",\"Input Actions\")",
+      "Status": "Passed",
+      "Duration": 0.0004305,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.MissingSiblingController_FailsClearlyWithoutAddingIt",
+      "Status": "Passed",
+      "Duration": 0.0007684,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.MissingSiblingRouter_FailsClearlyWithoutAddingIt",
+      "Status": "Passed",
+      "Duration": 0.0006265,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsRuntimeBootstrapTests.RepeatedOwnerConstruction_RetainsSingleServiceAndAllControllerIdentities",
+      "Status": "Passed",
+      "Duration": 0.0015159,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsUiRuntimeTests.PanelRefresh_IsAnAuthorityInspectionAndDoesNotCreateSettingsFile",
+      "Status": "Passed",
+      "Duration": 0.002538,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsUiRuntimeTests.SliderCommit_AuthoritativeBaselineMakesDuplicateCompletionAndFailureRecoveryNoOps",
+      "Status": "Passed",
+      "Duration": 0.0026923,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNSettingsUiRuntimeTests.SliderCommit_CoalescesPreviewChangesIntoOneExplicitMutation",
+      "Status": "Passed",
+      "Duration": 0.0006454,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.AmbiguousOrIncompatiblePresenter_RejectsTextChangeBeforePersistence",
+      "Status": "Passed",
+      "Duration": 0.0022663,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.AutoMultiplierChange_ResetsOnlyAutoScheduling",
+      "Status": "Passed",
+      "Duration": 0.0010447,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.AutoSpeedMappingAndPersistence_UseFrozenEndpointsAndDefault",
+      "Status": "Passed",
+      "Duration": 0.0095218,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.ConvenienceAutoDelay_ExtremesRemainPerceptiblyOrderedAtShortAndLongBaseDelays",
+      "Status": "Passed",
+      "Duration": 0.0010481,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.ConvenienceAutoDelay_PreservesM6BaseThenAppliesMultiplierAndEffectiveBounds",
+      "Status": "Passed",
+      "Duration": 0.0012214,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.DefaultApplication_UpdatesBothYarnTextSpeedFieldsAndDefaultAutoMultiplier",
+      "Status": "Passed",
+      "Duration": 0.0009889,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.PersistenceFailure_PreventsTextAndAutoRuntimeMutation",
+      "Status": "Passed",
+      "Duration": 0.0025241,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.ProtectedStartupApplication_AppliesDefaultsWithoutWritingFutureFile",
+      "Status": "Passed",
+      "Duration": 0.002692,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.StoredTextSpeedOutsideProductRange_AppliesClampedRuntimeValueWithoutRewriting",
+      "Status": "Passed",
+      "Duration": 0.0090773,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTextAutoSettingsControllerTests.UserTextSpeedChange_PersistsOnlyTextThenSynchronizesBothYarnFields",
+      "Status": "Passed",
+      "Duration": 0.0104771,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.ChapterCompletion_ConsidersHiddenAuthoredEntries_AndCompletionReadCanRevealEntry",
+      "Status": "Passed",
+      "Duration": 0.0224244,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.ChapterStates_UseM8CompletionMarkersAndKeepZeroEntryChaptersAvailable",
+      "Status": "Passed",
+      "Duration": 0.0285713,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.Constructor_RejectsNullDependencies",
+      "Status": "Passed",
+      "Duration": 0.0009952,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.LockedChapters_DoNotInferUnlockFromInconsistentReadHistory",
+      "Status": "Passed",
+      "Duration": 0.009248,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.Ordering_IsSortOrderThenOrdinalIdRegardlessOfAuthoredListOrder",
+      "Status": "Passed",
+      "Duration": 0.0479422,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.Snapshot_IsImmutableFreshReadOnlyAndIgnoresUnknownMetaProgressIds",
+      "Status": "Passed",
+      "Duration": 0.0340621,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.VisibleTopology_ReparentsChildrenWhenParentBecomesVisibleInFreshSnapshot",
+      "Status": "Passed",
+      "Duration": 0.0273485,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.ActualM8StableIdsFlowThroughProjectionRuntimeAndUi",
+      "Status": "Passed",
+      "Duration": 0.0323171,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.ChapterItem_RebindingAndDisableEnableNeverAccumulatesClickListeners",
+      "Status": "Passed",
+      "Duration": 0.0035596,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.ChapterStates_RenderLockedAvailableInProgressAndCompletedWithoutCounts",
+      "Status": "Passed",
+      "Duration": 0.0319609,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.EmptySnapshot_ShowsGlobalEmptyStateAndClearsAllContent",
+      "Status": "Passed",
+      "Duration": 0.0043894,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.EntryItem_WithHiddenOrInvalidStateClearsMetadataAndNeverBecomesInteractive",
+      "Status": "Passed",
+      "Duration": 0.0032926,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.EntryTree_FlattensDepthFirstInRuntimeChildOrderAndIndentsRows",
+      "Status": "Passed",
+      "Duration": 0.0308034,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.HiddenParentAndLockedChapterNeverExposeEntryTopologyOrRelatedCgIds",
+      "Status": "Passed",
+      "Duration": 0.0166823,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.Initialization_RejectsNullIsIdempotentAndRefreshesWhenAlreadyActive",
+      "Status": "Passed",
+      "Duration": 0.0033704,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.InitializeRefreshSelectionScrollAndRootLifecycleProduceZeroWrites",
+      "Status": "Passed",
+      "Duration": 0.0207229,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.InitialSelection_SkipsEarlierLockedChapterAndPreservesValidSelection",
+      "Status": "Passed",
+      "Duration": 0.0143112,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.InitialSelection_UsesFirstLockedWhenEveryVisibleChapterIsLocked",
+      "Status": "Passed",
+      "Duration": 0.0042945,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.InvalidWiring_ReturnsDiagnosticAndClearsRatherThanThrowing",
+      "Status": "Passed",
+      "Duration": 0.0035528,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.Pools_GrowToMaximumReuseInstancesAndDeactivateSurplus",
+      "Status": "Passed",
+      "Duration": 0.0514875,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.ReplayButton_RequiresCompletedVisibleSafeEntryAndRebindingKeepsOneListener",
+      "Status": "Passed",
+      "Duration": 0.032058,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.RootReactivationBuildsFreshSnapshotAndPreservesSelection",
+      "Status": "Passed",
+      "Duration": 0.0197821,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.SelectingDifferentChapterAndRefreshingResetScrollToTop",
+      "Status": "Passed",
+      "Duration": 0.0230602,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNTimelineViewTests.UiComponentsExposeNoReplayCatalogMetaProgressOrGalleryDependency",
+      "Status": "Passed",
+      "Duration": 0.0059967,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.Catalog_RejectsDuplicatesBadIdsAndMissingNodes",
+      "Status": "Passed",
+      "Duration": 0.0013826,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.Catalog_ResolvesACompleteDefinition_AndChecksItsYarnNode",
+      "Status": "Passed",
+      "Duration": 0.0005462,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.CheckpointService_OnlyAdoptsAValidatedCheckpoint_AndNeverStartsDialogue",
+      "Status": "Passed",
+      "Duration": 0.0013738,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.Coordinator_RequiresFullM3M4DependenciesBeforeComposingACompleteSave",
+      "Status": "Passed",
+      "Duration": 0.001895,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.LoadValidation_RejectsMalformedAndUnsupportedFilesWithoutMutatingRuntimeState",
+      "Status": "Passed",
+      "Duration": 0.0086975,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.LoadValidation_RejectsResumeMismatchAndMissingCatalogNodeBeforeMutation",
+      "Status": "Passed",
+      "Duration": 0.0095683,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.LoadValidation_RejectsUnknownCheckpointWithoutMutatingRuntimeState",
+      "Status": "Passed",
+      "Duration": 0.0063157,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.YarnVariableSnapshot_CapturesOrdinalOrder_AndRestoreClearsStaleVariables",
+      "Status": "Passed",
+      "Duration": 0.007089,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.VNYarnPersistenceTests.YarnVariableSnapshot_RejectsMalformedDataBeforeStorageMutation",
+      "Status": "Passed",
+      "Duration": 0.0012766,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

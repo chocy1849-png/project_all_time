@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "duration": 0.94,
+  "summary": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.CorruptedAndUnsupportedManualSlots_AreNotOverwritten",
+      "Status": "Passed",
+      "Duration": 0.2712753,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.SelectAutoInSaveMode_CannotExecuteOrCreateSlot",
+      "Status": "Passed",
+      "Duration": 0.1199063,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.SelectEmptyManual_DoesNotWrite_AndPageChangeClearsSelection",
+      "Status": "Passed",
+      "Duration": 0.1169697,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "ProjectAllTime.Tests.Editor.M1304SelectionIntegrationTests.TitleLoad_CannotSwitchToSave",
+      "Status": "Passed",
+      "Duration": 0.1087911,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}
