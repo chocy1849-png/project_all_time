@@ -19,6 +19,7 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
         [SerializeField] private GameObject contentStateRoot;
         [SerializeField] private GameObject errorStateRoot;
         [SerializeField] private TMP_Text errorText;
+        [SerializeField] private TMP_Text progressText;
 
         private readonly List<VNAchievementItem> items = new();
         private VNAchievementService achievementService;
@@ -125,6 +126,12 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
             if (achievements == null)
                 return FailAndClear("Achievement service returned no projection list.");
             currentAchievements = achievements;
+            if (progressText != null)
+            {
+                var unlocked = 0;
+                foreach (var achievement in achievements) if (achievement != null && achievement.IsUnlocked) unlocked++;
+                progressText.text = "수집한 업적 " + unlocked + " / " + achievements.Count;
+            }
             if (achievements.Count == 0)
             {
                 selectedAchievementId = null;
@@ -238,6 +245,7 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
         {
             DeactivateAllItems();
             currentAchievements = null;
+            if (progressText != null) progressText.text = string.Empty;
             if (detailView != null) detailView.Clear();
             SetStateRoots(errorStateRoot == null, false, errorStateRoot != null, diagnostic);
             ResetScrollToTop();

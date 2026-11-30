@@ -12,6 +12,13 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
         [SerializeField] private Image fullImage;
         [SerializeField] private Button closeButton;
         [SerializeField] private TMP_Text titleText;
+        [SerializeField] private CanvasGroup underlyingContentGroup;
+        [SerializeField] private Button[] underlyingButtons;
+        private bool[] priorButtonStates;
+        private bool priorContentInteractable;
+        private GameObject priorFocus;
+        private bool underlyingStateCaptured;
+        public bool IsOpen => viewerCanvasGroup != null && viewerCanvasGroup.alpha > 0f;
 
         private void Awake()
         {
@@ -51,6 +58,17 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
                 return false;
             }
 
+            if (!IsOpen)
+            {
+                underlyingStateCaptured = true;
+                priorFocus = UnityEngine.EventSystems.EventSystem.current == null ? null : UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject;
+                if (underlyingContentGroup != null) { priorContentInteractable = underlyingContentGroup.interactable; underlyingContentGroup.interactable = false; }
+                if (underlyingButtons != null)
+                {
+                    priorButtonStates = new bool[underlyingButtons.Length];
+                    for (var i = 0; i < underlyingButtons.Length; i++) if (underlyingButtons[i] != null) { priorButtonStates[i] = underlyingButtons[i].interactable; underlyingButtons[i].interactable = false; }
+                }
+            }
             fullImage.preserveAspect = true;
             fullImage.sprite = sprite;
             fullImage.enabled = true;
@@ -58,11 +76,13 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
             viewerCanvasGroup.alpha = 1f;
             viewerCanvasGroup.interactable = true;
             viewerCanvasGroup.blocksRaycasts = true;
+            if (UnityEngine.EventSystems.EventSystem.current != null) UnityEngine.EventSystems.EventSystem.current.SetSelectedGameObject(closeButton.gameObject);
             return true;
         }
 
         public void Close()
         {
+            var wasOpen = IsOpen;
             if (viewerCanvasGroup != null)
             {
                 viewerCanvasGroup.alpha = 0f;
@@ -78,6 +98,16 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
             }
 
             if (titleText != null) titleText.text = string.Empty;
+            if (wasOpen && underlyingStateCaptured)
+            {
+                if (underlyingContentGroup != null) underlyingContentGroup.interactable = priorContentInteractable;
+                if (priorButtonStates != null && underlyingButtons != null)
+                    for (var i = 0; i < underlyingButtons.Length && i < priorButtonStates.Length; i++)
+                        if (underlyingButtons[i] != null) underlyingButtons[i].interactable = priorButtonStates[i];
+                if (priorFocus != null && priorFocus.activeInHierarchy && UnityEngine.EventSystems.EventSystem.current != null)
+                    UnityEngine.EventSystems.EventSystem.current.SetSelectedGameObject(priorFocus);
+                priorFocus = null; priorButtonStates = null; underlyingStateCaptured = false;
+            }
         }
 
         private void HandleCloseClicked() => Close();

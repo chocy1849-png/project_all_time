@@ -16,10 +16,12 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         [SerializeField] private float indentationPerLevel = 24f;
         [SerializeField] private GameObject completedIndicator;
         [SerializeField] private Button replayButton;
+        [SerializeField] private Button selectButton;
 
         private string entryId;
         private Action<string> replayRequested;
         private bool replayAvailable;
+        private Action<string> selectionRequested;
 
         private void Awake() => DisableChildInteraction();
         private void OnEnable() => DisableChildInteraction();
@@ -62,7 +64,8 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             VNTimelineEntryState state,
             int depth,
             bool canReplay,
-            Action<string> replayRequested)
+            Action<string> replayRequested,
+            Action<string> selected = null)
         {
             if (state != VNTimelineEntryState.Discovered && state != VNTimelineEntryState.Completed)
             {
@@ -77,6 +80,12 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             UnbindReplayButton();
             this.entryId = entryId;
             this.replayRequested = replayRequested;
+            selectionRequested = selected;
+            if (selectButton != null)
+            {
+                selectButton.onClick.RemoveListener(HandleSelected);
+                if (selectionRequested != null) selectButton.onClick.AddListener(HandleSelected);
+            }
             replayAvailable = state == VNTimelineEntryState.Completed &&
                               !string.IsNullOrWhiteSpace(entryId) &&
                               canReplay && replayRequested != null && replayButton != null;
@@ -111,13 +120,17 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             }
             SetActive(completedIndicator, false);
             UnbindReplayButton();
+            if (selectButton != null) selectButton.onClick.RemoveListener(HandleSelected);
+            selectionRequested = null;
+            SetSelected(false);
             DisableChildInteraction();
         }
 
         private void DisableChildInteraction()
         {
             foreach (var selectable in GetComponentsInChildren<Selectable>(true))
-                if (selectable != replayButton) selectable.interactable = false;
+                if (selectable != replayButton && selectable != selectButton) selectable.interactable = false;
+            if (selectButton != null) selectButton.interactable = selectionRequested != null;
             if (replayButton != null)
             {
                 replayButton.interactable = replayAvailable;
@@ -126,6 +139,17 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         }
 
         private void OnDestroy() => UnbindReplayButton();
+
+        public void SetSelected(bool selected)
+        {
+            var state = GetComponent<ProjectAllTime.VN.Dialogue.M13SharedControlState>();
+            if (state != null) state.SetActive(selected);
+        }
+
+        private void HandleSelected()
+        {
+            if (!string.IsNullOrWhiteSpace(entryId)) selectionRequested?.Invoke(entryId);
+        }
 
         private void HandleReplayClicked()
         {

@@ -16,6 +16,7 @@ namespace ProjectAllTime.VN.Records.Archive.UI
         [SerializeField] private TMP_Text summaryText;
         [SerializeField] private TMP_Text bodyText;
         [SerializeField] private Image optionalImage;
+        [SerializeField] private RectTransform bodyScrollRect;
 
         public bool TryValidateWiring(out string diagnostic)
         {
@@ -52,6 +53,12 @@ namespace ProjectAllTime.VN.Records.Archive.UI
             titleText.text = projection.DisplayTitle ?? string.Empty;
             summaryText.text = projection.Summary ?? string.Empty;
             bodyText.text = projection.Body ?? string.Empty;
+            if (bodyScrollRect != null)
+            {
+                var upper = bodyScrollRect.offsetMax;
+                upper.y = projection.OptionalImage == null ? -180f : -360f;
+                bodyScrollRect.offsetMax = upper;
+            }
             if (optionalImage != null)
             {
                 optionalImage.sprite = projection.OptionalImage;

@@ -19,6 +19,12 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
         [SerializeField] private VNCGGalleryViewer fullscreenViewer;
         [SerializeField] private GameObject errorStateRoot;
         [SerializeField] private TMP_Text errorText;
+        [SerializeField] private Button allFilterButton;
+        [SerializeField] private Button unlockedFilterButton;
+        [SerializeField] private Button lockedFilterButton;
+
+        private GalleryFilter filter;
+        private enum GalleryFilter { All, Unlocked, Locked }
 
         private readonly List<VNCGGalleryItem> items = new();
         private VNCGGalleryService galleryService;
@@ -34,6 +40,10 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
 
         private void OnEnable()
         {
+            allFilterButton?.onClick.AddListener(ShowAll);
+            unlockedFilterButton?.onClick.AddListener(ShowUnlocked);
+            lockedFilterButton?.onClick.AddListener(ShowLocked);
+            UpdateFilterIndicators();
             if (!initialized) return;
             if (fullscreenViewer != null) fullscreenViewer.Close();
             Refresh();
@@ -41,7 +51,40 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
 
         private void OnDisable()
         {
+            allFilterButton?.onClick.RemoveListener(ShowAll);
+            unlockedFilterButton?.onClick.RemoveListener(ShowUnlocked);
+            lockedFilterButton?.onClick.RemoveListener(ShowLocked);
             if (fullscreenViewer != null) fullscreenViewer.Close();
+        }
+
+        private void ShowAll() => SetFilter(GalleryFilter.All);
+        private void ShowUnlocked() => SetFilter(GalleryFilter.Unlocked);
+        private void ShowLocked() => SetFilter(GalleryFilter.Locked);
+        private void SetFilter(GalleryFilter value)
+        {
+            if (filter == value) return;
+            filter = value;
+            UpdateFilterIndicators();
+            var eventSystem = UnityEngine.EventSystems.EventSystem.current;
+            var previous = eventSystem == null ? null : eventSystem.currentSelectedGameObject;
+            if (initialized && isActiveAndEnabled) Refresh();
+            if (eventSystem != null && previous != null && !previous.activeInHierarchy)
+            {
+                var target = value == GalleryFilter.All ? allFilterButton : value == GalleryFilter.Unlocked ? unlockedFilterButton : lockedFilterButton;
+                if (target != null) eventSystem.SetSelectedGameObject(target.gameObject);
+            }
+        }
+        private void UpdateFilterIndicators()
+        {
+            SetFilterIndicator(allFilterButton, filter == GalleryFilter.All);
+            SetFilterIndicator(unlockedFilterButton, filter == GalleryFilter.Unlocked);
+            SetFilterIndicator(lockedFilterButton, filter == GalleryFilter.Locked);
+        }
+        private static void SetFilterIndicator(Button button, bool active)
+        {
+            if (button == null) return;
+            var state = button.GetComponent<ProjectAllTime.VN.Dialogue.M13SharedControlState>();
+            if (state != null) state.SetActive(active);
         }
 
         public bool Initialize(VNCGGalleryService service)
@@ -119,6 +162,17 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
 
             if (entries == null)
                 return FailAndClear("Gallery service returned no projection list.");
+
+            // Filter only the already-authorized projections. Never look up hidden catalog data.
+            var visible = new List<VNCGGalleryEntryProjection>();
+            foreach (var entry in entries)
+            {
+                if (entry == null) return FailAndClear("Gallery service returned a null entry projection.");
+                if (filter == GalleryFilter.All ||
+                    (filter == GalleryFilter.Unlocked && entry.IsUnlocked) ||
+                    (filter == GalleryFilter.Locked && !entry.IsUnlocked)) visible.Add(entry);
+            }
+            entries = visible;
 
             if (entries.Count == 0)
             {

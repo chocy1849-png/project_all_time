@@ -1,0 +1,10 @@
+# M13-05 Records UI specification
+
+The production `VN_Main` Records modal uses the M13 Direction B surfaces, existing M13 selection/focus components and Pretendard TMP assets. The shared shell contains four tabs and a reserved footer; the scene builder is `M1305RecordsSceneBuilder`. It adapts the existing scene and existing view controllers rather than introducing a parallel data or persistence layer.
+
+- **Timeline:** chapter list, visible runtime entry sequence and selected entry detail. The selected Replay action delegates eligibility and execution to the existing replay controller. Only runtime-projected entries are rendered; no catalog-only scenes or invented synopsis are introduced.
+- **Gallery:** a three-column scrollable grid uses gallery projections. Presentation filters preserve projected order and do not persist. Locked entries do not resolve the original image; the existing viewer owns its image, suppresses underlying controls and restores focus and interaction when dismissed.
+- **Archive:** category and entry navigation use the existing projections. The reader has its own masked ScrollRect and scrollbar, independent of the category and entry lists. Missing or locked content remains generic; an absent projected image does not reserve its space.
+- **Achievements:** a two-column collection and detail view bind existing projections. Progress is counted from the current projections; an identical geometric fallback replaces absent icons without assigning unique artwork or disclosing secret identity.
+
+Selection uses the existing M13 active treatment while keyboard focus remains separately indicated. The modal and nested viewer use the existing input routing. Replay isolation and all unlock decisions remain owned by existing services. Lists and scroll regions retain dynamic content rather than imposing catalog-size limits. Relative panel anchors and scroll lanes support the three requested 16:9 sizes; actual long-content and physical keyboard behavior should additionally be checked in standalone as described in the validation report.

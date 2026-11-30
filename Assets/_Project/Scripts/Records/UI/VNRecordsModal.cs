@@ -113,6 +113,15 @@ namespace ProjectAllTime.VN.Records.UI
             return true;
         }
 
+        public bool TryDismissNested()
+        {
+            if (!isOpen || ActiveTab != VNRecordsTab.Gallery || galleryRoot == null) return false;
+            var viewer = galleryRoot.GetComponentInChildren<ProjectAllTime.VN.Records.Gallery.UI.VNCGGalleryViewer>(true);
+            if (viewer == null || !viewer.IsOpen) return false;
+            viewer.Close();
+            return true;
+        }
+
         public bool TrySelectTab(VNRecordsTab tab)
         {
             if (!isOpen || !Enum.IsDefined(typeof(VNRecordsTab), tab)) return false;

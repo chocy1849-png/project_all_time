@@ -139,6 +139,54 @@ namespace ProjectAllTime.Tests.Editor
         }
 
         [Test]
+        public void M1305_FiltersUseProjectedUnlockStateWithoutLeakingOrWriting()
+        {
+            SeedCG("cg_open");
+            var writesBefore = writes;
+            var rig = CreateRig();
+            var service = CreateService(CreateGalleryCatalog(
+                new VNCGGalleryEntryDefinition("cg_open", "Open", 0),
+                new VNCGGalleryEntryDefinition("cg_secret", "Secret", 1, false)),
+                CreatePresentationCatalog("cg_open", "cg_secret"));
+            Assert.That(Initialize(rig, service), Is.True, rig.View.LastDiagnostic);
+            Assert.That(ActiveItems(rig), Has.Length.EqualTo(2));
+            var flags = BindingFlags.Instance | BindingFlags.NonPublic;
+            typeof(VNCGGalleryView).GetMethod("ShowLocked", flags).Invoke(rig.View, null);
+            var locked = ActiveItems(rig);
+            Assert.That(locked, Has.Length.EqualTo(1));
+            Assert.That(GetField<Image>(locked[0], "thumbnailImage").sprite, Is.Null);
+            Assert.That(GetField<TMP_Text>(locked[0], "titleText").text, Is.Empty);
+            typeof(VNCGGalleryView).GetMethod("ShowUnlocked", flags).Invoke(rig.View, null);
+            Assert.That(ActiveItems(rig), Has.Length.EqualTo(1));
+            Assert.That(GetField<TMP_Text>(ActiveItems(rig)[0], "titleText").text, Is.EqualTo("Open"));
+            typeof(VNCGGalleryView).GetMethod("ShowAll", flags).Invoke(rig.View, null);
+            Assert.That(ActiveItems(rig), Has.Length.EqualTo(2));
+            Assert.That(writes, Is.EqualTo(writesBefore));
+        }
+
+        [Test]
+        public void M1305_ViewerShieldsContentAndRestoresButtonStates()
+        {
+            var rig = CreateRig();
+            var viewer = rig.ViewerGroup.GetComponent<VNCGGalleryViewer>();
+            viewer.Close(); // Mirror the viewer's Awake in this EditMode fixture.
+            var content = rig.ContentState.AddComponent<CanvasGroup>();
+            var objectA = Own(new GameObject("enabled button", typeof(RectTransform), typeof(Image), typeof(Button)));
+            var objectB = Own(new GameObject("disabled button", typeof(RectTransform), typeof(Image), typeof(Button)));
+            var first = objectA.GetComponent<Button>(); var second = objectB.GetComponent<Button>(); second.interactable = false;
+            SetField(viewer, "underlyingContentGroup", content);
+            SetField(viewer, "underlyingButtons", new[] { first, second });
+            Assert.That(viewer.TryOpen(currentM3Sprite, "Open"), Is.True);
+            Assert.That(content.interactable, Is.False);
+            Assert.That(first.interactable, Is.False);
+            viewer.Close();
+            Assert.That(content.interactable, Is.True);
+            Assert.That(first.interactable, Is.True);
+            Assert.That(second.interactable, Is.False);
+            Assert.That(rig.ViewerImage.sprite, Is.Null);
+        }
+
+        [Test]
         public void UnlockedCell_UsesProjectionSpriteAndOpensFullscreenViewer()
         {
             SeedCG("cg_open");
