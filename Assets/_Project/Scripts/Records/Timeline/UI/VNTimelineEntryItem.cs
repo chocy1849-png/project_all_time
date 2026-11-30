@@ -17,6 +17,10 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         [SerializeField] private GameObject completedIndicator;
         [SerializeField] private Button replayButton;
         [SerializeField] private Button selectButton;
+        [SerializeField] private bool selectionOnly;
+        [SerializeField] private GameObject connectorAbove;
+        [SerializeField] private GameObject connectorBelow;
+        [SerializeField] private TMP_Text nodeMarker;
 
         private string entryId;
         private Action<string> replayRequested;
@@ -74,7 +78,8 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             }
 
             if (titleText != null) titleText.text = displayTitle ?? string.Empty;
-            if (stateText != null) stateText.text = state == VNTimelineEntryState.Completed ? "Completed" : "Discovered";
+            if (stateText != null) stateText.text = state == VNTimelineEntryState.Completed ? "완료" : "발견됨";
+            if (nodeMarker != null) nodeMarker.text = state == VNTimelineEntryState.Completed ? "●" : "○";
             SetActive(completedIndicator, state == VNTimelineEntryState.Completed);
 
             UnbindReplayButton();
@@ -86,7 +91,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
                 selectButton.onClick.RemoveListener(HandleSelected);
                 if (selectionRequested != null) selectButton.onClick.AddListener(HandleSelected);
             }
-            replayAvailable = state == VNTimelineEntryState.Completed &&
+            replayAvailable = !selectionOnly && state == VNTimelineEntryState.Completed &&
                               !string.IsNullOrWhiteSpace(entryId) &&
                               canReplay && replayRequested != null && replayButton != null;
             if (replayButton != null)
@@ -144,6 +149,12 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         {
             var state = GetComponent<ProjectAllTime.VN.Dialogue.M13SharedControlState>();
             if (state != null) state.SetActive(selected);
+        }
+
+        public void SetSequencePosition(int index, int count)
+        {
+            SetActive(connectorAbove, index > 0);
+            SetActive(connectorBelow, index + 1 < count);
         }
 
         private void HandleSelected()

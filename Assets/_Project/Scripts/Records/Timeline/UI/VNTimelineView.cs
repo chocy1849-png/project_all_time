@@ -151,6 +151,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             BindChapterItems(snapshot.Chapters, selectedChapterId);
             if (snapshot.Chapters.Count == 0)
             {
+                SetSelectedEntry(null);
                 SetStateRoots(globalEmpty: true, locked: false, empty: false, content: false);
                 ClearSelectedChapterText();
                 DeactivateEntryItems();
@@ -278,6 +279,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
                         LastDiagnostic = "Timeline runtime exposed an unsupported entry state.";
                         return false;
                     }
+                    item.SetSequencePosition(index, flattenedEntries.Count);
                     if (!item.gameObject.activeSelf) item.gameObject.SetActive(true);
                 }
                 else
@@ -384,11 +386,11 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
                 ? (entry.Value.State == VNTimelineEntryState.Completed ? "완료한 장면" : "발견한 장면")
                 : "장면을 선택하면 여기에 표시됩니다.";
             if (selectedReplayButton != null)
-                selectedReplayButton.interactable = entry.HasValue && replayController != null && replayController.CanReplay(entry.Value.EntryId);
+                selectedReplayButton.interactable = entry.HasValue && entry.Value.State == VNTimelineEntryState.Completed && replayController != null && replayController.CanReplay(entry.Value.EntryId);
         }
         private void ReplaySelected()
         {
-            if (!string.IsNullOrEmpty(selectedEntryId) && replayController != null && replayController.CanReplay(selectedEntryId))
+            if (!string.IsNullOrEmpty(selectedEntryId) && flattenedEntries.Exists(x => x.EntryId == selectedEntryId && x.State == VNTimelineEntryState.Completed) && replayController != null && replayController.CanReplay(selectedEntryId))
                 replayController.TryStartReplay(selectedEntryId);
         }
         private void HandleChapterSelected(string chapterId) => TrySelectChapter(chapterId);
@@ -423,6 +425,8 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         private bool FailAndClear(string diagnostic)
         {
             currentSnapshot = null;
+            selectedChapterId = null;
+            SetSelectedEntry(null);
             DeactivateChapterItems();
             DeactivateEntryItems();
             SetStateRoots(globalEmpty: false, locked: false, empty: false, content: false);
@@ -460,10 +464,10 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         {
             return state switch
             {
-                VNTimelineChapterState.Locked => "Locked",
-                VNTimelineChapterState.Available => "Available",
-                VNTimelineChapterState.InProgress => "In progress",
-                VNTimelineChapterState.Completed => "Completed",
+                VNTimelineChapterState.Locked => "잠김",
+                VNTimelineChapterState.Available => "열림",
+                VNTimelineChapterState.InProgress => "진행 중",
+                VNTimelineChapterState.Completed => "완료",
                 _ => string.Empty,
             };
         }

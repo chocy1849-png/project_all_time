@@ -168,22 +168,22 @@ namespace ProjectAllTime.Tests.Editor
             Assert.That(view.TrySelectChapter("chapter_locked"), Is.True);
             AssertStateRoots(globalEmpty: false, locked: true, empty: false, content: false);
             Assert.That(ActiveEntryItems(), Is.Zero);
-            Assert.That(selectedChapterState.text, Is.EqualTo("Locked"));
+            Assert.That(selectedChapterState.text, Is.EqualTo("잠김"));
 
             Assert.That(view.TrySelectChapter("chapter_available"), Is.True);
             AssertStateRoots(globalEmpty: false, locked: false, empty: true, content: false);
             Assert.That(ActiveEntryItems(), Is.Zero);
-            Assert.That(selectedChapterState.text, Is.EqualTo("Available"));
+            Assert.That(selectedChapterState.text, Is.EqualTo("열림"));
 
             Assert.That(view.TrySelectChapter("chapter_progress"), Is.True);
             AssertStateRoots(globalEmpty: false, locked: false, empty: false, content: true);
             Assert.That(ActiveEntryItems(), Is.EqualTo(1));
-            Assert.That(selectedChapterState.text, Is.EqualTo("In progress"));
+            Assert.That(selectedChapterState.text, Is.EqualTo("진행 중"));
 
             Assert.That(view.TrySelectChapter("chapter_completed"), Is.True);
             AssertStateRoots(globalEmpty: false, locked: false, empty: false, content: true);
             Assert.That(ActiveEntryItems(), Is.EqualTo(1));
-            Assert.That(selectedChapterState.text, Is.EqualTo("Completed"));
+            Assert.That(selectedChapterState.text, Is.EqualTo("완료"));
             Assert.That(AllRenderedText(), Does.Not.Contain("%"));
             Assert.That(AllRenderedText(), Does.Not.Contain("/"));
         }
@@ -204,7 +204,7 @@ namespace ProjectAllTime.Tests.Editor
             Assert.That(ActiveEntryItems(), Is.EqualTo(4));
             var rows = EntryRows();
             CollectionAssert.AreEqual(new[] { "A", "B", "D", "C" }, rows.Select(row => EntryTitle(row)).ToArray());
-            CollectionAssert.AreEqual(new[] { "Discovered", "Discovered", "Discovered", "Discovered" },
+            CollectionAssert.AreEqual(new[] { "발견됨", "발견됨", "발견됨", "발견됨" },
                 rows.Select(row => EntryState(row)).ToArray());
             CollectionAssert.AreEqual(new[] { 0f, 24f, 48f, 24f }, rows.Select(row => IndentationWidth(row)).ToArray());
         }
@@ -301,18 +301,18 @@ namespace ProjectAllTime.Tests.Editor
             SeedChapter("chapter_b");
             var runtime = Runtime(catalog);
             Assert.That(view.Initialize(runtime), Is.True);
-            Assert.That(selectedChapterState.text, Is.EqualTo("Available"));
+            Assert.That(selectedChapterState.text, Is.EqualTo("열림"));
             Assert.That(view.TrySelectChapter("chapter_b"), Is.True);
 
             view.gameObject.SetActive(false);
             SeedLine("line:a");
             view.gameObject.SetActive(true);
             InvokePrivateNoArguments(view, "OnEnable");
-            Assert.That(selectedChapterState.text, Is.EqualTo("Available"));
+            Assert.That(selectedChapterState.text, Is.EqualTo("열림"));
             Assert.That(view.SelectedChapterId, Is.EqualTo("chapter_b"));
 
             Assert.That(view.TrySelectChapter("chapter_a"), Is.True);
-            Assert.That(selectedChapterState.text, Is.EqualTo("In progress"),
+            Assert.That(selectedChapterState.text, Is.EqualTo("진행 중"),
                 "The reactivation refresh used a newly built snapshot rather than stale state.");
         }
 
@@ -361,24 +361,24 @@ namespace ProjectAllTime.Tests.Editor
             SeedChapter("chapter_m8");
             var runtime = Runtime(catalog);
             Assert.That(view.Initialize(runtime), Is.True);
-            Assert.That(selectedChapterState.text, Is.EqualTo("Available"));
+            Assert.That(selectedChapterState.text, Is.EqualTo("열림"));
             Assert.That(ActiveEntryItems(), Is.Zero);
 
             SeedLine(M8ReadLine);
             Assert.That(view.Refresh(), Is.True);
-            Assert.That(selectedChapterState.text, Is.EqualTo("In progress"));
+            Assert.That(selectedChapterState.text, Is.EqualTo("진행 중"));
             CollectionAssert.AreEqual(new[] { "First pass" }, EntryRows().Select(EntryTitle).ToArray());
-            CollectionAssert.AreEqual(new[] { "Discovered" }, EntryRows().Select(EntryState).ToArray());
+            CollectionAssert.AreEqual(new[] { "발견됨" }, EntryRows().Select(EntryState).ToArray());
 
             SeedLine(M8FirstPassLine);
             Assert.That(view.Refresh(), Is.True);
             CollectionAssert.AreEqual(new[] { "First pass", "Completion" }, EntryRows().Select(EntryTitle).ToArray());
-            CollectionAssert.AreEqual(new[] { "Completed", "Discovered" }, EntryRows().Select(EntryState).ToArray());
+            CollectionAssert.AreEqual(new[] { "완료", "발견됨" }, EntryRows().Select(EntryState).ToArray());
 
             SeedLine(M8CompletionLine);
             Assert.That(view.Refresh(), Is.True);
-            Assert.That(selectedChapterState.text, Is.EqualTo("Completed"));
-            CollectionAssert.AreEqual(new[] { "Completed", "Completed" }, EntryRows().Select(EntryState).ToArray());
+            Assert.That(selectedChapterState.text, Is.EqualTo("완료"));
+            CollectionAssert.AreEqual(new[] { "완료", "완료" }, EntryRows().Select(EntryState).ToArray());
         }
 
         [Test]
@@ -427,7 +427,7 @@ namespace ProjectAllTime.Tests.Editor
             Assert.That(item.Bind("entry_visible", "Visible", VNTimelineEntryState.Completed, 3, true,
                 entryId => invokedEntryId = entryId), Is.True);
             Assert.That(title.text, Is.EqualTo("Visible"));
-            Assert.That(state.text, Is.EqualTo("Completed"));
+            Assert.That(state.text, Is.EqualTo("완료"));
             Assert.That(childButton.interactable, Is.False);
             Assert.That(replayButton.gameObject.activeSelf, Is.True);
             Assert.That(replayButton.interactable, Is.True);

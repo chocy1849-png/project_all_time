@@ -58,6 +58,8 @@ namespace ProjectAllTime.VN.Records.Archive.UI
                 var upper = bodyScrollRect.offsetMax;
                 upper.y = projection.OptionalImage == null ? -180f : -360f;
                 bodyScrollRect.offsetMax = upper;
+                var scroll = bodyScrollRect.GetComponent<ScrollRect>();
+                if (scroll != null) scroll.verticalNormalizedPosition = 1f;
             }
             if (optionalImage != null)
             {

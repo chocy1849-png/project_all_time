@@ -81,5 +81,55 @@ namespace ProjectAllTime.Tests.Editor
             }
             finally { Object.DestroyImmediate(detail.gameObject); }
         }
+        [Test] public void TimelineFailure_ClearsSelectedDetailAndDisablesReplay()
+        {
+            var view = Object.Instantiate(Find<VNTimelineView>());
+            try
+            {
+                var title = (TMPro.TMP_Text)Field(view, "selectedEntryTitleText");
+                var action = (Button)Field(view, "selectedReplayButton");
+                title.text = "이전 장면";
+                action.interactable = true;
+                view.GetType().GetMethod("FailAndClear", BindingFlags.Instance | BindingFlags.NonPublic).Invoke(view, new object[] { "test" });
+                Assert.That(title.text, Is.EqualTo("선택된 장면 없음"));
+                Assert.That(action.interactable, Is.False);
+            }
+            finally { Object.DestroyImmediate(view.gameObject); }
+        }
+        [Test] public void ProductionTimelineMarkers_TerminateAtVisibleSequenceEnds()
+        {
+            var view = Find<VNTimelineView>();
+            var template = (VNTimelineEntryItem)Field(view, "entryItemPrefab");
+            var item = Object.Instantiate(template);
+            try
+            {
+                var above = (GameObject)Field(item, "connectorAbove");
+                var below = (GameObject)Field(item, "connectorBelow");
+                Assert.That(Field(item, "selectionOnly"), Is.EqualTo(true));
+                item.SetSequencePosition(0, 1);
+                Assert.That(above.activeSelf || below.activeSelf, Is.False);
+                item.SetSequencePosition(1, 3);
+                Assert.That(above.activeSelf && below.activeSelf, Is.True);
+                item.SetSequencePosition(2, 3);
+                Assert.That(above.activeSelf && !below.activeSelf, Is.True);
+            }
+            finally { Object.DestroyImmediate(item.gameObject); }
+        }
+        [Test] public void AchievementProgress_UsesClampedProjectedFraction()
+        {
+            var view = Object.Instantiate(Find<VNAchievementsView>());
+            try
+            {
+                var fill = (Image)Field(view, "progressFill");
+                var set = view.GetType().GetMethod("SetProgress", BindingFlags.Instance | BindingFlags.NonPublic);
+                set.Invoke(view, new object[] { .5f });
+                Assert.That(fill.rectTransform.anchorMax.x, Is.EqualTo(.5f).Within(.001f));
+                set.Invoke(view, new object[] { 0f });
+                Assert.That(fill.rectTransform.anchorMax.x, Is.Zero);
+                set.Invoke(view, new object[] { 2f });
+                Assert.That(fill.rectTransform.anchorMax.x, Is.EqualTo(1f));
+            }
+            finally { Object.DestroyImmediate(view.gameObject); }
+        }
     }
 }

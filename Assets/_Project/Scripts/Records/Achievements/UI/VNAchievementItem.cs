@@ -65,6 +65,7 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
             if (selectedIndicator != null) selectedIndicator.SetActive(selected);
 
             var isSecretLocked = !projection.IsUnlocked && projection.DisplayTitle == null;
+            SetGenericBadge(transform, projection.IsUnlocked, isSecretLocked, projection.OptionalIcon != null && !isSecretLocked);
             if (secretLockedIndicator != null) secretLockedIndicator.SetActive(isSecretLocked);
 
             var title = projection.DisplayTitle;
@@ -105,6 +106,17 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
             iconImage.preserveAspect = true;
             iconImage.enabled = sprite != null;
             iconImage.gameObject.SetActive(sprite != null);
+        }
+
+        internal static void SetGenericBadge(Transform root, bool unlocked, bool secret, bool hasIcon)
+        {
+            var badge = root.Find("M13_GenericBadge");
+            if (badge == null) return;
+            badge.gameObject.SetActive(!hasIcon);
+            var image = badge.GetComponent<Image>();
+            if (image != null) image.color = unlocked ? new Color32(115, 107, 81, 255) : new Color32(72, 84, 81, 255);
+            var glyph = badge.GetComponentInChildren<TMP_Text>(true);
+            if (glyph != null) { glyph.text = secret ? "?" : unlocked ? "◆" : "◇"; glyph.color = unlocked ? new Color32(235, 211, 169, 255) : new Color32(185, 199, 193, 255); }
         }
 
         private void RegisterClickListener()

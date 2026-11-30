@@ -89,10 +89,10 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         {
             return state switch
             {
-                VNTimelineChapterState.Locked => "Locked",
-                VNTimelineChapterState.Available => "Available",
-                VNTimelineChapterState.InProgress => "In progress",
-                VNTimelineChapterState.Completed => "Completed",
+                VNTimelineChapterState.Locked => "잠김",
+                VNTimelineChapterState.Available => "열림",
+                VNTimelineChapterState.InProgress => "진행 중",
+                VNTimelineChapterState.Completed => "완료",
                 _ => string.Empty,
             };
         }

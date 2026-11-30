@@ -45,6 +45,8 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
 
             ClearMetadata();
             detailRoot.SetActive(true);
+            var secret = !projection.IsUnlocked && projection.DisplayTitle == null;
+            VNAchievementItem.SetGenericBadge(detailRoot.transform, projection.IsUnlocked, secret, projection.OptionalIcon != null && !secret);
 
             if (projection.IsUnlocked)
             {
