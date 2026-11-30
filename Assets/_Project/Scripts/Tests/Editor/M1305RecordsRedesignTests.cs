@@ -5,6 +5,7 @@ using ProjectAllTime.VN.Records.UI;
 using ProjectAllTime.VN.Records.Gallery.UI;
 using ProjectAllTime.VN.Records.Timeline.UI;
 using ProjectAllTime.VN.Records.Archive.UI;
+using ProjectAllTime.VN.Records.Archive;
 using ProjectAllTime.VN.Records.Achievements.UI;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -61,6 +62,24 @@ namespace ProjectAllTime.Tests.Editor
             Assert.That(Field(timeline,"selectedEntryTitleText"), Is.Not.Null);
             Assert.That(Field(timeline,"selectedReplayButton"), Is.Not.Null);
             Assert.That(Field(Find<VNAchievementsView>(),"progressText"), Is.Not.Null);
+        }
+        [Test] public void ArchiveDetail_LockedProjectionClearsPreviouslyDisplayedContent()
+        {
+            var detail = Object.Instantiate(Find<VNArchiveDetailView>());
+            try
+            {
+                var ctor = typeof(VNArchiveEntryProjection).GetConstructors(BindingFlags.Instance | BindingFlags.NonPublic).Single();
+                var unlocked = (VNArchiveEntryProjection)ctor.Invoke(new object[] { "test", "people", "제목", "요약", "긴 문서 본문", null, 0, true });
+                var locked = (VNArchiveEntryProjection)ctor.Invoke(new object[] { "hidden", "people", null, null, null, null, 1, false });
+                Assert.That(detail.Bind(unlocked, out var diagnostic), Is.True, diagnostic);
+                Assert.That(((TMPro.TMP_Text)Field(detail, "bodyText")).text, Is.EqualTo("긴 문서 본문"));
+                Assert.That(detail.Bind(locked, out diagnostic), Is.True, diagnostic);
+                Assert.That(((TMPro.TMP_Text)Field(detail, "titleText")).text, Is.Empty);
+                Assert.That(((TMPro.TMP_Text)Field(detail, "summaryText")).text, Is.Empty);
+                Assert.That(((TMPro.TMP_Text)Field(detail, "bodyText")).text, Is.Empty);
+                Assert.That(((Image)Field(detail, "optionalImage")).sprite, Is.Null);
+            }
+            finally { Object.DestroyImmediate(detail.gameObject); }
         }
     }
 }
