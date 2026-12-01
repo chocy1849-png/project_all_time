@@ -16,6 +16,11 @@ namespace ProjectAllTime.VN.Dialogue
         [SerializeField] private Image speakerRule;
         [SerializeField] private GameObject divider;
 
+        private VNBacklogEntry boundEntry;
+        private bool hasBinding;
+        private float placedWidth = -1;
+        private float placedTop;
+        private float placedHeight;
         private bool isLatest;
         private bool isNarration;
         private DialogueLayout dialogueLayout;
@@ -27,6 +32,10 @@ namespace ProjectAllTime.VN.Dialogue
 
         public void Bind(VNBacklogEntry entry, bool latest)
         {
+            if (hasBinding && ReferenceEquals(boundEntry, entry) && isLatest == latest) return;
+            hasBinding = true;
+            boundEntry = entry;
+            placedWidth = -1;
             var narration = entry == null || entry.IsNarration;
             isNarration = narration;
             isLatest = latest;
@@ -53,6 +62,10 @@ namespace ProjectAllTime.VN.Dialogue
         internal float Place(float top, float width)
         {
             if (latestSurface == null) return 0f;
+            if (Mathf.Approximately(width, placedWidth) && Mathf.Approximately(top, placedTop))
+                return placedHeight;
+            placedWidth = width;
+            placedTop = top;
             const float speakerWidth = 158f * 1.2f;
             var bodyWidth = Mathf.Max(1f, width - 237f * 1.2f);
             var speakerHeight = Mathf.Ceil(speakerNameText.GetPreferredValues(speakerNameText.text,
@@ -73,7 +86,8 @@ namespace ProjectAllTime.VN.Dialogue
                 PlaceText(speakerRule.rectTransform, 9.6f, padding, 2.4f, speakerHeight + speakerOffset);
             if (isLatest)
                 PlaceText((RectTransform)latestTag.transform, 247.2f, padding + bodyHeight + 18f, 180f, 20.4f);
-            return height + gap;
+            placedHeight = height + gap;
+            return placedHeight;
         }
 
         private float MeasureDialogue(float width)
