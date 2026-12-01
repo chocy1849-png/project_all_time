@@ -12,6 +12,7 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
     {
         [SerializeField] private Button button;
         [SerializeField] private TMP_Text titleText;
+        [SerializeField] private TMP_Text descriptionText;
         [SerializeField] private GameObject lockedIndicator;
         [SerializeField] private GameObject unlockedIndicator;
         [SerializeField] private Image iconImage;
@@ -72,6 +73,7 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
             if (isSecretLocked)
                 title = string.IsNullOrWhiteSpace(secretLockedPlaceholder) ? "???" : secretLockedPlaceholder;
             titleText.text = title ?? string.Empty;
+            if (descriptionText != null) descriptionText.text = isSecretLocked ? "아직 공개되지 않은 업적" : projection.Description ?? "아직 달성하지 않은 업적";
             titleText.gameObject.SetActive(title != null);
 
             var projectedIcon = isSecretLocked ? null : projection.OptionalIcon;
@@ -92,6 +94,7 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
                 titleText.gameObject.SetActive(false);
             }
             SetIcon(null);
+            if (descriptionText != null) descriptionText.text = string.Empty;
             if (lockedIndicator != null) lockedIndicator.SetActive(true);
             if (unlockedIndicator != null) unlockedIndicator.SetActive(false);
             if (selectedIndicator != null) selectedIndicator.SetActive(false);
