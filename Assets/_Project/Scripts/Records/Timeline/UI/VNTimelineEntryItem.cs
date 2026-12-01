@@ -21,6 +21,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         [SerializeField] private GameObject connectorAbove;
         [SerializeField] private GameObject connectorBelow;
         [SerializeField] private TMP_Text nodeMarker;
+        [SerializeField] private TMP_Text sequenceMetadata;
 
         private string entryId;
         private Action<string> replayRequested;
@@ -79,7 +80,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
 
             if (titleText != null) titleText.text = displayTitle ?? string.Empty;
             if (stateText != null) stateText.text = state == VNTimelineEntryState.Completed ? "완료" : "발견됨";
-            if (nodeMarker != null) nodeMarker.text = state == VNTimelineEntryState.Completed ? "●" : "○";
+
             SetActive(completedIndicator, state == VNTimelineEntryState.Completed);
 
             UnbindReplayButton();
@@ -117,6 +118,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         {
             if (titleText != null) titleText.text = string.Empty;
             if (stateText != null) stateText.text = string.Empty;
+            if (sequenceMetadata != null) sequenceMetadata.text = string.Empty;
             if (indentationSpacer != null)
             {
                 indentationSpacer.minWidth = 0f;
@@ -149,10 +151,15 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         {
             var state = GetComponent<ProjectAllTime.VN.Dialogue.M13SharedControlState>();
             if (state != null) state.SetActive(selected);
+            if (nodeMarker == null) return;
+            nodeMarker.text = selected ? "●" : "○";
+            nodeMarker.color = selected ? new Color32(215, 184, 138, 255) : new Color32(131, 183, 173, 255);
         }
 
         public void SetSequencePosition(int index, int count)
         {
+            if (sequenceMetadata != null)
+                sequenceMetadata.text = $"SCENE {index + 1:00} · {stateText?.text}";
             SetActive(connectorAbove, index > 0);
             SetActive(connectorBelow, index + 1 < count);
         }

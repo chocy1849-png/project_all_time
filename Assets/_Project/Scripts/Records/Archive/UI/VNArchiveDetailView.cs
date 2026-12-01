@@ -17,6 +17,7 @@ namespace ProjectAllTime.VN.Records.Archive.UI
         [SerializeField] private TMP_Text bodyText;
         [SerializeField] private Image optionalImage;
         [SerializeField] private RectTransform bodyScrollRect;
+        [SerializeField] private GameObject summaryCallout;
 
         public bool TryValidateWiring(out string diagnostic)
         {
@@ -53,14 +54,7 @@ namespace ProjectAllTime.VN.Records.Archive.UI
             titleText.text = projection.DisplayTitle ?? string.Empty;
             summaryText.text = projection.Summary ?? string.Empty;
             bodyText.text = projection.Body ?? string.Empty;
-            if (bodyScrollRect != null)
-            {
-                var upper = bodyScrollRect.offsetMax;
-                upper.y = projection.OptionalImage == null ? -180f : -360f;
-                bodyScrollRect.offsetMax = upper;
-                var scroll = bodyScrollRect.GetComponent<ScrollRect>();
-                if (scroll != null) scroll.verticalNormalizedPosition = 1f;
-            }
+            if (summaryCallout != null) summaryCallout.SetActive(!string.IsNullOrWhiteSpace(projection.Summary));
             if (optionalImage != null)
             {
                 optionalImage.sprite = projection.OptionalImage;
@@ -71,6 +65,13 @@ namespace ProjectAllTime.VN.Records.Archive.UI
 
             lockedStateRoot.SetActive(false);
             unlockedContentRoot.SetActive(true);
+            if (bodyScrollRect != null && bodyScrollRect.TryGetComponent<ScrollRect>(out var scroll))
+            {
+                scroll.StopMovement();
+                if (scroll.content != null)
+                    LayoutRebuilder.ForceRebuildLayoutImmediate(scroll.content);
+                scroll.verticalNormalizedPosition = 1f;
+            }
             diagnostic = null;
             return true;
         }

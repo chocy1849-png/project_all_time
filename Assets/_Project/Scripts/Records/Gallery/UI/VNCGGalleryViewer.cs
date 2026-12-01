@@ -11,6 +11,8 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
         [SerializeField] private CanvasGroup viewerCanvasGroup;
         [SerializeField] private Image fullImage;
         [SerializeField] private Button closeButton;
+        [SerializeField] private Button topCloseButton;
+        [SerializeField] private RectTransform dialog;
         [SerializeField] private TMP_Text titleText;
         [SerializeField] private CanvasGroup underlyingContentGroup;
         [SerializeField] private Button[] underlyingButtons;
@@ -28,14 +30,14 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
 
         private void OnEnable()
         {
-            if (closeButton == null) return;
-            closeButton.onClick.RemoveListener(HandleCloseClicked);
-            closeButton.onClick.AddListener(HandleCloseClicked);
+            closeButton?.onClick.AddListener(HandleCloseClicked);
+            topCloseButton?.onClick.AddListener(HandleCloseClicked);
         }
 
         private void OnDisable()
         {
-            if (closeButton != null) closeButton.onClick.RemoveListener(HandleCloseClicked);
+            closeButton?.onClick.RemoveListener(HandleCloseClicked);
+            topCloseButton?.onClick.RemoveListener(HandleCloseClicked);
             Close();
         }
 
@@ -71,6 +73,7 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
             }
             fullImage.preserveAspect = true;
             fullImage.sprite = sprite;
+            ResizeDialog();
             fullImage.enabled = true;
             titleText.text = displayTitle ?? string.Empty;
             viewerCanvasGroup.alpha = 1f;
@@ -108,6 +111,23 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
                     UnityEngine.EventSystems.EventSystem.current.SetSelectedGameObject(priorFocus);
                 priorFocus = null; priorButtonStates = null; underlyingStateCaptured = false;
             }
+        }
+
+        private void OnRectTransformDimensionsChange()
+        {
+            if (IsOpen) ResizeDialog();
+        }
+
+        private void ResizeDialog()
+        {
+            if (dialog == null || fullImage == null || fullImage.sprite == null) return;
+            var stage = (RectTransform)transform;
+            const float units = 1.2f;
+            var width = Mathf.Min(880 * units, stage.rect.width - 48 * units);
+            var imageAspect = fullImage.sprite.rect.width / fullImage.sprite.rect.height;
+            var imageHeight = Mathf.Min((width - 44 * units) / imageAspect, 540 * units);
+            var height = Mathf.Min(imageHeight + 130 * units, stage.rect.height - 48 * units);
+            dialog.sizeDelta = new Vector2(width, height);
         }
 
         private void HandleCloseClicked() => Close();

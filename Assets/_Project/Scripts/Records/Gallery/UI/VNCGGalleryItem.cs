@@ -16,6 +16,7 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
         [SerializeField] private GameObject lockedRoot;
         [SerializeField] private TMP_Text titleText;
         [SerializeField] private GameObject lockIndicator;
+        [SerializeField] private GameObject availableCaption;
 
         private Action<Sprite, string> onUnlockedSelected;
         private Sprite boundSprite;
@@ -69,11 +70,14 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
                 unlockedRoot.SetActive(true);
                 lockedRoot.SetActive(false);
                 thumbnailImage.sprite = boundSprite;
+                var cover = thumbnailImage.GetComponent<AspectRatioFitter>();
+                if (cover != null) cover.aspectRatio = boundSprite.rect.width / boundSprite.rect.height;
                 thumbnailImage.preserveAspect = true;
                 thumbnailImage.enabled = true;
                 SetTitle(boundTitle);
                 button.interactable = true;
                 if (lockIndicator != null) lockIndicator.SetActive(false);
+                if (availableCaption != null) availableCaption.SetActive(true);
                 diagnostic = null;
                 return true;
             }
@@ -86,7 +90,7 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
             thumbnailImage.sprite = null;
             thumbnailImage.enabled = false;
             thumbnailImage.preserveAspect = true;
-            SetTitle(projection.DisplayTitle);
+            SetTitle(availableCaption != null ? "미공개 CG" : projection.DisplayTitle);
             button.interactable = false;
             if (lockIndicator != null) lockIndicator.SetActive(true);
             diagnostic = null;
@@ -95,6 +99,7 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
 
         public void Unbind()
         {
+            if (availableCaption != null) availableCaption.SetActive(false);
             isUnlocked = false;
             boundSprite = null;
             boundTitle = null;

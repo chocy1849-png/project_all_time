@@ -23,6 +23,8 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
         [SerializeField] private Button unlockedFilterButton;
         [SerializeField] private Button lockedFilterButton;
 
+        [SerializeField] private TMP_Text collectionCount;
+
         private GalleryFilter filter;
         private enum GalleryFilter { All, Unlocked, Locked }
 
@@ -165,13 +167,16 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
 
             // Filter only the already-authorized projections. Never look up hidden catalog data.
             var visible = new List<VNCGGalleryEntryProjection>();
+            var discovered = 0;
             foreach (var entry in entries)
             {
                 if (entry == null) return FailAndClear("Gallery service returned a null entry projection.");
+                if (entry.IsUnlocked) discovered++;
                 if (filter == GalleryFilter.All ||
                     (filter == GalleryFilter.Unlocked && entry.IsUnlocked) ||
                     (filter == GalleryFilter.Locked && !entry.IsUnlocked)) visible.Add(entry);
             }
+            if (collectionCount != null) collectionCount.text = $"발견한 그림 {discovered} / {entries.Count}";
             entries = visible;
 
             if (entries.Count == 0)
@@ -226,6 +231,7 @@ namespace ProjectAllTime.VN.Records.Gallery.UI
             SetStateRoots(empty: errorStateRoot == null, content: false, error: errorStateRoot != null,
                 diagnostic: diagnostic);
             ResetScrollToTop();
+            if (collectionCount != null) collectionCount.text = string.Empty;
             LastDiagnostic = diagnostic;
             return false;
         }

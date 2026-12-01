@@ -18,6 +18,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         [SerializeField] private ScrollRect entryScrollRect;
         [SerializeField] private Transform entryContent;
         [SerializeField] private VNTimelineEntryItem entryItemPrefab;
+        [SerializeField] private Transform chapterGuidance;
         [SerializeField] private TMP_Text selectedChapterTitleText;
         [SerializeField] private GameObject globalEmptyStateRoot;
         [SerializeField] private GameObject chapterLockedStateRoot;
@@ -245,6 +246,11 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         private void BindChapterItems(IReadOnlyList<VNTimelineChapterRuntime> chapters, string selectedId)
         {
             EnsureChapterPool(chapters.Count);
+            if (chapterGuidance != null)
+            {
+                chapterGuidance.gameObject.SetActive(chapters.Count > 0);
+                chapterGuidance.SetAsLastSibling();
+            }
             for (var index = 0; index < chapterItems.Count; index++)
             {
                 var item = chapterItems[index];

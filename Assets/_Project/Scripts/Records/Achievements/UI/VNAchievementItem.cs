@@ -117,9 +117,9 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
             if (badge == null) return;
             badge.gameObject.SetActive(!hasIcon);
             var image = badge.GetComponent<Image>();
-            if (image != null) image.color = unlocked ? new Color32(115, 107, 81, 255) : new Color32(72, 84, 81, 255);
+            if (image != null) image.color = unlocked ? new Color32(211, 179, 133, 255) : new Color32(82, 95, 95, 255);
             var glyph = badge.GetComponentInChildren<TMP_Text>(true);
-            if (glyph != null) { glyph.text = secret ? "?" : unlocked ? "◆" : "◇"; glyph.color = unlocked ? new Color32(235, 211, 169, 255) : new Color32(185, 199, 193, 255); }
+            if (glyph != null) { glyph.text = secret ? "?" : unlocked ? "◆" : "◇"; glyph.color = unlocked ? new Color32(46, 53, 54, 255) : new Color32(185, 199, 193, 255); }
         }
 
         private void RegisterClickListener()

@@ -131,5 +131,76 @@ namespace ProjectAllTime.Tests.Editor
             }
             finally { Object.DestroyImmediate(view.gameObject); }
         }
+        [TestCase(1280, 720)]
+        [TestCase(1600, 900)]
+        [TestCase(1920, 1080)]
+        public void ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(int width, int height)
+        {
+            var original = Find<VNRecordsModal>();
+            var scaler = original.GetComponentInParent<CanvasScaler>(true);
+            var stageObject = new GameObject("Records geometry stage", typeof(RectTransform));
+            try
+            {
+                var stage = stageObject.GetComponent<RectTransform>();
+                stage.sizeDelta = scaler.referenceResolution;
+                stage.localScale = new Vector3(width / scaler.referenceResolution.x,
+                    height / scaler.referenceResolution.y, 1);
+                var modal = Object.Instantiate(original, stage, false);
+                var panel = (RectTransform)modal.transform.Find("Panel");
+                var content = panel.Find("Content");
+                AssertBounds(panel, stage, 78, 38, 1444, 823);
+
+                var timeline = content.Find("TimelineRoot");
+                AssertBounds(timeline.Find("ChaptersPane"), stage, 110, 304, 265, 491);
+                AssertBounds(timeline.Find("TimelinePane"), stage, 389, 304, 600, 491);
+                AssertBounds(timeline.Find("M13_SelectedEntry"), stage, 1003, 304, 487, 491);
+
+                var archive = content.Find("ArchiveRoot");
+                AssertBounds(archive.Find("CategoryPane"), stage, 110, 304, 250, 491);
+                AssertBounds(archive.Find("ContentState/EntryPane"), stage, 374, 304, 340, 491);
+                AssertBounds(archive.Find("ContentState/DetailPane"), stage, 728, 304, 762, 491);
+
+                var achievements = content.Find("AchievementsRoot");
+                AssertBounds(achievements.Find("ContentState/RecordsCollection"), stage, 110, 304, 1035, 491);
+                AssertBounds(achievements.Find("ContentState/DetailPane"), stage, 1160, 304, 330, 491);
+
+                var overlay = modal.transform.Find("FullscreenViewer");
+                AssertBounds(overlay, stage, 0, 0, 1600, 900);
+                AssertBounds(overlay.Find("Dimmer"), stage, 0, 0, 1600, 900);
+
+                var gallery = content.Find("GalleryRoot");
+                gallery.gameObject.SetActive(true);
+                var galleryState = gallery.Find("ContentState");
+                galleryState.gameObject.SetActive(true);
+                var grid = (RectTransform)galleryState.Find("GalleryScroll/Viewport/Content");
+                var template = gallery.Find("Templates/GalleryItemTemplate");
+                var cards = Enumerable.Range(0, 6).Select(_ => Object.Instantiate(template, grid)).ToArray();
+                foreach (var card in cards) card.gameObject.SetActive(true);
+                LayoutRebuilder.ForceRebuildLayoutImmediate(grid);
+                AssertBounds(cards[0], stage, 110, 359, 450, 210.5f);
+                AssertBounds(cards[2], stage, 1040, 359, 450, 210.5f);
+                AssertBounds(cards[5], stage, 1040, 584.5f, 450, 210.5f);
+            }
+            finally
+            {
+                Object.DestroyImmediate(stageObject);
+            }
+        }
+
+        private static void AssertBounds(Transform target, RectTransform stage,
+            float x, float y, float width, float height)
+        {
+            Assert.That(target, Is.Not.Null);
+            var stageCorners = new Vector3[4];
+            stage.GetWorldCorners(stageCorners);
+            var corners = new Vector3[4];
+            ((RectTransform)target).GetWorldCorners(corners);
+            var pixelsToDesignX = 1600f / (stageCorners[2].x - stageCorners[0].x);
+            var pixelsToDesignY = 900f / (stageCorners[2].y - stageCorners[0].y);
+            Assert.That((corners[0].x - stageCorners[0].x) * pixelsToDesignX, Is.EqualTo(x).Within(1), target.name + " x");
+            Assert.That((stageCorners[2].y - corners[2].y) * pixelsToDesignY, Is.EqualTo(y).Within(1), target.name + " y");
+            Assert.That((corners[2].x - corners[0].x) * pixelsToDesignX, Is.EqualTo(width).Within(1), target.name + " width");
+            Assert.That((corners[2].y - corners[0].y) * pixelsToDesignY, Is.EqualTo(height).Within(1), target.name + " height");
+        }
     }
 }
