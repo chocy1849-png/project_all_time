@@ -187,6 +187,61 @@ namespace ProjectAllTime.Tests.Editor
             }
         }
 
+        [TestCase("TimelineRoot/Templates/TimelineChapterItemTemplate")]
+        [TestCase("ArchiveRoot/Templates/ArchiveCategoryItemTemplate")]
+        [TestCase("ArchiveRoot/Templates/ArchiveEntryItemTemplate")]
+        public void ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(string path)
+        {
+            var template = Find<VNRecordsModal>().transform.Find("Panel/Content/" + path);
+            Assert.That(template, Is.Not.Null);
+            var row = Object.Instantiate(template);
+            try
+            {
+                var focus = (RectTransform)row.Find("M13_Focus");
+                Assert.That(row.GetComponent<RecordsRailFocus>(), Is.Not.Null);
+                Assert.That(focus.anchorMin, Is.EqualTo(Vector2.zero));
+                Assert.That(focus.anchorMax, Is.EqualTo(Vector2.one));
+                Assert.That(focus.offsetMin.x, Is.GreaterThan(0));
+                Assert.That(focus.offsetMin.y, Is.GreaterThan(0));
+                Assert.That(focus.offsetMax.x, Is.LessThan(0));
+                Assert.That(focus.offsetMax.y, Is.LessThan(0));
+            }
+            finally
+            {
+                Object.DestroyImmediate(row.gameObject);
+            }
+        }
+
+        [Test]
+        public void RailFocus_WhenRowIsBelowViewport_ShouldRevealRow()
+        {
+            var scrollObject = new GameObject("Rail", typeof(RectTransform), typeof(ScrollRect));
+            try
+            {
+                var scroll = scrollObject.GetComponent<ScrollRect>();
+                scroll.viewport = (RectTransform)scrollObject.transform;
+                scroll.viewport.sizeDelta = new Vector2(220, 150);
+                var content = new GameObject("Content", typeof(RectTransform));
+                content.transform.SetParent(scroll.transform, false);
+                scroll.content = (RectTransform)content.transform;
+                scroll.content.sizeDelta = new Vector2(220, 500);
+                var item = new GameObject("Row", typeof(RectTransform), typeof(RecordsRailFocus));
+                item.transform.SetParent(content.transform, false);
+                var rect = (RectTransform)item.transform;
+                rect.sizeDelta = new Vector2(220, 55);
+                rect.anchoredPosition = new Vector2(0, -170);
+
+                item.GetComponent<RecordsRailFocus>().OnSelect(null);
+
+                var bottom = scroll.viewport.InverseTransformPoint(rect.TransformPoint(0, rect.rect.yMin, 0)).y;
+                Assert.That(bottom, Is.EqualTo(scroll.viewport.rect.yMin).Within(.01f));
+            }
+            finally
+            {
+                Object.DestroyImmediate(scrollObject);
+            }
+        }
+
         private static void AssertBounds(Transform target, RectTransform stage,
             float x, float y, float width, float height)
         {

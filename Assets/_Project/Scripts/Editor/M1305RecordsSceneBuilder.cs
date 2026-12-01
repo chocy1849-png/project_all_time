@@ -310,7 +310,16 @@ public static class M1305RecordsSceneBuilder
         card.flexibleWidth = 1;
         var inheritedLayout = chapterTemplate.GetComponent<LayoutGroup>();
         if (inheritedLayout != null) UnityEngine.Object.DestroyImmediate(inheritedLayout);
+        ConfigureRailFocus(chapterTemplate);
         var chapter = new SerializedObject(chapterTemplate.GetComponent<VNTimelineChapterItem>());
+        var legacyLock = chapter.FindProperty("lockedIndicator");
+        var legacyLockObject = legacyLock.objectReferenceValue as GameObject;
+        if (legacyLockObject != null)
+        {
+            legacyLock.objectReferenceValue = null;
+            chapter.ApplyModifiedPropertiesWithoutUndo();
+            UnityEngine.Object.DestroyImmediate(legacyLockObject);
+        }
         var chapterTitle = (TMP_Text)chapter.FindProperty("titleText").objectReferenceValue;
         var chapterState = (TMP_Text)chapter.FindProperty("stateText").objectReferenceValue;
         var tag = CreateLabel(chapterTemplate, "M13_ChapterTag", "CHAPTER", 12);
@@ -801,6 +810,7 @@ public static class M1305RecordsSceneBuilder
         size.minWidth = size.preferredWidth = 0;
         size.flexibleWidth = 1;
         Matte(template, "Card");
+        ConfigureRailFocus(template);
         var title = (TMP_Text)fields.FindProperty("titleText").objectReferenceValue;
         Role(title, 15, "Medium", MainText);
         Insets(title.transform, 14, 0, 63, 0);
@@ -809,6 +819,15 @@ public static class M1305RecordsSceneBuilder
         Matte(selection.transform, template.name == "ArchiveEntryItemTemplate" ? "SelectedGold" : "Selected");
         selection.transform.SetAsFirstSibling();
         Insets(selection.transform, 0, 0, 0, 0);
+    }
+
+    private static void ConfigureRailFocus(Transform row)
+    {
+        var focus = row.Find("M13_Focus");
+        Insets(focus, 2, 2, 2, 2);
+        focus.SetAsLastSibling();
+        if (row.GetComponent<RecordsRailFocus>() == null)
+            row.gameObject.AddComponent<RecordsRailFocus>();
     }
 
     private static void SetHeight(Transform item, float height)
