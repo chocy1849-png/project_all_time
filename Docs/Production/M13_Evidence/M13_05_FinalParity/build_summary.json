@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "result": "Succeeded",
+  "platform": "StandaloneWindows64",
+  "outputPath": "C:/Dev/m1305_final_parity_validation/Temp/RecordsParityWin64/ProjectAllTime.exe",
+  "totalSizeBytes": 362688162,
+  "buildTimeMs": 133594,
+  "totalWarnings": 486,
+  "totalErrors": 0
+}

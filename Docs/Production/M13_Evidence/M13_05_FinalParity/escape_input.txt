@@ -1,0 +1,4 @@
+command	success	result	parameters
+simulate_key	true	{"Success":true,"Command":"simulate_key","Detail":"key=Escape action=press","Error":null}	{"key":"Escape","action":"press"}
+command	success	result	parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":{"IsOpen":false,"route":"None","focus":true,"selection":"RecordsButton"}}	{"code":"var m=UnityEngine.Object.FindFirstObjectByType<ProjectAllTime.VN.Records.UI.VNRecordsModal>(); var modal=UnityEngine.Object.FindFirstObjectByType<ProjectAllTime.VN.Dialogue.VNConvenienceModalController>(); return new {m.IsOpen,route=modal.ActiveModal.ToString(),focus=Application.isFocused,selection=UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject?.name};"}

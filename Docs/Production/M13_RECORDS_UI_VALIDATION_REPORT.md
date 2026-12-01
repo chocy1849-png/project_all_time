@@ -35,3 +35,20 @@ Fresh focused M13-05 run: 10 passed, 0 failed. Fresh full EditMode summary: 604 
 The current production scene incorporates a Timeline spine outside the selected row, neutral scene hero, pane and section headings, icon/tag tabs, cropped Gallery thumbnails, Archive pane insets, and original shield-shaped generic badge sprite. [Reference-parity captures and comparison index](M13_Evidence/M13_05_ReferenceParity/README.md) are from `VN_Main` using isolated temporary MetaProgress and programmatic navigation. No actual user progress repository was used for fixture writes; no before/after user-save hash was recorded. Actual review remains incomplete, including the state matrix, keyboard/wheel interactions, long document behavior, contrast measurements and further visual changes described in the index. Physical standalone input was not tested.
 
 Latest Unity Pipeline summary after production changes: 604 passed, 0 failed, 0 skipped; the Pipeline reports only 355 individual entries, so this is not a complete inventory. Earlier focused run: 10/10 before the final card-position-only builder edit. Windows x64 Player build succeeded, 0 errors and 488 warnings, at `Builds/M13_05_ReferenceParity/ProjectAllTime.exe`. Unity Play startup eval initially reported a five-second main-thread timeout and succeeded on retry after checking the Editor state. PR remains Draft; this is not a complete reference-parity delivery.
+
+## Memory Archive parity verification
+
+Implementation commit `5d93dd25a4e9a71712980d383d2ee769fb50ad79` was verified in the production `VN_Main` scene with Unity 6000.3.21f1. The [final evidence index](M13_Evidence/M13_05_FinalParity/README.md) links the approved comparisons, measured deltas, 720p / 900p / 1080p captures, runtime fixtures and input observations. The five standard views passed the measured geometry gates at the three target sizes.
+
+| Verification | Result |
+|---|---|
+| Focused Records EditMode | 11 passed, 0 failed, 0 skipped |
+| Full unfiltered EditMode | 607 passed, 0 failed, 0 skipped. All 607 test cases were exported. |
+| Windows x64 Player | Succeeded, 0 errors, 486 warnings |
+| Builder reapplication | 341 Records transforms on each application. Two serialized anchored positions differed by less than 0.00004 Canvas units. |
+
+[Focused NUnit XML](M13_Evidence/M13_05_FinalParity/focused_editmode.xml) · [Full NUnit XML](M13_Evidence/M13_05_FinalParity/full_editmode.xml) · [Windows build summary](M13_Evidence/M13_05_FinalParity/build_summary.json) · [Warning groups](M13_Evidence/M13_05_FinalParity/build_warning_groups.txt)
+
+The build reported two fewer warnings than the historical 488. Its 486 warnings consist of 485 inference shader variant warnings and one Pipeline runtime-configuration warning. No Records compiler warnings appeared in the build report. The local Player is in `C:/Dev/m1305_final_parity_validation/Builds/M13_05_FinalParity`.
+
+Focused Editor Input System Escape events closed the Gallery viewer and then Records in order. Windows pointer input moved the Archive scrollbar to the last line and the wheel moved the document upward. The production gameplay Cancel route preserved the current dialogue line and restored viewer-source focus. The [physical acceptance steps](M13_Evidence/M13_05_FinalParity/input_checks.md) remain for the user in the Windows Player.
