@@ -52,3 +52,13 @@ Implementation commit `5d93dd25a4e9a71712980d383d2ee769fb50ad79` was verified in
 The build reported two fewer warnings than the historical 488. Its 486 warnings consist of 485 inference shader variant warnings and one Pipeline runtime-configuration warning. No Records compiler warnings appeared in the build report. The local Player is in `C:/Dev/m1305_final_parity_validation/Builds/M13_05_FinalParity`.
 
 Focused Editor Input System Escape events closed the Gallery viewer and then Records in order. Windows pointer input moved the Archive scrollbar to the last line and the wheel moved the document upward. The production gameplay Cancel route preserved the current dialogue line and restored viewer-source focus. The [physical acceptance steps](M13_Evidence/M13_05_FinalParity/input_checks.md) remain for the user in the Windows Player.
+
+## Final polish and Player reconciliation
+
+The reported executable remains unidentified. Existing Player folders contained different packaged scene hashes. In the reviewed `VN_Main`, the standard rail geometry reproduced the approved design. The audit also found focus strokes extending 2.5 normalized units outside the masked row, which cropped their rounded edges.
+
+Implementation `70e1535f49704fdc12198023ac4373143c3967f8` insets the focus strokes on Chapter Index and both Archive rails, reveals offscreen focused rows, and removes the redundant English chapter lock label. Fresh evidence covers 51 captures and 193 instantiated row checks, with no horizontal containment violations. [Final polish evidence](M13_Evidence/M13_05_FinalPolish/README.md)
+
+Focused EditMode passed 15 of 15. Records regression passed 227 of 227. Unfiltered EditMode passed 611 of 611 with no failures or skips, and the raw XML contains all 611 cases. The initial result-file wait expired during the full run. The exporter subsequently completed that same run. [Full XML](M13_Evidence/M13_05_FinalPolish/full_editmode.xml)
+
+The fresh Windows x64 Player is at `C:/Dev/project_all_time/Builds/M13_05_FinalPolish/ProjectAllTime.exe`. Unity reported zero errors and 486 warnings. All 204 copied Player files matched their source hashes. The isolated Editor verified keyboard focus movement, mouse selection, wheel and drag. Standalone Player launch and user acceptance are pending because the project’s path override applies only in the Editor. [Build manifest](M13_Evidence/M13_05_FinalPolish/build_manifest.json)

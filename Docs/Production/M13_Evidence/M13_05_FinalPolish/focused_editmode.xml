@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Passed" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:06Z" duration="2.5170863">
+  <test-suite type="TestSuite" id="1000" name="My project" fullname="My project" runstate="Runnable" testcasecount="611" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:06Z" duration="2.517086" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1696" name="Assembly-CSharp-Editor.dll" fullname="C:/Dev/m1305_final_parity_validation/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" runstate="Runnable" testcasecount="611" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:06Z" duration="2.419094" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25808" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1697" name="ProjectAllTime" fullname="ProjectAllTime" runstate="Runnable" testcasecount="572" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:06Z" duration="2.411408" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1698" name="Tests" fullname="ProjectAllTime.Tests" runstate="Runnable" testcasecount="572" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:06Z" duration="2.312135" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1699" name="Editor" fullname="ProjectAllTime.Tests.Editor" runstate="Runnable" testcasecount="572" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:06Z" duration="2.305294" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1121" name="M1305RecordsRedesignTests" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:06Z" duration="2.210585" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1129" name="AchievementProgress_UsesClampedProjectedFraction" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.AchievementProgress_UsesClampedProjectedFraction" methodname="AchievementProgress_UsesClampedProjectedFraction" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1952347254" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:04Z" duration="0.246384" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1124" name="ArchiveBodyScroll_OwnsTheProjectedBodyAndViewport" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ArchiveBodyScroll_OwnsTheProjectedBodyAndViewport" methodname="ArchiveBodyScroll_OwnsTheProjectedBodyAndViewport" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="576589130" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:04Z" duration="0.122208" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1126" name="ArchiveDetail_LockedProjectionClearsPreviouslyDisplayedContent" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ArchiveDetail_LockedProjectionClearsPreviouslyDisplayedContent" methodname="ArchiveDetail_LockedProjectionClearsPreviouslyDisplayedContent" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="762294019" result="Passed" start-time="2026-12-01 07:51:04Z" end-time="2026-12-01 07:51:05Z" duration="0.137161" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1123" name="GalleryFilters_AreThreeDistinctButtons" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.GalleryFilters_AreThreeDistinctButtons" methodname="GalleryFilters_AreThreeDistinctButtons" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="2054361597" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.118857" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1137" name="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.351744" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1134" name="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;TimelineRoot/Templates/TimelineChapterItemTemplate&quot;)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;TimelineRoot/Templates/TimelineChapterItemTemplate&quot;)" methodname="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1122206151" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.123487" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1135" name="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;ArchiveRoot/Templates/ArchiveCategoryItemTemplate&quot;)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;ArchiveRoot/Templates/ArchiveCategoryItemTemplate&quot;)" methodname="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1142892260" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.112300" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1136" name="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;ArchiveRoot/Templates/ArchiveEntryItemTemplate&quot;)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;ArchiveRoot/Templates/ArchiveEntryItemTemplate&quot;)" methodname="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="430833018" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.111384" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1133" name="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.455452" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1130" name="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1280,720)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1280,720)" methodname="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="2058957724" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.141746" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1131" name="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1600,900)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1600,900)" methodname="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="2031307845" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.158836" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1132" name="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1920,1080)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1920,1080)" methodname="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="61130181" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:05Z" duration="0.152062" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1122" name="ProductionRecordsShellAndFourViews_AreWired" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecordsShellAndFourViews_AreWired" methodname="ProductionRecordsShellAndFourViews_AreWired" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1407601825" result="Passed" start-time="2026-12-01 07:51:05Z" end-time="2026-12-01 07:51:06Z" duration="0.168945" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1128" name="ProductionTimelineMarkers_TerminateAtVisibleSequenceEnds" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionTimelineMarkers_TerminateAtVisibleSequenceEnds" methodname="ProductionTimelineMarkers_TerminateAtVisibleSequenceEnds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="218670104" result="Passed" start-time="2026-12-01 07:51:06Z" end-time="2026-12-01 07:51:06Z" duration="0.192389" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1138" name="RailFocus_WhenRowIsBelowViewport_ShouldRevealRow" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.RailFocus_WhenRowIsBelowViewport_ShouldRevealRow" methodname="RailFocus_WhenRowIsBelowViewport_ShouldRevealRow" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1469930425" result="Passed" start-time="2026-12-01 07:51:06Z" end-time="2026-12-01 07:51:06Z" duration="0.166319" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1125" name="TimelineDetailAndAchievementProgress_UseProductionReferences" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.TimelineDetailAndAchievementProgress_UseProductionReferences" methodname="TimelineDetailAndAchievementProgress_UseProductionReferences" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1029698860" result="Passed" start-time="2026-12-01 07:51:06Z" end-time="2026-12-01 07:51:06Z" duration="0.111311" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1127" name="TimelineFailure_ClearsSelectedDetailAndDisablesReplay" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.TimelineFailure_ClearsSelectedDetailAndDisablesReplay" methodname="TimelineFailure_ClearsSelectedDetailAndDisablesReplay" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="520130025" result="Passed" start-time="2026-12-01 07:51:06Z" end-time="2026-12-01 07:51:06Z" duration="0.116184" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/UserK/AppData/LocalLow/DefaultCompany/My project\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

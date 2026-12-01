@@ -1,0 +1,7 @@
+command	success	result	parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":{"focused":true,"title":["스크롤 확인용 장 1","잠김","CHAPTER"],"scroll":0.99999994,"frame":12357}}	{"code":"var item=UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject; var s=item.GetComponentInParent<UnityEngine.UI.ScrollRect>(); return new {focused=Application.isFocused,title=item.GetComponentsInChildren<TMPro.TMP_Text>().Select(x=>x.text).ToArray(),scroll=s.verticalNormalizedPosition,frame=Time.frameCount};"}
+command	success	result	parameters
+eval	true	{"output":null,"diagnostics":[],"success":true,"result":["스크롤 확인용 장 8","잠김","CHAPTER"]}	{"code":"var item=UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject; return item.GetComponentsInChildren<TMPro.TMP_Text>().Select(x=>x.text).ToArray();"}
+Mouse click focused fixture row 1.
+Held DownArrow moved focus to fixture row 8, fully visible at the viewport bottom.
+Native scrollbar drag returned to row 1. Native wheel then showed rows 4 through 6.
