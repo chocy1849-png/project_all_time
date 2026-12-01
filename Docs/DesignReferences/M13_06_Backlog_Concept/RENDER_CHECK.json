@@ -1,0 +1,136 @@
+{
+  "screenshots": [
+    {
+      "file": "M13_06_Backlog_Latest_720.png",
+      "resolution": [
+        1280,
+        720
+      ],
+      "items": 12,
+      "scrollTop": 468,
+      "scrollHeight": 964,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Latest_900.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "items": 12,
+      "scrollTop": 468,
+      "scrollHeight": 964,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Latest_1080.png",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "items": 12,
+      "scrollTop": 468,
+      "scrollHeight": 964,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Top_900.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "items": 12,
+      "scrollTop": 0,
+      "scrollHeight": 964,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Short_900.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "items": 3,
+      "scrollTop": 0,
+      "scrollHeight": 496,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Long_900.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "items": 13,
+      "scrollTop": 697,
+      "scrollHeight": 1193,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Empty_900.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "items": 0,
+      "scrollTop": 0,
+      "scrollHeight": 496,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Dark_900.png",
+      "resolution": [
+        1600,
+        900
+      ],
+      "items": 12,
+      "scrollTop": 468,
+      "scrollHeight": 964,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Long_720.png",
+      "resolution": [
+        1280,
+        720
+      ],
+      "items": 13,
+      "scrollTop": 697,
+      "scrollHeight": 1193,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    },
+    {
+      "file": "M13_06_Backlog_Empty_720.png",
+      "resolution": [
+        1280,
+        720
+      ],
+      "items": 0,
+      "scrollTop": 0,
+      "scrollHeight": 496,
+      "clientHeight": 496,
+      "overflowX": false,
+      "modalFits": true
+    }
+  ],
+  "browser_checks": "first/latest, rail drag, wheel, empty state, PageUp, Esc close, reopen, no JS errors; no horizontal overflow at sampled sizes",
+  "font": "browser installed fallback if Pretendard absent"
+}
