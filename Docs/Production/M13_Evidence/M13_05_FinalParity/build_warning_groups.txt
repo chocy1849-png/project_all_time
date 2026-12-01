@@ -1,0 +1,11 @@
+
+Count Name
+----- ----
+  460 Shader: ConvGeneric
+    9 Shader: Hidden/Sentis/ScatterND
+    6 Shader: Hidden/Sentis/ConvTranspose
+    4 Shader: Hidden/Sentis/SliceSet
+    3 Shader: Hidden/Sentis/GridSample
+    2 Shader: Hidden/Sentis/ScatterElements
+    1 Other: Pipeline: No RuntimePipelineConfig asset found (Project Settings > Pipeline > Runtime). Pipeline will be d…
+    1 Shader: Hidden/Sentis/Pad

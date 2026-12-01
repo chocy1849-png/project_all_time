@@ -136,7 +136,10 @@ namespace ProjectAllTime.VN.Dialogue
                 return interactionGate.TryCancelStoryInteraction();
 
             if (convenienceModalController != null && convenienceModalController.IsConvenienceModalOpen)
+            {
+                if (convenienceModalController.TryDismissNested()) return true;
                 return convenienceModalController.CloseActiveModal();
+            }
 
             if (uiVisibilityController != null && uiVisibilityController.IsUiHidden)
                 return uiVisibilityController.ShowUi();

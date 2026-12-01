@@ -1,0 +1,3886 @@
+{
+  "frame": 79252,
+  "screen": [
+    1600,
+    900
+  ],
+  "referenceResolution": [
+    1920.0,
+    1080.0
+  ],
+  "matchWidthOrHeight": 0.5,
+  "geometry": [
+    {
+      "path": "VNCanvas/ModalLayer/RecordsModal",
+      "screenRect": [
+        1.90734863E-05,
+        0.0,
+        1600.0,
+        900.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Dimmer",
+      "screenRect": [
+        1.90734863E-05,
+        0.0,
+        1600.0,
+        900.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "080D0DAD",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel",
+      "screenRect": [
+        78.0,
+        38.0,
+        1444.0,
+        823.0
+      ],
+      "anchorMin": [
+        0.04875,
+        0.043333333
+      ],
+      "anchorMax": [
+        0.95125,
+        0.9577778
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Shell",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Header",
+      "screenRect": [
+        110.000015,
+        38.0,
+        1380.0,
+        124.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        38.4,
+        -148.8,
+        -38.4,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Header/Title",
+      "screenRect": [
+        110.000015,
+        85.0,
+        1300.0,
+        40.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -104.4,
+        -96.0,
+        -56.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 37.2
+    },
+    {
+      "path": "Panel/Header/CloseButton",
+      "screenRect": [
+        1451.0,
+        65.0,
+        39.0,
+        38.0
+      ],
+      "anchorMin": [
+        1.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        -46.8000259,
+        -78.0,
+        -2.28881836E-05,
+        -32.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "B_button",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Header/CloseButton/Text (TMP)",
+      "screenRect": [
+        1451.0,
+        65.0,
+        39.0,
+        38.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 25.0
+    },
+    {
+      "path": "Panel/Header/CloseButton/M13_Focus",
+      "screenRect": [
+        1448.5,
+        62.5,
+        44.0,
+        43.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        -3.0,
+        -3.0,
+        3.0,
+        3.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "B_focus",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Header/M13_Brand",
+      "screenRect": [
+        110.000015,
+        62.0,
+        1300.0,
+        16.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -48.0,
+        -96.0,
+        -28.8000031
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Header/M13_Description",
+      "screenRect": [
+        110.000015,
+        127.0,
+        1300.0,
+        22.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -133.200012,
+        -96.0,
+        -106.8
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 16.8000011
+    },
+    {
+      "path": "Panel/Tabs",
+      "screenRect": [
+        110.000015,
+        163.0,
+        1380.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        38.4,
+        -208.8,
+        -38.4,
+        -150.0
+      ],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "layout": "HorizontalLayoutGroup",
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/TimelineTabButton",
+      "screenRect": [
+        110.0,
+        163.0,
+        336.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -58.8000031,
+        403.2,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Card",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/TimelineTabButton/SelectedIndicator",
+      "screenRect": [
+        110.0,
+        163.0,
+        336.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.0
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Selected",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/TimelineTabButton/SelectedIndicator/Underline",
+      "screenRect": [
+        128.0,
+        208.0,
+        300.0,
+        2.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        0.0
+      ],
+      "offsets": [
+        21.5999985,
+        2.4,
+        -21.5999985,
+        4.799998
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "D7B88AFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/TimelineTabButton/Text (TMP)",
+      "screenRect": [
+        163.0,
+        163.0,
+        198.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        63.6000023,
+        0.0,
+        -102.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 19.2
+    },
+    {
+      "path": "Panel/Tabs/TimelineTabButton/M13_TabTag",
+      "screenRect": [
+        354.3333,
+        163.0,
+        80.0,
+        49.0
+      ],
+      "anchorMin": [
+        1.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        -110.0,
+        0.0,
+        -14.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Tabs/TimelineTabButton/RecordsIcon",
+      "screenRect": [
+        130.0,
+        176.0,
+        23.0,
+        23.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.5
+      ],
+      "anchorMax": [
+        0.0,
+        0.5
+      ],
+      "offsets": [
+        24.0000019,
+        -13.8,
+        51.6000061,
+        13.7999983
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_TimelineIcon",
+      "fill": "B7C2BDFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/GalleryTabButton",
+      "screenRect": [
+        458.0,
+        163.0,
+        336.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        417.6,
+        -58.8000031,
+        820.800049,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Card",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/GalleryTabButton/Text (TMP)",
+      "screenRect": [
+        511.0,
+        163.0,
+        198.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        63.6000023,
+        0.0,
+        -102.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 19.2
+    },
+    {
+      "path": "Panel/Tabs/GalleryTabButton/M13_TabTag",
+      "screenRect": [
+        702.3334,
+        163.0,
+        80.0,
+        49.0
+      ],
+      "anchorMin": [
+        1.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        -110.0,
+        0.0,
+        -14.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Tabs/GalleryTabButton/RecordsIcon",
+      "screenRect": [
+        478.000031,
+        176.0,
+        23.0,
+        23.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.5
+      ],
+      "anchorMax": [
+        0.0,
+        0.5
+      ],
+      "offsets": [
+        24.0000019,
+        -13.8,
+        51.6000061,
+        13.7999983
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_GalleryIcon",
+      "fill": "B7C2BDFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/ArchiveTabButton",
+      "screenRect": [
+        806.0,
+        163.0,
+        336.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        835.2001,
+        -58.8000031,
+        1238.4,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Card",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/ArchiveTabButton/Text (TMP)",
+      "screenRect": [
+        859.000061,
+        163.0,
+        198.000061,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        63.6000023,
+        0.0,
+        -102.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 19.2
+    },
+    {
+      "path": "Panel/Tabs/ArchiveTabButton/M13_TabTag",
+      "screenRect": [
+        1050.33337,
+        163.0,
+        80.0,
+        49.0
+      ],
+      "anchorMin": [
+        1.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        -110.0,
+        0.0,
+        -14.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Tabs/ArchiveTabButton/RecordsIcon",
+      "screenRect": [
+        826.000061,
+        176.0,
+        23.0,
+        23.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.5
+      ],
+      "anchorMax": [
+        0.0,
+        0.5
+      ],
+      "offsets": [
+        24.0000019,
+        -13.8,
+        51.6000061,
+        13.7999983
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_ArchiveIcon",
+      "fill": "B7C2BDFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/AchievementsTabButton",
+      "screenRect": [
+        1154.0,
+        163.0,
+        336.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        1252.8,
+        -58.8000031,
+        1656.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Card",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Tabs/AchievementsTabButton/Text (TMP)",
+      "screenRect": [
+        1207.0,
+        163.0,
+        198.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        63.6000023,
+        0.0,
+        -102.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 19.2
+    },
+    {
+      "path": "Panel/Tabs/AchievementsTabButton/M13_TabTag",
+      "screenRect": [
+        1398.33325,
+        163.0,
+        80.0,
+        49.0
+      ],
+      "anchorMin": [
+        1.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        -110.0,
+        0.0,
+        -14.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Tabs/AchievementsTabButton/RecordsIcon",
+      "screenRect": [
+        1174.0,
+        176.0,
+        23.0,
+        23.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.5
+      ],
+      "anchorMax": [
+        0.0,
+        0.5
+      ],
+      "offsets": [
+        24.0000019,
+        -13.8,
+        51.6000061,
+        13.7999983
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_AchievementsIcon",
+      "fill": "B7C2BDFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content",
+      "screenRect": [
+        110.000015,
+        247.0,
+        1380.0,
+        548.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        38.4,
+        79.2000046,
+        -38.4,
+        -250.799988
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot",
+      "screenRect": [
+        110.000015,
+        247.0,
+        1380.0,
+        548.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane",
+      "screenRect": [
+        110.0,
+        304.0,
+        265.0,
+        491.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        318.0,
+        -68.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Pane",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll",
+      "screenRect": [
+        125.0,
+        360.0,
+        235.0,
+        421.000031
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        18.0,
+        16.8000011,
+        -18.0,
+        -67.2000046
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": "M13_VerticalScrollbar",
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport",
+      "screenRect": [
+        125.0,
+        360.0,
+        235.0,
+        421.000031
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/InputSurface",
+      "screenRect": [
+        125.0,
+        360.0,
+        235.0,
+        421.000031
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "00000000",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content",
+      "screenRect": [
+        125.0,
+        360.0,
+        235.0,
+        279.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -334.800018,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "layout": "VerticalLayoutGroup",
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)",
+      "screenRect": [
+        125.0,
+        360.000061,
+        235.0,
+        138.999969
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -166.8,
+        282.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Card",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/SelectedIndicator",
+      "screenRect": [
+        125.0,
+        360.000061,
+        235.0,
+        138.999969
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.0
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Selected",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/SelectedIndicator/GoldAccent",
+      "screenRect": [
+        126.000061,
+        375.000061,
+        2.0,
+        108.999969
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        1.19999385,
+        18.0,
+        3.599994,
+        -18.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "D7B88AFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/Text (TMP)",
+      "screenRect": [
+        142.0,
+        408.000031,
+        201.0,
+        49.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        20.4000015,
+        -116.4,
+        -20.4000015,
+        -57.6000023
+      ],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 20.4000015
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/State",
+      "screenRect": [
+        142.0,
+        460.000031,
+        201.0,
+        20.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        20.4000015,
+        -144.0,
+        -20.4000015,
+        -120.000008
+      ],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_ChapterTag",
+      "screenRect": [
+        142.0,
+        387.000061,
+        201.0,
+        19.99997
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        20.4000015,
+        -56.4,
+        -20.4000015,
+        -32.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/RecordsRailGuidance",
+      "screenRect": [
+        125.0,
+        508.000031,
+        235.0,
+        131.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -334.800018,
+        282.0,
+        -177.6
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/RecordsRailGuidance/Prompt",
+      "screenRect": [
+        125.0,
+        522.0,
+        235.0,
+        45.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -70.8,
+        0.0,
+        -16.8000031
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/RecordsRailGuidance/Divider",
+      "screenRect": [
+        125.0,
+        571.0,
+        235.0,
+        1.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -76.8,
+        0.0,
+        -75.6000061
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "5360619A",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/RecordsRailGuidance/Privacy",
+      "screenRect": [
+        125.0,
+        576.0,
+        235.0,
+        55.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -147.6,
+        0.0,
+        -81.6000061
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/ChaptersPane/M13_PaneHeading",
+      "screenRect": [
+        125.0,
+        319.0,
+        235.0,
+        23.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        18.0,
+        -45.6000023,
+        -18.0,
+        -18.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane",
+      "screenRect": [
+        389.000061,
+        304.0,
+        600.0,
+        491.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        334.800049,
+        0.0,
+        1054.8,
+        -68.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Sequence",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState",
+      "screenRect": [
+        409.000061,
+        349.0,
+        540.0,
+        432.000031
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        24.0,
+        16.8000011,
+        -48.0,
+        -54.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll",
+      "screenRect": [
+        409.000061,
+        349.0,
+        540.0,
+        432.000031
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": "M13_VerticalScrollbar",
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport",
+      "screenRect": [
+        409.000061,
+        349.0,
+        540.0,
+        432.000031
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/InputSurface",
+      "screenRect": [
+        409.000061,
+        349.0,
+        540.0,
+        432.000031
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "00000000",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content",
+      "screenRect": [
+        409.000061,
+        349.0,
+        540.0,
+        212.000031
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -254.400024,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "layout": "VerticalLayoutGroup",
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)",
+      "screenRect": [
+        409.000061,
+        349.0,
+        540.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -79.2000046,
+        648.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": "HorizontalLayoutGroup",
+      "padding": [
+        0,
+        17,
+        0,
+        0
+      ],
+      "sprite": "B_button",
+      "fill": "00000000",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SelectedSurface",
+      "screenRect": [
+        443.000061,
+        349.0,
+        506.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        40.8000259,
+        0.0,
+        2.28881836E-05,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_SelectedGold",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter",
+      "screenRect": [
+        409.000031,
+        349.0,
+        34.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -79.2000046,
+        40.8000031,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Below",
+      "screenRect": [
+        425.500031,
+        388.000031,
+        1.0,
+        30.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.0
+      ],
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "offsets": [
+        -0.6,
+        -4.20000029,
+        0.6,
+        -7.20000029
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "70968EFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Marker",
+      "screenRect": [
+        409.000031,
+        349.0,
+        34.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 18.0
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/IndentationSpacer",
+      "screenRect": [
+        443.000031,
+        382.0,
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        40.8000031,
+        -39.6000023,
+        40.8000031,
+        -39.6000023
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy",
+      "screenRect": [
+        443.0001,
+        349.0,
+        439.833282,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        40.80002,
+        -79.2000046,
+        568.6,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy/Title",
+      "screenRect": [
+        457.000031,
+        356.0,
+        413.833282,
+        30.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        16.7999821,
+        -44.4,
+        -14.4000187,
+        -8.400002
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 19.2
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy/StatusMetadata",
+      "screenRect": [
+        457.000031,
+        386.0,
+        413.833282,
+        18.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        16.799984,
+        -66.0,
+        -14.4000206,
+        -44.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsStateChip",
+      "screenRect": [
+        882.8334,
+        371.0,
+        52.0,
+        22.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        568.6,
+        -52.8000031,
+        631.0,
+        -26.4000015
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Well",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsStateChip/State",
+      "screenRect": [
+        882.8334,
+        371.0,
+        52.0,
+        22.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)",
+      "screenRect": [
+        409.000061,
+        422.000031,
+        540.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -166.800018,
+        648.0,
+        -87.6000061
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": "HorizontalLayoutGroup",
+      "padding": [
+        0,
+        17,
+        0,
+        0
+      ],
+      "sprite": "B_button",
+      "fill": "00000000",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter",
+      "screenRect": [
+        409.000031,
+        422.000031,
+        34.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -79.2000046,
+        40.8000031,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Above",
+      "screenRect": [
+        425.500031,
+        418.500031,
+        1.0,
+        30.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "anchorMax": [
+        0.5,
+        1.0
+      ],
+      "offsets": [
+        -0.6,
+        7.20000029,
+        0.6,
+        4.20000029
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "70968EFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Below",
+      "screenRect": [
+        425.500031,
+        461.000031,
+        1.0,
+        30.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.0
+      ],
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "offsets": [
+        -0.6,
+        -4.20000029,
+        0.6,
+        -7.20000029
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "70968EFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Marker",
+      "screenRect": [
+        409.000031,
+        422.000031,
+        34.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 18.0
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/IndentationSpacer",
+      "screenRect": [
+        443.000031,
+        455.000031,
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        40.8000031,
+        -39.6000023,
+        40.8000031,
+        -39.6000023
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy",
+      "screenRect": [
+        443.0001,
+        422.000031,
+        439.833282,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        40.80002,
+        -79.2000046,
+        568.6,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy/Title",
+      "screenRect": [
+        457.000031,
+        429.000031,
+        413.833282,
+        30.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        16.7999821,
+        -44.4,
+        -14.4000187,
+        -8.400002
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 19.2
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy/StatusMetadata",
+      "screenRect": [
+        457.000031,
+        459.000031,
+        413.833282,
+        18.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        16.799984,
+        -66.0,
+        -14.4000206,
+        -44.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsStateChip",
+      "screenRect": [
+        882.8334,
+        444.000031,
+        52.0,
+        22.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        568.6,
+        -52.8000031,
+        631.0,
+        -26.4000015
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Well",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsStateChip/State",
+      "screenRect": [
+        882.8334,
+        444.000031,
+        52.0,
+        22.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)",
+      "screenRect": [
+        409.000061,
+        495.000031,
+        540.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -254.400024,
+        648.0,
+        -175.200012
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": "HorizontalLayoutGroup",
+      "padding": [
+        0,
+        17,
+        0,
+        0
+      ],
+      "sprite": "B_button",
+      "fill": "00000000",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter",
+      "screenRect": [
+        409.000031,
+        495.000031,
+        34.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -79.2000046,
+        40.8000031,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Above",
+      "screenRect": [
+        425.500031,
+        491.500031,
+        1.0,
+        30.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "anchorMax": [
+        0.5,
+        1.0
+      ],
+      "offsets": [
+        -0.6,
+        7.20000029,
+        0.6,
+        4.20000029
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "70968EFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Marker",
+      "screenRect": [
+        409.000031,
+        495.000031,
+        34.0,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 18.0
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/IndentationSpacer",
+      "screenRect": [
+        443.000031,
+        528.0,
+        0.0,
+        0.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        40.8000031,
+        -39.6000023,
+        40.8000031,
+        -39.6000023
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy",
+      "screenRect": [
+        443.0001,
+        495.000031,
+        439.833282,
+        66.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        40.80002,
+        -79.2000046,
+        568.6,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy/Title",
+      "screenRect": [
+        457.000031,
+        502.000031,
+        413.833282,
+        30.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        16.7999821,
+        -44.4,
+        -14.4000187,
+        -8.400002
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 19.2
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsRowCopy/StatusMetadata",
+      "screenRect": [
+        457.000031,
+        532.0,
+        413.833282,
+        18.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        16.799984,
+        -66.0,
+        -14.4000206,
+        -44.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsStateChip",
+      "screenRect": [
+        882.8334,
+        517.0,
+        52.0,
+        22.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        0.0,
+        1.0
+      ],
+      "offsets": [
+        568.6,
+        -52.8000031,
+        631.0,
+        -26.4000015
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Well",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/RecordsStateChip/State",
+      "screenRect": [
+        882.8334,
+        517.0,
+        52.0,
+        22.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 13.2000008
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/TimelinePane/M13_PaneHeading",
+      "screenRect": [
+        409.000061,
+        319.0,
+        560.0,
+        23.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        24.0,
+        -45.6000023,
+        -24.0,
+        -18.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/Templates",
+      "screenRect": [
+        110.000015,
+        247.0,
+        1380.0,
+        548.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry",
+      "screenRect": [
+        1003.00006,
+        304.0,
+        486.999939,
+        491.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        1071.6001,
+        0.0,
+        0.0,
+        -68.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Detail",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/Heading",
+      "screenRect": [
+        1023.00006,
+        319.0,
+        446.999939,
+        23.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        24.0,
+        -45.6000023,
+        -24.0,
+        -18.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/SelectedTitle",
+      "screenRect": [
+        1022.00006,
+        569.0,
+        448.999939,
+        54.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        22.8000011,
+        -382.800049,
+        -22.8000011,
+        -318.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 26.4000015
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/SelectedState",
+      "screenRect": [
+        1022.00006,
+        630.0,
+        448.999939,
+        44.0000153
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        22.8000011,
+        -444.000061,
+        -22.8000011,
+        -391.2
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 16.8000011
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/ReplaySelected",
+      "screenRect": [
+        1022.00006,
+        733.0,
+        448.999939,
+        44.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        0.0
+      ],
+      "offsets": [
+        22.8000011,
+        21.5999985,
+        -22.8000011,
+        74.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Selected",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/ReplaySelected/Label",
+      "screenRect": [
+        1030.33337,
+        736.3334,
+        432.333252,
+        37.3333359
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        10.0,
+        4.0,
+        -10.0,
+        -4.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 20.0
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/M13_NeutralMemory",
+      "screenRect": [
+        1022.00006,
+        354.0,
+        448.999939,
+        190.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        22.8000011,
+        -288.0,
+        -22.8000011,
+        -60.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Well",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/M13_NeutralMemory/Motif",
+      "screenRect": [
+        1022.00006,
+        354.0,
+        448.999939,
+        190.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 16.8000011
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/DetailRule",
+      "screenRect": [
+        1022.00006,
+        690.0,
+        448.999939,
+        1.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        22.8000031,
+        -464.4,
+        -22.8000031,
+        -463.199982
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "5360619A",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SelectedEntry/M13_ReplayEligibility",
+      "screenRect": [
+        1022.00006,
+        694.0,
+        448.999939,
+        30.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        22.8000031,
+        -504.0,
+        -22.8000031,
+        -468.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SectionHeading",
+      "screenRect": [
+        110.000015,
+        247.0,
+        1380.0,
+        43.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        -51.6000023,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 26.4000015
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/M13_SectionSubtitle",
+      "screenRect": [
+        246.0,
+        249.0,
+        1244.0,
+        43.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        163.200012,
+        -54.0000038,
+        0.0,
+        -2.40000153
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 15.6
+    },
+    {
+      "path": "Panel/Content/TimelineRoot/RecordsSectionContext",
+      "screenRect": [
+        1130.0,
+        247.0,
+        360.0,
+        43.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        1224.0,
+        -51.6000023,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/ReplayHost",
+      "screenRect": [
+        91.33333,
+        124.666687,
+        1417.33325,
+        723.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        16.0,
+        16.0,
+        -16.0,
+        -104.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/M13_Footer",
+      "screenRect": [
+        110.000015,
+        813.0,
+        1380.0,
+        36.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        0.0
+      ],
+      "offsets": [
+        38.4,
+        14.4,
+        -38.4,
+        57.6
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 14.4000006
+    },
+    {
+      "path": "Panel/RecordsNavRule",
+      "screenRect": [
+        110.000015,
+        227.0,
+        1380.0,
+        1.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        38.4,
+        -228.0,
+        -38.4,
+        -226.799988
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "5360619A",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "Panel/RecordsFooterRule",
+      "screenRect": [
+        110.000015,
+        794.0,
+        1380.0,
+        1.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        0.0
+      ],
+      "offsets": [
+        38.4,
+        79.2000046,
+        -38.4,
+        80.4
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "5360619A",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "FullscreenViewer",
+      "screenRect": [
+        1.90734863E-05,
+        0.0,
+        1600.0,
+        900.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "FullscreenViewer/Dimmer",
+      "screenRect": [
+        1.90734863E-05,
+        0.0,
+        1600.0,
+        900.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "040608D1",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "FullscreenViewer/M13_ViewerCard",
+      "screenRect": [
+        360.0,
+        149.75,
+        880.0,
+        600.5
+      ],
+      "anchorMin": [
+        0.5,
+        0.5
+      ],
+      "anchorMax": [
+        0.5,
+        0.5
+      ],
+      "offsets": [
+        -528.0,
+        -360.3,
+        528.0,
+        360.3
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Detail",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "FullscreenViewer/M13_ViewerCard/Title",
+      "screenRect": [
+        382.000031,
+        167.75,
+        788.0,
+        44.0
+      ],
+      "anchorMin": [
+        0.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        26.400013,
+        -74.4,
+        -84.0,
+        -21.6
+      ],
+      "pivot": [
+        0.5,
+        1.0
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-SemiBold SDF",
+      "fontSize": 24.0
+    },
+    {
+      "path": "FullscreenViewer/M13_ViewerCard/FullImage",
+      "screenRect": [
+        382.0,
+        221.75,
+        836.0,
+        470.5
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        26.4000072,
+        69.6000061,
+        -26.4000072,
+        -86.3999939
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "FullscreenViewer/M13_ViewerCard/CloseButton",
+      "screenRect": [
+        1153.0,
+        702.25,
+        65.0,
+        34.0
+      ],
+      "anchorMin": [
+        1.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        0.0
+      ],
+      "offsets": [
+        -104.4,
+        16.8,
+        -26.4000015,
+        57.6000023
+      ],
+      "pivot": [
+        1.0,
+        1.0
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Card",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "FullscreenViewer/M13_ViewerCard/CloseButton/Text (TMP)",
+      "screenRect": [
+        1153.0,
+        702.25,
+        65.0,
+        34.0
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Regular SDF",
+      "fontSize": 20.0
+    },
+    {
+      "path": "FullscreenViewer/M13_ViewerCard/RecordsViewerClose",
+      "screenRect": [
+        1179.0,
+        169.75,
+        39.0,
+        38.0
+      ],
+      "anchorMin": [
+        1.0,
+        1.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        -73.19998,
+        -69.59999,
+        -26.3999939,
+        -24.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": "Records_Card",
+      "fill": "FFFFFFFF",
+      "scrollbar": null,
+      "font": null,
+      "fontSize": null
+    },
+    {
+      "path": "FullscreenViewer/M13_ViewerCard/RecordsViewerClose/Label",
+      "screenRect": [
+        1187.33337,
+        173.083313,
+        22.333252,
+        31.333374
+      ],
+      "anchorMin": [
+        0.0,
+        0.0
+      ],
+      "anchorMax": [
+        1.0,
+        1.0
+      ],
+      "offsets": [
+        10.0,
+        4.0,
+        -10.0,
+        -4.0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "layout": null,
+      "padding": null,
+      "sprite": null,
+      "fill": null,
+      "scrollbar": null,
+      "font": "Pretendard-Medium SDF",
+      "fontSize": 20.0
+    }
+  ]
+}

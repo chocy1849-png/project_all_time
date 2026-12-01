@@ -23,6 +23,8 @@ namespace ProjectAllTime.VN.Records.UI
         [SerializeField] private GameObject archiveSelectedIndicator;
         [SerializeField] private GameObject achievementsSelectedIndicator;
 
+        [SerializeField] private ProjectAllTime.VN.Records.Gallery.UI.VNCGGalleryViewer stageGalleryViewer;
+
         private bool isOpen;
 
         public bool IsOpen => isOpen;
@@ -110,6 +112,15 @@ namespace ProjectAllTime.VN.Records.UI
             SetAllRootsInactive();
             isOpen = false;
             Closed?.Invoke();
+            return true;
+        }
+
+        public bool TryDismissNested()
+        {
+            if (!isOpen || ActiveTab != VNRecordsTab.Gallery || galleryRoot == null) return false;
+            var viewer = stageGalleryViewer != null ? stageGalleryViewer : galleryRoot.GetComponentInChildren<ProjectAllTime.VN.Records.Gallery.UI.VNCGGalleryViewer>(true);
+            if (viewer == null || !viewer.IsOpen) return false;
+            viewer.Close();
             return true;
         }
 

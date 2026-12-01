@@ -1,0 +1,19 @@
+{
+  "sourceCommit": "70e1535f49704fdc12198023ac4373143c3967f8",
+  "unity": "6000.3.21f1",
+  "buildId": "build_b93a0eb4834f",
+  "platform": "StandaloneWindows64",
+  "result": "Succeeded",
+  "buildStartedUtc": "2026-11-30T22:53:46.1166201Z",
+  "buildEndedUtc": "2026-11-30T22:54:10.834737Z",
+  "buildTimeMs": 24718,
+  "errors": 0,
+  "warnings": 486,
+  "executable": "C:\\Dev\\project_all_time\\Builds\\M13_05_FinalPolish\\ProjectAllTime.exe",
+  "executableSha256": "48EFAB523AA684C653BD1254A6962D3410127B5C02DC1310F6F16F4810666556",
+  "dataDirectory": "C:\\Dev\\project_all_time\\Builds\\M13_05_FinalPolish\\ProjectAllTime_Data",
+  "dataDirectoryPresent": true,
+  "unityPlayerDllPresent": true,
+  "sceneDataSha256": "DBE9F9F45D9D59CF3EB225FC47A768EBA8BD99AB9AE62C817374A6F4A954DA5C",
+  "verifiedCopiedFiles": 204
+}

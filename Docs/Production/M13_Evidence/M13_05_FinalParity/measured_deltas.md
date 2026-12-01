@@ -1,0 +1,66 @@
+# Normalized runtime deltas
+
+All coordinates use a top-left origin in the 1600 × 900 design space. Geometry targets follow the task contract, including the Gallery footer reservation. Overlays use teal for measured bounds and gold for targets.
+
+| Height | View | Element | Actual (x, y, w, h) | Actual − target |
+|---|---|---|---|---|
+| 720 | Achievements | RecordsCollection | (110.0, 304.0, 1035.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Achievements | DetailPane | (1160.0, 304.0, 330.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Achievements | AchievementItemTemplate(Clone) | (128.0, 399.0, 493.0, 180.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Achievements | M13_ProgressTrack | (260.0, 366.0, 807.0, 8.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Archive | CategoryPane | (110.0, 304.0, 250.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Archive | EntryPane | (374.0, 304.0, 340.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Archive | DetailPane | (728.0, 304.0, 762.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Archive | ArchiveCategoryItemTemplate(Clone) | (125.0, 351.0, 220.0, 55.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Archive | ArchiveEntryItemTemplate(Clone) | (389.0, 351.0, 310.0, 61.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Gallery | GalleryItemTemplate(Clone) | (110.0, 359.0, 450.0, 210.5) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Gallery_Viewer | FullscreenViewer | (-0.0, 0.0, 1600.0, 900.0) | (-0.0, 0.0, 0.0, 0.0) |
+| 720 | Gallery_Viewer | M13_ViewerCard | (360.0, 149.75, 880.0, 600.5) | (0.0, -0.12, 0.0, 0.25) |
+| 720 | Gallery_Viewer | FullImage | (382.0, 221.75, 836.0, 470.5) | (0.0, -0.12, 0.0, 0.25) |
+| 720 | Timeline | Panel | (78.0, 38.0, 1444.0, 823.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Timeline | ChaptersPane | (110.0, 304.0, 265.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Timeline | TimelinePane | (389.0, 304.0, 600.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Timeline | M13_SelectedEntry | (1003.0, 304.0, 487.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Timeline | TimelineChapterItemTemplate(Clone) | (125.0, 360.0, 235.0, 139.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Timeline | M13_SelectedSurface | (443.0, 349.0, 506.0, 66.0) | (0.0, 0.0, 0.0, 0.0) |
+| 720 | Timeline | M13_NeutralMemory | (1022.0, 354.0, 449.0, 190.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Achievements | RecordsCollection | (110.0, 304.0, 1035.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Achievements | DetailPane | (1160.0, 304.0, 330.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Achievements | AchievementItemTemplate(Clone) | (128.0, 399.0, 493.0, 180.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Achievements | M13_ProgressTrack | (260.0, 366.0, 807.0, 8.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Archive | CategoryPane | (110.0, 304.0, 250.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Archive | EntryPane | (374.0, 304.0, 340.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Archive | DetailPane | (728.0, 304.0, 762.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Archive | ArchiveCategoryItemTemplate(Clone) | (125.0, 351.0, 220.0, 55.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Archive | ArchiveEntryItemTemplate(Clone) | (389.0, 351.0, 310.0, 61.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Gallery | GalleryItemTemplate(Clone) | (110.0, 359.0, 450.0, 210.5) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Gallery_Viewer | FullscreenViewer | (0.0, 0.0, 1600.0, 900.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Gallery_Viewer | M13_ViewerCard | (360.0, 149.75, 880.0, 600.5) | (0.0, -0.12, 0.0, 0.25) |
+| 900 | Gallery_Viewer | FullImage | (382.0, 221.75, 836.0, 470.5) | (0.0, -0.12, 0.0, 0.25) |
+| 900 | Timeline | Panel | (78.0, 38.0, 1444.0, 823.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Timeline | ChaptersPane | (110.0, 304.0, 265.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Timeline | TimelinePane | (389.0, 304.0, 600.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Timeline | M13_SelectedEntry | (1003.0, 304.0, 487.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Timeline | TimelineChapterItemTemplate(Clone) | (125.0, 360.0, 235.0, 139.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Timeline | M13_SelectedSurface | (443.0, 349.0, 506.0, 66.0) | (0.0, 0.0, 0.0, 0.0) |
+| 900 | Timeline | M13_NeutralMemory | (1022.0, 354.0, 449.0, 190.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Achievements | RecordsCollection | (110.0, 304.0, 1035.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Achievements | DetailPane | (1160.0, 304.0, 330.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Achievements | AchievementItemTemplate(Clone) | (128.0, 399.0, 493.0, 180.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Achievements | M13_ProgressTrack | (260.0, 366.0, 807.0, 8.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Archive | CategoryPane | (110.0, 304.0, 250.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Archive | EntryPane | (374.0, 304.0, 340.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Archive | DetailPane | (728.0, 304.0, 762.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Archive | ArchiveCategoryItemTemplate(Clone) | (125.0, 351.0, 220.0, 55.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Archive | ArchiveEntryItemTemplate(Clone) | (389.0, 351.0, 310.0, 61.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Gallery | GalleryItemTemplate(Clone) | (110.0, 359.0, 450.0, 210.5) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Gallery_Viewer | FullscreenViewer | (0.0, 0.0, 1600.0, 900.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Gallery_Viewer | M13_ViewerCard | (360.0, 149.75, 880.0, 600.5) | (0.0, -0.12, 0.0, 0.25) |
+| 1080 | Gallery_Viewer | FullImage | (382.0, 221.75, 836.0, 470.5) | (0.0, -0.12, 0.0, 0.25) |
+| 1080 | Timeline | Panel | (78.0, 38.0, 1444.0, 823.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Timeline | ChaptersPane | (110.0, 304.0, 265.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Timeline | TimelinePane | (389.0, 304.0, 600.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Timeline | M13_SelectedEntry | (1003.0, 304.0, 487.0, 491.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Timeline | TimelineChapterItemTemplate(Clone) | (125.0, 360.0, 235.0, 139.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Timeline | M13_SelectedSurface | (443.0, 349.0, 506.0, 66.0) | (0.0, 0.0, 0.0, 0.0) |
+| 1080 | Timeline | M13_NeutralMemory | (1022.0, 354.0, 449.0, 190.0) | (0.0, 0.0, 0.0, 0.0) |

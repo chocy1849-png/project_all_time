@@ -1,0 +1,1486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="227" result="Passed" total="227" passed="227" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-01 07:51:14Z" end-time="2026-12-01 07:51:27Z" duration="12.5636456">
+  <test-suite type="TestSuite" id="1708" name="My project" fullname="My project" runstate="Runnable" testcasecount="611" result="Passed" start-time="2026-12-01 07:51:14Z" end-time="2026-12-01 07:51:27Z" duration="12.563646" total="227" passed="227" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1696" name="Assembly-CSharp-Editor.dll" fullname="C:/Dev/m1305_final_parity_validation/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" runstate="Runnable" testcasecount="611" result="Passed" start-time="2026-12-01 07:51:14Z" end-time="2026-12-01 07:51:27Z" duration="12.463708" total="227" passed="227" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="25808" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1697" name="ProjectAllTime" fullname="ProjectAllTime" runstate="Runnable" testcasecount="572" result="Passed" start-time="2026-12-01 07:51:14Z" end-time="2026-12-01 07:51:27Z" duration="12.414274" total="227" passed="227" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1698" name="Tests" fullname="ProjectAllTime.Tests" runstate="Runnable" testcasecount="572" result="Passed" start-time="2026-12-01 07:51:14Z" end-time="2026-12-01 07:51:27Z" duration="12.398052" total="227" passed="227" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1699" name="Editor" fullname="ProjectAllTime.Tests.Editor" runstate="Runnable" testcasecount="572" result="Passed" start-time="2026-12-01 07:51:14Z" end-time="2026-12-01 07:51:27Z" duration="12.297565" total="227" passed="227" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1055" name="M10_08ProductionMediaTests" fullname="ProjectAllTime.Tests.Editor.M10_08ProductionMediaTests" classname="ProjectAllTime.Tests.Editor.M10_08ProductionMediaTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-01 07:51:15Z" end-time="2026-12-01 07:51:15Z" duration="0.061746" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1060" name="S008AudioTimeline_UsesFiniteTransitionAndWaitsBeforeBusAndTitle" fullname="ProjectAllTime.Tests.Editor.M10_08ProductionMediaTests.S008AudioTimeline_UsesFiniteTransitionAndWaitsBeforeBusAndTitle" methodname="S008AudioTimeline_UsesFiniteTransitionAndWaitsBeforeBusAndTitle" classname="ProjectAllTime.Tests.Editor.M10_08ProductionMediaTests" runstate="Runnable" seed="982807034" result="Passed" start-time="2026-12-01 07:51:15Z" end-time="2026-12-01 07:51:15Z" duration="0.045084" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1064" name="M10_10ProductionRecordsTests" fullname="ProjectAllTime.Tests.Editor.M10_10ProductionRecordsTests" classname="ProjectAllTime.Tests.Editor.M10_10ProductionRecordsTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-01 07:51:15Z" end-time="2026-12-01 07:51:15Z" duration="0.239436" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1065" name="ProductionAssets_ValidateAndReplayUsesIsolatedProject" fullname="ProjectAllTime.Tests.Editor.M10_10ProductionRecordsTests.ProductionAssets_ValidateAndReplayUsesIsolatedProject" methodname="ProductionAssets_ValidateAndReplayUsesIsolatedProject" classname="ProjectAllTime.Tests.Editor.M10_10ProductionRecordsTests" runstate="Runnable" seed="1455597901" result="Passed" start-time="2026-12-01 07:51:15Z" end-time="2026-12-01 07:51:15Z" duration="0.062425" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1066" name="ProductionMapping_ReconcilesOnlyEarnedReadsAndPersists" fullname="ProjectAllTime.Tests.Editor.M10_10ProductionRecordsTests.ProductionMapping_ReconcilesOnlyEarnedReadsAndPersists" methodname="ProductionMapping_ReconcilesOnlyEarnedReadsAndPersists" classname="ProjectAllTime.Tests.Editor.M10_10ProductionRecordsTests" runstate="Runnable" seed="1429360014" result="Passed" start-time="2026-12-01 07:51:15Z" end-time="2026-12-01 07:51:15Z" duration="0.122258" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1067" name="M10_11UnityFinalWiringAuditTests" fullname="ProjectAllTime.Tests.Editor.M10_11UnityFinalWiringAuditTests" classname="ProjectAllTime.Tests.Editor.M10_11UnityFinalWiringAuditTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-01 07:51:15Z" end-time="2026-12-01 07:51:16Z" duration="0.180879" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1075" name="SettingsMetaProgressAndRecordsShareRuntimeOwnerAndDependencyOrder" fullname="ProjectAllTime.Tests.Editor.M10_11UnityFinalWiringAuditTests.SettingsMetaProgressAndRecordsShareRuntimeOwnerAndDependencyOrder" methodname="SettingsMetaProgressAndRecordsShareRuntimeOwnerAndDependencyOrder" classname="ProjectAllTime.Tests.Editor.M10_11UnityFinalWiringAuditTests" runstate="Runnable" seed="254409311" result="Passed" start-time="2026-12-01 07:51:15Z" end-time="2026-12-01 07:51:16Z" duration="0.159333" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[/VNConvenienceRuntime | VNSettingsRuntimeBootstrap.dialogueRunner | DialogueRunner /Dialogue System | PASS
+/VNConvenienceRuntime | VNMetaProgressRuntimeBootstrap.dialogueRunner | DialogueRunner /Dialogue System | PASS
+/VNConvenienceRuntime | VNRecordsRuntimeBootstrap.metaProgressBootstrap | VNMetaProgressRuntimeBootstrap /VNConvenienceRuntime | PASS
+/VNConvenienceRuntime | VNRecordsRuntimeBootstrap.yarnProject | YarnProject Assets/_Project/Yarn/GameNarrative.yarnproject | PASS
+Start order: MetaProgress -2; Settings and Records -1; DialogueRunner 0.
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1077" name="M10_12FinalTechnicalValidationTests" fullname="ProjectAllTime.Tests.Editor.M10_12FinalTechnicalValidationTests" classname="ProjectAllTime.Tests.Editor.M10_12FinalTechnicalValidationTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.007323" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1078" name="ProductionRecordsVisibleText_HasStaticKoreanFontCoverage" fullname="ProjectAllTime.Tests.Editor.M10_12FinalTechnicalValidationTests.ProductionRecordsVisibleText_HasStaticKoreanFontCoverage" methodname="ProductionRecordsVisibleText_HasStaticKoreanFontCoverage" classname="ProjectAllTime.Tests.Editor.M10_12FinalTechnicalValidationTests" runstate="Runnable" seed="1169652999" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.005125" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1121" name="M1305RecordsRedesignTests" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:18Z" duration="1.996414" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1129" name="AchievementProgress_UsesClampedProjectedFraction" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.AchievementProgress_UsesClampedProjectedFraction" methodname="AchievementProgress_UsesClampedProjectedFraction" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1952347254" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.113616" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1124" name="ArchiveBodyScroll_OwnsTheProjectedBodyAndViewport" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ArchiveBodyScroll_OwnsTheProjectedBodyAndViewport" methodname="ArchiveBodyScroll_OwnsTheProjectedBodyAndViewport" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="576589130" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.109398" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1126" name="ArchiveDetail_LockedProjectionClearsPreviouslyDisplayedContent" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ArchiveDetail_LockedProjectionClearsPreviouslyDisplayedContent" methodname="ArchiveDetail_LockedProjectionClearsPreviouslyDisplayedContent" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="762294019" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.125565" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1123" name="GalleryFilters_AreThreeDistinctButtons" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.GalleryFilters_AreThreeDistinctButtons" methodname="GalleryFilters_AreThreeDistinctButtons" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="2054361597" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.115548" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1137" name="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.399390" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1134" name="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;TimelineRoot/Templates/TimelineChapterItemTemplate&quot;)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;TimelineRoot/Templates/TimelineChapterItemTemplate&quot;)" methodname="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1122206151" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.146111" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1135" name="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;ArchiveRoot/Templates/ArchiveCategoryItemTemplate&quot;)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;ArchiveRoot/Templates/ArchiveCategoryItemTemplate&quot;)" methodname="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1142892260" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.125372" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1136" name="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;ArchiveRoot/Templates/ArchiveEntryItemTemplate&quot;)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(&quot;ArchiveRoot/Templates/ArchiveEntryItemTemplate&quot;)" methodname="ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="430833018" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:16Z" duration="0.125573" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1133" name="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:17Z" duration="0.565976" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1130" name="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1280,720)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1280,720)" methodname="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="2058957724" result="Passed" start-time="2026-12-01 07:51:16Z" end-time="2026-12-01 07:51:17Z" duration="0.232570" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1131" name="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1600,900)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1600,900)" methodname="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="2031307845" result="Passed" start-time="2026-12-01 07:51:17Z" end-time="2026-12-01 07:51:17Z" duration="0.194269" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1132" name="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1920,1080)" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds(1920,1080)" methodname="ProductionRecords_WhenLaidOut_ShouldMatchNormalizedPaneAndCardBounds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="61130181" result="Passed" start-time="2026-12-01 07:51:17Z" end-time="2026-12-01 07:51:17Z" duration="0.136411" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1122" name="ProductionRecordsShellAndFourViews_AreWired" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRecordsShellAndFourViews_AreWired" methodname="ProductionRecordsShellAndFourViews_AreWired" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1407601825" result="Passed" start-time="2026-12-01 07:51:17Z" end-time="2026-12-01 07:51:17Z" duration="0.110131" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1128" name="ProductionTimelineMarkers_TerminateAtVisibleSequenceEnds" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionTimelineMarkers_TerminateAtVisibleSequenceEnds" methodname="ProductionTimelineMarkers_TerminateAtVisibleSequenceEnds" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="218670104" result="Passed" start-time="2026-12-01 07:51:17Z" end-time="2026-12-01 07:51:17Z" duration="0.111793" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1138" name="RailFocus_WhenRowIsBelowViewport_ShouldRevealRow" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.RailFocus_WhenRowIsBelowViewport_ShouldRevealRow" methodname="RailFocus_WhenRowIsBelowViewport_ShouldRevealRow" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1469930425" result="Passed" start-time="2026-12-01 07:51:17Z" end-time="2026-12-01 07:51:17Z" duration="0.111185" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1125" name="TimelineDetailAndAchievementProgress_UseProductionReferences" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.TimelineDetailAndAchievementProgress_UseProductionReferences" methodname="TimelineDetailAndAchievementProgress_UseProductionReferences" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="1029698860" result="Passed" start-time="2026-12-01 07:51:17Z" end-time="2026-12-01 07:51:17Z" duration="0.114135" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1127" name="TimelineFailure_ClearsSelectedDetailAndDisablesReplay" fullname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.TimelineFailure_ClearsSelectedDetailAndDisablesReplay" methodname="TimelineFailure_ClearsSelectedDetailAndDisablesReplay" classname="ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests" runstate="Runnable" seed="520130025" result="Passed" start-time="2026-12-01 07:51:17Z" end-time="2026-12-01 07:51:18Z" duration="0.115303" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1139" name="VNAchievementEvaluatorTests" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.242457" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1142" name="Conditions_UseAuthoredCollectionMembershipAndExplicitPrerequisites" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.Conditions_UseAuthoredCollectionMembershipAndExplicitPrerequisites" methodname="Conditions_UseAuthoredCollectionMembershipAndExplicitPrerequisites" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="348692897" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.104509" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1140" name="Constructor_RejectsNullDependencies" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.Constructor_RejectsNullDependencies" methodname="Constructor_RejectsNullDependencies" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="50841688" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.002212" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1147" name="DerivedWriteFailure_PreservesSourceAndEarlierUnlocks_AndCanRetryLater" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.DerivedWriteFailure_PreservesSourceAndEarlierUnlocks_AndCanRetryLater" methodname="DerivedWriteFailure_PreservesSourceAndEarlierUnlocks_AndCanRetryLater" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="453741640" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.021325" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1143" name="EmptyCatalogs_NeverSatisfyAllConditions" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.EmptyCatalogs_NeverSatisfyAllConditions" methodname="EmptyCatalogs_NeverSatisfyAllConditions" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="12086207" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.001138" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1141" name="Initialize_CatchesUpDerivedConditionsOnce_SkipsManualAndAlreadyUnlocked_AndDisposeUnsubscribes" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.Initialize_CatchesUpDerivedConditionsOnce_SkipsManualAndAlreadyUnlocked_AndDisposeUnsubscribes" methodname="Initialize_CatchesUpDerivedConditionsOnce_SkipsManualAndAlreadyUnlocked_AndDisposeUnsubscribes" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="1634612012" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.067284" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1145" name="ReadLineNotification_IsIgnored_ButRelevantEndingNotificationEvaluates" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.ReadLineNotification_IsIgnored_ButRelevantEndingNotificationEvaluates" methodname="ReadLineNotification_IsIgnored_ButRelevantEndingNotificationEvaluates" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="941424977" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.014395" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1146" name="ReverseCatalogOrder_ReachesMultiLevelFixedPointWithoutRecursiveEvaluationOrDuplicateWrites" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.ReverseCatalogOrder_ReachesMultiLevelFixedPointWithoutRecursiveEvaluationOrDuplicateWrites" methodname="ReverseCatalogOrder_ReachesMultiLevelFixedPointWithoutRecursiveEvaluationOrDuplicateWrites" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="377843140" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.018542" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1144" name="UnsupportedCondition_FailsDiagnosticallyWithoutWritingOrShadowUnlock" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.UnsupportedCondition_FailsDiagnosticallyWithoutWritingOrShadowUnlock" methodname="UnsupportedCondition_FailsDiagnosticallyWithoutWritingOrShadowUnlock" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="65042019" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.001165" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1148" name="WriteProtectedMetaProgress_ReportsFailureWithoutShadowUnlockOrException" fullname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests.WriteProtectedMetaProgress_ReportsFailureWithoutShadowUnlockOrException" methodname="WriteProtectedMetaProgress_ReportsFailureWithoutShadowUnlockOrException" classname="ProjectAllTime.Tests.Editor.VNAchievementEvaluatorTests" runstate="Runnable" seed="1649856369" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.006982" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1149" name="VNAchievementsViewTests" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" testcasecount="21" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.171563" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1167" name="ActivationRefreshesPersistedUnlockWithoutUiWritesOrDuplicateListeners" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.ActivationRefreshesPersistedUnlockWithoutUiWritesOrDuplicateListeners" methodname="ActivationRefreshesPersistedUnlockWithoutUiWritesOrDuplicateListeners" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="2067054561" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.022731" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1159" name="DerivedAchievementFlowsThroughEvaluatorPersistenceProjectionAndView" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.DerivedAchievementFlowsThroughEvaluatorPersistenceProjectionAndView" methodname="DerivedAchievementFlowsThroughEvaluatorPersistenceProjectionAndView" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="164346261" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.015847" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1153" name="EmptyCatalogShowsEmptyStateClearsDetailAndDoesNotWrite" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.EmptyCatalogShowsEmptyStateClearsDetailAndDoesNotWrite" methodname="EmptyCatalogShowsEmptyStateClearsDetailAndDoesNotWrite" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="830001475" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004184" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1150" name="EnableBeforeInjectionIsSafe_AndActiveInitializationRefreshesImmediately" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.EnableBeforeInjectionIsSafe_AndActiveInitializationRefreshesImmediately" methodname="EnableBeforeInjectionIsSafe_AndActiveInitializationRefreshesImmediately" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1315096275" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.003561" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1151" name="InitializeBeforeActivationRefreshesOnEnable" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.InitializeBeforeActivationRefreshesOnEnable" methodname="InitializeBeforeActivationRefreshesOnEnable" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="2028295357" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.003671" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1152" name="InitializeIsIdempotentForSameServiceAndRejectsNullOrDifferentService" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.InitializeIsIdempotentForSameServiceAndRejectsNullOrDifferentService" methodname="InitializeIsIdempotentForSameServiceAndRejectsNullOrDifferentService" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1192122625" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004180" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1154" name="InitialSelectionPrefersFirstUnlockedThenVisibleLockedThenFirstSecret" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.InitialSelectionPrefersFirstUnlockedThenVisibleLockedThenFirstSecret" methodname="InitialSelectionPrefersFirstUnlockedThenVisibleLockedThenFirstSecret" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1850893256" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.015857" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1158" name="ManualAchievementIntegrationRemainsExternallyUnlockedAndUiOnlyObservesIt" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.ManualAchievementIntegrationRemainsExternallyUnlockedAndUiOnlyObservesIt" methodname="ManualAchievementIntegrationRemainsExternallyUnlockedAndUiOnlyObservesIt" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1856214882" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.009223" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1161" name="PoolReusesTenFourAndSevenRows" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.PoolReusesTenFourAndSevenRows" methodname="PoolReusesTenFourAndSevenRows" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1902413866" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.009229" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1162" name="RebindingUnlockedPoolRowAsSecretClearsIconTitleDetailAndOldCallback" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.RebindingUnlockedPoolRowAsSecretClearsIconTitleDetailAndOldCallback" methodname="RebindingUnlockedPoolRowAsSecretClearsIconTitleDetailAndOldCallback" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1355568190" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.012239" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1160" name="RefreshPreservesSelectedIdAndFallsBackInServiceOrderWhenItDisappears" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.RefreshPreservesSelectedIdAndFallsBackInServiceOrderWhenItDisappears" methodname="RefreshPreservesSelectedIdAndFallsBackInServiceOrderWhenItDisappears" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1157193263" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.007181" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1169" name="RefreshResetsAchievementScrollToTop" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.RefreshResetsAchievementScrollToTop" methodname="RefreshResetsAchievementScrollToTop" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="2060499310" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004423" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1163" name="RepeatedItemBindingAndRefreshKeepOneSelectionCallback" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.RepeatedItemBindingAndRefreshKeepOneSelectionCallback" methodname="RepeatedItemBindingAndRefreshKeepOneSelectionCallback" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1334615570" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.005577" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1156" name="SecretLockedProjectionUsesGenericPlaceholderAndNoMetadata" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.SecretLockedProjectionUsesGenericPlaceholderAndNoMetadata" methodname="SecretLockedProjectionUsesGenericPlaceholderAndNoMetadata" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="1612805565" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004557" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1166" name="ServiceExceptionClearsOldRowsAndDetailAndUsesErrorState" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.ServiceExceptionClearsOldRowsAndDetailAndUsesErrorState" methodname="ServiceExceptionClearsOldRowsAndDetailAndUsesErrorState" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="626817016" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.005048" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1170" name="ServiceExceptionUsesEmptyFallbackWhenErrorUiIsNotConfigured" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.ServiceExceptionUsesEmptyFallbackWhenErrorUiIsNotConfigured" methodname="ServiceExceptionUsesEmptyFallbackWhenErrorUiIsNotConfigured" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="2022101256" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.003960" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1165" name="StateRootsAndDetailWiringMustBeDistinct" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.StateRootsAndDetailWiringMustBeDistinct" methodname="StateRootsAndDetailWiringMustBeDistinct" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="559229825" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.003034" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1157" name="UnlockingHiddenManualAchievementRefreshesTitleDescriptionAndIcon" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.UnlockingHiddenManualAchievementRefreshesTitleDescriptionAndIcon" methodname="UnlockingHiddenManualAchievementRefreshesTitleDescriptionAndIcon" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="84120688" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.009174" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1168" name="ViewOperationsAreReadOnlyAndStoredBytesRemainUnchanged" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.ViewOperationsAreReadOnlyAndStoredBytesRemainUnchanged" methodname="ViewOperationsAreReadOnlyAndStoredBytesRemainUnchanged" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="20361149" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.010793" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1164" name="ViewWiringValidatesScrollContentStateRootsAndOptionalErrorUi" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.ViewWiringValidatesScrollContentStateRootsAndOptionalErrorUi" methodname="ViewWiringValidatesScrollContentStateRootsAndOptionalErrorUi" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="600785758" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004999" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1155" name="VisibleLockedProjectionRendersItsTitleDescriptionAndAllowedIcon" fullname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests.VisibleLockedProjectionRendersItsTitleDescriptionAndAllowedIcon" methodname="VisibleLockedProjectionRendersItsTitleDescriptionAndAllowedIcon" classname="ProjectAllTime.Tests.Editor.VNAchievementsViewTests" runstate="Runnable" seed="63663132" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004601" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1171" name="VNArchiveViewTests" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" testcasecount="19" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.169803" total="19" passed="19" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1177" name="AllLockedCategoryFallsBackToFirstEntryAndUsesOnlySafeTitleOrGenericLabel" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.AllLockedCategoryFallsBackToFirstEntryAndUsesOnlySafeTitleOrGenericLabel" methodname="AllLockedCategoryFallsBackToFirstEntryAndUsesOnlySafeTitleOrGenericLabel" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="130998032" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.011138" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1184" name="ArchiveActivationQueriesFreshProjectionAfterUnlock" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.ArchiveActivationQueriesFreshProjectionAfterUnlock" methodname="ArchiveActivationQueriesFreshProjectionAfterUnlock" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="2103412204" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.012415" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1175" name="CategoryProjectionOrderAndOptInCountsAreRenderedExactly" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.CategoryProjectionOrderAndOptInCountsAreRenderedExactly" methodname="CategoryProjectionOrderAndOptInCountsAreRenderedExactly" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="1006971643" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.013746" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1190" name="ClickingCategoryChangesSelectionAndClearsOldCategoryEntrySelection" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.ClickingCategoryChangesSelectionAndClearsOldCategoryEntrySelection" methodname="ClickingCategoryChangesSelectionAndClearsOldCategoryEntrySelection" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="341776148" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.006117" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1189" name="DisableClearsTransientDetailButRetainsSessionOnlySelection" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.DisableClearsTransientDetailButRetainsSessionOnlySelection" methodname="DisableClearsTransientDetailButRetainsSessionOnlySelection" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="1973221961" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004549" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1174" name="EmptyArchiveShowsGlobalEmptyStateAndClearsBothPoolsAndDetail" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.EmptyArchiveShowsGlobalEmptyStateAndClearsBothPoolsAndDetail" methodname="EmptyArchiveShowsGlobalEmptyStateAndClearsBothPoolsAndDetail" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="90271230" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004584" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1180" name="EmptySelectedCategoryKeepsNavigationAndClearsEntryDetail" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.EmptySelectedCategoryKeepsNavigationAndClearsEntryDetail" methodname="EmptySelectedCategoryKeepsNavigationAndClearsEntryDetail" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="1455373485" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.005362" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1172" name="EnableBeforeInjectionIsSafe_AndInitializationRefreshesWhenActive" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.EnableBeforeInjectionIsSafe_AndInitializationRefreshesWhenActive" methodname="EnableBeforeInjectionIsSafe_AndInitializationRefreshesWhenActive" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="271829762" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004737" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1176" name="InitialEntrySelectionPrefersFirstUnlockedAndLockedRowsRemainSelectable" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.InitialEntrySelectionPrefersFirstUnlockedAndLockedRowsRemainSelectable" methodname="InitialEntrySelectionPrefersFirstUnlockedAndLockedRowsRemainSelectable" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="1608246470" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.010310" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1183" name="InitializeBeforeActivationRefreshesOnEnable" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.InitializeBeforeActivationRefreshesOnEnable" methodname="InitializeBeforeActivationRefreshesOnEnable" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="150857824" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.005068" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1173" name="InitializeIsIdempotentForSameService_AndRejectsNullOrDifferentService" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.InitializeIsIdempotentForSameService_AndRejectsNullOrDifferentService" methodname="InitializeIsIdempotentForSameService_AndRejectsNullOrDifferentService" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="240664840" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004982" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1181" name="PoolReusesEightThreeAndSixCategoriesAndEntries" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.PoolReusesEightThreeAndSixCategoriesAndEntries" methodname="PoolReusesEightThreeAndSixCategoriesAndEntries" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="23841636" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.016944" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1182" name="ReboundPooledRowAndLockedDetailDoNotLeakPreviouslyUnlockedContent" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.ReboundPooledRowAndLockedDetailDoNotLeakPreviouslyUnlockedContent" methodname="ReboundPooledRowAndLockedDetailDoNotLeakPreviouslyUnlockedContent" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="346096570" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.010650" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1179" name="RefreshPreservesValidSelectionsAndFallsBackWithoutCrossCategorySelection" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.RefreshPreservesValidSelectionsAndFallsBackWithoutCrossCategorySelection" methodname="RefreshPreservesValidSelectionsAndFallsBackWithoutCrossCategorySelection" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="554333265" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.017613" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1188" name="RefreshSelectionAndDetailOperationsDoNotWriteMetaProgress" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.RefreshSelectionAndDetailOperationsDoNotWriteMetaProgress" methodname="RefreshSelectionAndDetailOperationsDoNotWriteMetaProgress" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="1543101121" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.011291" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1185" name="RepeatedCategoryAndEntryBindReplaceCallbacksDeterministically" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.RepeatedCategoryAndEntryBindReplaceCallbacksDeterministically" methodname="RepeatedCategoryAndEntryBindReplaceCallbacksDeterministically" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="387757522" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004969" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1187" name="StateRootsAndDetailWiringMustBeDistinctAndComplete" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.StateRootsAndDetailWiringMustBeDistinctAndComplete" methodname="StateRootsAndDetailWiringMustBeDistinctAndComplete" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="1330313165" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.003021" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1178" name="UnlockedDetailDisplaysOnlyProjectedFieldsAndOptionalImage" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.UnlockedDetailDisplaysOnlyProjectedFieldsAndOptionalImage" methodname="UnlockedDetailDisplaysOnlyProjectedFieldsAndOptionalImage" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="1354515117" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.009628" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1186" name="ViewWiringValidationFailsDeterministicallyAndOptionalErrorUiIsOptional" fullname="ProjectAllTime.Tests.Editor.VNArchiveViewTests.ViewWiringValidationFailsDeterministicallyAndOptionalErrorUiIsOptional" methodname="ViewWiringValidationFailsDeterministicallyAndOptionalErrorUiIsOptional" classname="ProjectAllTime.Tests.Editor.VNArchiveViewTests" runstate="Runnable" seed="1858108532" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.005915" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1204" name="VNCGGalleryViewTests" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.138100" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1218" name="BindingOrder_MatchesServiceProjectionOrderWithoutAdditionalSorting" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.BindingOrder_MatchesServiceProjectionOrderWithoutAdditionalSorting" methodname="BindingOrder_MatchesServiceProjectionOrderWithoutAdditionalSorting" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="1472765517" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.016555" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1207" name="EmptyGallery_ShowsGlobalEmptyStateAndNoCells" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.EmptyGallery_ShowsGlobalEmptyStateAndNoCells" methodname="EmptyGallery_ShowsGlobalEmptyStateAndNoCells" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="857562048" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.003729" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1205" name="EnableBeforeInjection_IsSafeAndInitializeRefreshesImmediatelyWhenActive" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.EnableBeforeInjection_IsSafeAndInitializeRefreshesImmediatelyWhenActive" methodname="EnableBeforeInjection_IsSafeAndInitializeRefreshesImmediatelyWhenActive" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="995425295" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004602" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1216" name="GalleryActivation_RefreshesUnlocksAndRemainsReadOnly" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.GalleryActivation_RefreshesUnlocksAndRemainsReadOnly" methodname="GalleryActivation_RefreshesUnlocksAndRemainsReadOnly" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="1289563833" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.019263" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1206" name="Initialize_IsIdempotentForSameServiceAndRejectsNullOrDifferentService" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.Initialize_IsIdempotentForSameServiceAndRejectsNullOrDifferentService" methodname="Initialize_IsIdempotentForSameServiceAndRejectsNullOrDifferentService" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="1316466500" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004228" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1208" name="LockedCells_ShowOnlyProjectedSafeTitlesAndClearArtwork" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.LockedCells_ShowOnlyProjectedSafeTitlesAndClearArtwork" methodname="LockedCells_ShowOnlyProjectedSafeTitlesAndClearArtwork" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="1817795903" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.005402" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1209" name="M1305_FiltersUseProjectedUnlockStateWithoutLeakingOrWriting" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.M1305_FiltersUseProjectedUnlockStateWithoutLeakingOrWriting" methodname="M1305_FiltersUseProjectedUnlockStateWithoutLeakingOrWriting" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="1638959169" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.010846" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1210" name="M1305_ViewerShieldsContentAndRestoresButtonStates" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.M1305_ViewerShieldsContentAndRestoresButtonStates" methodname="M1305_ViewerShieldsContentAndRestoresButtonStates" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="1259171719" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.003953" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1219" name="MissingScrollContentWiring_FailsDeterministicallyAndClearsContent" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.MissingScrollContentWiring_FailsDeterministicallyAndClearsContent" methodname="MissingScrollContentWiring_FailsDeterministicallyAndClearsContent" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="1956292452" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.004102" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1212" name="Pool_ReusesCellsForEightThreeAndSixEntries" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.Pool_ReusesCellsForEightThreeAndSixEntries" methodname="Pool_ReusesCellsForEightThreeAndSixEntries" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="205051391" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.009728" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1217" name="ProjectionFailure_ClearsPreviousCellsAndViewerAndShowsDiagnostic" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.ProjectionFailure_ClearsPreviousCellsAndViewerAndShowsDiagnostic" methodname="ProjectionFailure_ClearsPreviousCellsAndViewerAndShowsDiagnostic" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="171528807" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.015946" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1213" name="RebindingAnUnlockedCellAsLocked_ClearsSpriteTitleAndClickAction" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.RebindingAnUnlockedCellAsLocked_ClearsSpriteTitleAndClickAction" methodname="RebindingAnUnlockedCellAsLocked_ClearsSpriteTitleAndClickAction" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="11128267" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.009203" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1214" name="RepeatedBinding_DoesNotAccumulateButtonCallbacks" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.RepeatedBinding_DoesNotAccumulateButtonCallbacks" methodname="RepeatedBinding_DoesNotAccumulateButtonCallbacks" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="1797143256" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.010409" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1220" name="UiComponents_HaveNoDirectCatalogMetaProgressOrCgIdFieldDependency" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.UiComponents_HaveNoDirectCatalogMetaProgressOrCgIdFieldDependency" methodname="UiComponents_HaveNoDirectCatalogMetaProgressOrCgIdFieldDependency" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="817829731" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.001668" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1211" name="UnlockedCell_UsesProjectionSpriteAndOpensFullscreenViewer" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.UnlockedCell_UsesProjectionSpriteAndOpensFullscreenViewer" methodname="UnlockedCell_UsesProjectionSpriteAndOpensFullscreenViewer" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="819780854" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.008914" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1215" name="Viewer_RejectsNullAndClearsPreviousImageAndTitle" fullname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests.Viewer_RejectsNullAndClearsPreviousImageAndTitle" methodname="Viewer_RejectsNullAndClearsPreviousImageAndTitle" classname="ProjectAllTime.Tests.Editor.VNCGGalleryViewTests" runstate="Runnable" seed="117353264" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.003851" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1335" name="VNLineLifecycleTypewriterIntegrationTests" fullname="ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests" classname="ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.030584" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1337" name="MatchingVisualText_AtOrAboveCharacterCount_RecordsOncePerOccurrence" fullname="ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests.MatchingVisualText_AtOrAboveCharacterCount_RecordsOncePerOccurrence" methodname="MatchingVisualText_AtOrAboveCharacterCount_RecordsOncePerOccurrence" classname="ProjectAllTime.Tests.Editor.VNLineLifecycleTypewriterIntegrationTests" runstate="Runnable" seed="987039358" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.009297" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1357" name="VNMainM9RecordsWiringAuditTests" fullname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" classname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:19Z" duration="0.838569" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1358" name="Composition_UsesOneRuntimeOwnerAndAllAuthoritativeReferences" fullname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.Composition_UsesOneRuntimeOwnerAndAllAuthoritativeReferences" methodname="Composition_UsesOneRuntimeOwnerAndAllAuthoritativeReferences" classname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" runstate="Runnable" seed="418681710" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:18Z" duration="0.124450" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1361" name="DomainViews_ValidateTheirInactiveTemplatesAndScrollContracts" fullname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.DomainViews_ValidateTheirInactiveTemplatesAndScrollContracts" methodname="DomainViews_ValidateTheirInactiveTemplatesAndScrollContracts" classname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" runstate="Runnable" seed="1809958087" result="Passed" start-time="2026-12-01 07:51:18Z" end-time="2026-12-01 07:51:19Z" duration="0.117120" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1364" name="ExistingSceneAuthorities_KeepTheirBaselineAndHaveNoMissingScripts" fullname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.ExistingSceneAuthorities_KeepTheirBaselineAndHaveNoMissingScripts" methodname="ExistingSceneAuthorities_KeepTheirBaselineAndHaveNoMissingScripts" classname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" runstate="Runnable" seed="1379842636" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.124213" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1359" name="Modal_HasFourDistinctInactiveRootsAndRuntimeOwnedControls" fullname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.Modal_HasFourDistinctInactiveRootsAndRuntimeOwnedControls" methodname="Modal_HasFourDistinctInactiveRootsAndRuntimeOwnedControls" classname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" runstate="Runnable" seed="284928532" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.116565" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1363" name="ProductionCatalogs_AreTheFourAuthoritativePopulatedAssetsAndValidate" fullname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.ProductionCatalogs_AreTheFourAuthoritativePopulatedAssetsAndValidate" methodname="ProductionCatalogs_AreTheFourAuthoritativePopulatedAssetsAndValidate" classname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" runstate="Runnable" seed="577501399" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.117746" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1360" name="QuickControl_RetainsNineDistinctButtonsAndTheRecordsEntryPoint" fullname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.QuickControl_RetainsNineDistinctButtonsAndTheRecordsEntryPoint" methodname="QuickControl_RetainsNineDistinctButtonsAndTheRecordsEntryPoint" classname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" runstate="Runnable" seed="797257615" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.115836" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1362" name="Replay_IsAnInactiveOverlayWithEntirelyLocalPresentationAndControls" fullname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests.Replay_IsAnInactiveOverlayWithEntirelyLocalPresentationAndControls" methodname="Replay_IsAnInactiveOverlayWithEntirelyLocalPresentationAndControls" classname="ProjectAllTime.Tests.Editor.VNMainM9RecordsWiringAuditTests" runstate="Runnable" seed="1564677141" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.119844" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1370" name="VNMetaProgressPersistenceTests" fullname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests" classname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests" runstate="Runnable" testcasecount="28" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.098501" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1394" name="EveryRequiredSchemaV1RootField_MustBePresent" fullname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent" classname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.025669" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1391" name="EveryRequiredSchemaV1RootField_MustBePresent(&quot;unlockedArchiveEntries&quot;)" fullname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(&quot;unlockedArchiveEntries&quot;)" methodname="EveryRequiredSchemaV1RootField_MustBePresent" classname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests" runstate="Runnable" seed="987479104" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.004940" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1392" name="EveryRequiredSchemaV1RootField_MustBePresent(&quot;unlockedAchievements&quot;)" fullname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.EveryRequiredSchemaV1RootField_MustBePresent(&quot;unlockedAchievements&quot;)" methodname="EveryRequiredSchemaV1RootField_MustBePresent" classname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests" runstate="Runnable" seed="878313953" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002557" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1386" name="Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection" fullname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection" classname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.023278" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1383" name="Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(&quot;unlockedArchiveEntries&quot;)" fullname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(&quot;unlockedArchiveEntries&quot;)" methodname="Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection" classname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests" runstate="Runnable" seed="710522237" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000945" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1384" name="Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(&quot;unlockedAchievements&quot;)" fullname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests.Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection(&quot;unlockedAchievements&quot;)" methodname="Validation_RejectsNullEmptyAndWhitespaceIdsForEveryCollection" classname="ProjectAllTime.Tests.Editor.VNMetaProgressPersistenceTests" runstate="Runnable" seed="1798033957" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000147" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+            </test-suite>
+            <test-suite type="TestFixture" id="1468" name="VNRecordsCatalogTests" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" testcasecount="49" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.160199" total="49" passed="49" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1508" name="Achievement_AllConditionsRejectEmptyReferencedCatalogs" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_AllConditionsRejectEmptyReferencedCatalogs" methodname="Achievement_AllConditionsRejectEmptyReferencedCatalogs" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="866683121" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.006214" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1509" name="Achievement_AllOfRequiresExistingUniqueNonSelfPrerequisites" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_AllOfRequiresExistingUniqueNonSelfPrerequisites" methodname="Achievement_AllOfRequiresExistingUniqueNonSelfPrerequisites" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1280543330" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.003433" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1507" name="Achievement_CGAndArchiveThresholdsMustFitAuthoredTotals" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_CGAndArchiveThresholdsMustFitAuthoredTotals" methodname="Achievement_CGAndArchiveThresholdsMustFitAuthoredTotals" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="812746195" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.003234" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1506" name="Achievement_ChapterUnlockedMustResolveTimelineChapter" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_ChapterUnlockedMustResolveTimelineChapter" methodname="Achievement_ChapterUnlockedMustResolveTimelineChapter" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="528100100" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001484" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1505" name="Achievement_ManualAndKnownEndingDefinitionsAreValid" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_ManualAndKnownEndingDefinitionsAreValid" methodname="Achievement_ManualAndKnownEndingDefinitionsAreValid" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="534649533" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002234" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1504" name="Achievement_RejectsDuplicateStableIds" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsDuplicateStableIds" methodname="Achievement_RejectsDuplicateStableIds" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1278045063" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001099" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1519" name="Achievement_RejectsIrrelevantOrConflictingConditionFields" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.089591" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1511" name="Achievement_RejectsIrrelevantOrConflictingConditionFields(Manual)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(Manual)" methodname="Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1398151600" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002418" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1512" name="Achievement_RejectsIrrelevantOrConflictingConditionFields(EndingCompleted)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(EndingCompleted)" methodname="Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="810690656" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001148" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1513" name="Achievement_RejectsIrrelevantOrConflictingConditionFields(ChapterUnlocked)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(ChapterUnlocked)" methodname="Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="298160773" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000751" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1514" name="Achievement_RejectsIrrelevantOrConflictingConditionFields(CGCountAtLeast)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(CGCountAtLeast)" methodname="Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1437222783" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000756" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1515" name="Achievement_RejectsIrrelevantOrConflictingConditionFields(ArchiveCountAtLeast)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(ArchiveCountAtLeast)" methodname="Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1754244573" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000693" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1516" name="Achievement_RejectsIrrelevantOrConflictingConditionFields(AllCGsUnlocked)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(AllCGsUnlocked)" methodname="Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="815232596" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000745" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1517" name="Achievement_RejectsIrrelevantOrConflictingConditionFields(AllArchiveEntriesUnlocked)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(AllArchiveEntriesUnlocked)" methodname="Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1963874497" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000740" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1518" name="Achievement_RejectsIrrelevantOrConflictingConditionFields(AllOfAchievements)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsIrrelevantOrConflictingConditionFields(AllOfAchievements)" methodname="Achievement_RejectsIrrelevantOrConflictingConditionFields" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="475793195" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000745" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1510" name="Achievement_RejectsTwoNodeAndMultiNodeCycles" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Achievement_RejectsTwoNodeAndMultiNodeCycles" methodname="Achievement_RejectsTwoNodeAndMultiNodeCycles" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1867719076" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001542" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1483" name="ActualYarnAuthority_ContainsExactM8NodeAndRuntimeLineIds" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.ActualYarnAuthority_ContainsExactM8NodeAndRuntimeLineIds" methodname="ActualYarnAuthority_ContainsExactM8NodeAndRuntimeLineIds" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="588224229" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001400" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1498" name="Archive_EmptyAndOptionalImageAndLockDisclosurePoliciesAreValid" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_EmptyAndOptionalImageAndLockDisclosurePoliciesAreValid" methodname="Archive_EmptyAndOptionalImageAndLockDisclosurePoliciesAreValid" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1134385970" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002820" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1503" name="Archive_RejectsBlankRequiredText" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsBlankRequiredText" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.004645" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1500" name="Archive_RejectsBlankRequiredText(&quot;DisplayTitle&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsBlankRequiredText(&quot;DisplayTitle&quot;)" methodname="Archive_RejectsBlankRequiredText" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1432361456" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001651" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1501" name="Archive_RejectsBlankRequiredText(&quot;Summary&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsBlankRequiredText(&quot;Summary&quot;)" methodname="Archive_RejectsBlankRequiredText" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="178401855" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000777" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1502" name="Archive_RejectsBlankRequiredText(&quot;Body&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsBlankRequiredText(&quot;Body&quot;)" methodname="Archive_RejectsBlankRequiredText" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="255344073" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000756" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1499" name="Archive_RejectsDuplicateCategoryAndEntryIdsAndUnknownCategory" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Archive_RejectsDuplicateCategoryAndEntryIdsAndUnknownCategory" methodname="Archive_RejectsDuplicateCategoryAndEntryIdsAndUnknownCategory" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1334365554" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002701" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1520" name="CatalogLookups_AreOrdinalAndDefinitionCollectionsAreReadOnly" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.CatalogLookups_AreOrdinalAndDefinitionCollectionsAreReadOnly" methodname="CatalogLookups_AreOrdinalAndDefinitionCollectionsAreReadOnly" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="53630614" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002872" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1484" name="CurrentProjectAuthorities_ValidateCompleteInMemoryTechnicalCatalogs" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.CurrentProjectAuthorities_ValidateCompleteInMemoryTechnicalCatalogs" methodname="CurrentProjectAuthorities_ValidateCompleteInMemoryTechnicalCatalogs" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1713359023" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001498" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1482" name="EmptyCatalogs_AreValidAndAllLookupApisReturnFalseForUnknownIds" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.EmptyCatalogs_AreValidAndAllLookupApisReturnFalseForUnknownIds" methodname="EmptyCatalogs_AreValidAndAllLookupApisReturnFalseForUnknownIds" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="851325740" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001624" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1497" name="Gallery_RejectsDuplicateAndUnresolvedPresentationCGs" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Gallery_RejectsDuplicateAndUnresolvedPresentationCGs" methodname="Gallery_RejectsDuplicateAndUnresolvedPresentationCGs" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="875452807" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001521" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1496" name="Gallery_UsesPresentationCatalogForSpriteAuthorityAndAllowsLockedTitleMetadata" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Gallery_UsesPresentationCatalogForSpriteAuthorityAndAllowsLockedTitleMetadata" methodname="Gallery_UsesPresentationCatalogForSpriteAuthorityAndAllowsLockedTitleMetadata" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="891163999" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001226" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1481" name="StableIds_UseLowercaseAsciiSnakeCase" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.003742" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1469" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter_prologue&quot;,True)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter_prologue&quot;,True)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1163911232" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000469" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1470" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter9&quot;,True)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter9&quot;,True)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="676493401" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000107" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1471" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;a1_b2&quot;,True)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;a1_b2&quot;,True)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="312576333" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000100" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1472" name="StableIds_UseLowercaseAsciiSnakeCase(null,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(null,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="546400939" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000101" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1473" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;&quot;,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;&quot;,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1995631627" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000099" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1474" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;   &quot;,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;   &quot;,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="2037578219" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000105" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1475" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;Chapter_prologue&quot;,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;Chapter_prologue&quot;,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="828913152" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000114" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1476" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter prologue&quot;,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter prologue&quot;,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1088234324" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000097" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1477" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;_chapter&quot;,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;_chapter&quot;,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="2145566423" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000099" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1478" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter_&quot;,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter_&quot;,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="545049632" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000097" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1479" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter__one&quot;,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter__one&quot;,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="473255272" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000099" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1480" name="StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter-1&quot;,False)" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.StableIds_UseLowercaseAsciiSnakeCase(&quot;chapter-1&quot;,False)" methodname="StableIds_UseLowercaseAsciiSnakeCase" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="948837714" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000099" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1492" name="Timeline_AllowsSingleStepDiscoveryAndCompletion" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_AllowsSingleStepDiscoveryAndCompletion" methodname="Timeline_AllowsSingleStepDiscoveryAndCompletion" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1215207986" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001557" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1485" name="Timeline_RejectsDuplicateChapterIds" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsDuplicateChapterIds" methodname="Timeline_RejectsDuplicateChapterIds" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1091099388" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001225" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1486" name="Timeline_RejectsDuplicateEntryIdsUsingOrdinalIdentity" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsDuplicateEntryIdsUsingOrdinalIdentity" methodname="Timeline_RejectsDuplicateEntryIdsUsingOrdinalIdentity" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1436529769" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000977" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1489" name="Timeline_RejectsDuplicateMilestoneLine" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsDuplicateMilestoneLine" methodname="Timeline_RejectsDuplicateMilestoneLine" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="569013450" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000831" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1488" name="Timeline_RejectsMissingDiscoveryAndCompletionLines" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsMissingDiscoveryAndCompletionLines" methodname="Timeline_RejectsMissingDiscoveryAndCompletionLines" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="2017931822" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001296" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1493" name="Timeline_RejectsMissingSelfAndCrossChapterParents" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsMissingSelfAndCrossChapterParents" methodname="Timeline_RejectsMissingSelfAndCrossChapterParents" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1498234718" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.005493" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1491" name="Timeline_RejectsNullBlankAndMissingMilestonesAndInvalidMetadata" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsNullBlankAndMissingMilestonesAndInvalidMetadata" methodname="Timeline_RejectsNullBlankAndMissingMilestonesAndInvalidMetadata" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="2137246568" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.003363" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1494" name="Timeline_RejectsParentCycles" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsParentCycles" methodname="Timeline_RejectsParentCycles" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="760735128" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001337" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1487" name="Timeline_RejectsUnknownChapterReference" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsUnknownChapterReference" methodname="Timeline_RejectsUnknownChapterReference" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1526108555" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000908" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1495" name="Timeline_RejectsUnknownReplayNodeAndRelatedCG" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RejectsUnknownReplayNodeAndRelatedCG" methodname="Timeline_RejectsUnknownReplayNodeAndRelatedCG" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="56029092" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001447" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1490" name="Timeline_RequiresDiscoveryAndCompletionInMilestones" fullname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests.Timeline_RequiresDiscoveryAndCompletionInMilestones" methodname="Timeline_RequiresDiscoveryAndCompletionInMilestones" classname="ProjectAllTime.Tests.Editor.VNRecordsCatalogTests" runstate="Runnable" seed="1173591989" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001453" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1521" name="VNRecordsModalTests" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.039276" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1524" name="ButtonCallbacks_MapToTabsAndAreRemovedAndReRegisteredOnce" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.ButtonCallbacks_MapToTabsAndAreRemovedAndReRegisteredOnce" methodname="ButtonCallbacks_MapToTabsAndAreRemovedAndReRegisteredOnce" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1562965868" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.003459" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1525" name="Close_IsIdempotentAndClosedEventObservesHiddenShell" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.Close_IsIdempotentAndClosedEventObservesHiddenShell" methodname="Close_IsIdempotentAndClosedEventObservesHiddenShell" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="478892360" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001800" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1542" name="CloseButtonCancelAndLoadSafeStateUseCoordinatorOwnership" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.CloseButtonCancelAndLoadSafeStateUseCoordinatorOwnership" methodname="CloseButtonCancelAndLoadSafeStateUseCoordinatorOwnership" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1006011790" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002979" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1539" name="Controller_ArbitratesRecordsWithBacklogAndSettingsAndUsesTheExistingGate" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.Controller_ArbitratesRecordsWithBacklogAndSettingsAndUsesTheExistingGate" methodname="Controller_ArbitratesRecordsWithBacklogAndSettingsAndUsesTheExistingGate" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1401724682" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.003810" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1540" name="Controller_RejectsRecordsForM5ModalLoadAndHiddenUi" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.Controller_RejectsRecordsForM5ModalLoadAndHiddenUi" methodname="Controller_RejectsRecordsForM5ModalLoadAndHiddenUi" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="2080547161" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001649" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1541" name="Controller_RollsBackGateWhenRecordsWiringIsInvalid" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.Controller_RollsBackGateWhenRecordsWiringIsInvalid" methodname="Controller_RollsBackGateWhenRecordsWiringIsInvalid" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="476326558" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001174" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1522" name="InitialState_IsClosedAndAllDomainRootsAreInactive" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.InitialState_IsClosedAndAllDomainRootsAreInactive" methodname="InitialState_IsClosedAndAllDomainRootsAreInactive" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="919829614" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001273" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1523" name="OpenAndTabSwitch_UpdateShellBeforeEventsAndSelectOneRoot" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.OpenAndTabSwitch_UpdateShellBeforeEventsAndSelectOneRoot" methodname="OpenAndTabSwitch_UpdateShellBeforeEventsAndSelectOneRoot" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="393949148" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002827" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1543" name="QuickControlRecordsListenerIsSingleAndSurvivesDisableEnable" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.QuickControlRecordsListenerIsSingleAndSurvivesDisableEnable" methodname="QuickControlRecordsListenerIsSingleAndSurvivesDisableEnable" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="114282789" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.002579" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1531" name="WiringValidation_RejectsEachMissingSelectedIndicator" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.005216" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1527" name="WiringValidation_RejectsEachMissingSelectedIndicator(&quot;timelineSelectedIndicator&quot;,&quot;Timeline&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator(&quot;timelineSelectedIndicator&quot;,&quot;Timeline&quot;)" methodname="WiringValidation_RejectsEachMissingSelectedIndicator" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1335685491" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001415" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1528" name="WiringValidation_RejectsEachMissingSelectedIndicator(&quot;gallerySelectedIndicator&quot;,&quot;Gallery&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator(&quot;gallerySelectedIndicator&quot;,&quot;Gallery&quot;)" methodname="WiringValidation_RejectsEachMissingSelectedIndicator" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1277004990" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000874" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1529" name="WiringValidation_RejectsEachMissingSelectedIndicator(&quot;archiveSelectedIndicator&quot;,&quot;Archive&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator(&quot;archiveSelectedIndicator&quot;,&quot;Archive&quot;)" methodname="WiringValidation_RejectsEachMissingSelectedIndicator" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1975672144" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000853" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1530" name="WiringValidation_RejectsEachMissingSelectedIndicator(&quot;achievementsSelectedIndicator&quot;,&quot;Achievements&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEachMissingSelectedIndicator(&quot;achievementsSelectedIndicator&quot;,&quot;Achievements&quot;)" methodname="WiringValidation_RejectsEachMissingSelectedIndicator" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1372183287" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000847" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1538" name="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.007124" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1532" name="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,1)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,1)" methodname="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1557109145" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001308" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1533" name="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,2)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,2)" methodname="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="90835883" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000926" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1534" name="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,3)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(0,3)" methodname="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1608012323" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000836" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1535" name="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(1,2)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(1,2)" methodname="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1340808156" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000847" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1536" name="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(1,3)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(1,3)" methodname="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="225164406" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000849" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1537" name="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(2,3)" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair(2,3)" methodname="WiringValidation_RejectsEveryDuplicateSelectedIndicatorPair" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="590438011" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.000831" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1526" name="WiringValidation_ReportsMissingReferencesAndDuplicateRoots" fullname="ProjectAllTime.Tests.Editor.VNRecordsModalTests.WiringValidation_ReportsMissingReferencesAndDuplicateRoots" methodname="WiringValidation_ReportsMissingReferencesAndDuplicateRoots" classname="ProjectAllTime.Tests.Editor.VNRecordsModalTests" runstate="Runnable" seed="1869342052" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:19Z" duration="0.001297" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1544" name="VNRecordsProjectionTests" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:20Z" duration="0.351710" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1556" name="Achievement_UsesPersistedUnlockAndHidesLockedHiddenMetadata" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Achievement_UsesPersistedUnlockAndHidesLockedHiddenMetadata" methodname="Achievement_UsesPersistedUnlockAndHidesLockedHiddenMetadata" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="1617002519" result="Passed" start-time="2026-12-01 07:51:19Z" end-time="2026-12-01 07:51:20Z" duration="0.016558" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1558" name="AllDomains_IgnorePreserveUnknownIdsAndRepeatedCallsAreSideEffectFree" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.AllDomains_IgnorePreserveUnknownIdsAndRepeatedCallsAreSideEffectFree" methodname="AllDomains_IgnorePreserveUnknownIdsAndRepeatedCallsAreSideEffectFree" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="933517311" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.028371" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1554" name="Archive_HidesLockedFieldsCountsOnlyByOptInAndSortsDeterministically" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Archive_HidesLockedFieldsCountsOnlyByOptInAndSortsDeterministically" methodname="Archive_HidesLockedFieldsCountsOnlyByOptInAndSortsDeterministically" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="1530866794" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.008864" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1555" name="Archive_StaleUnlockDoesNotCreateAnEntryOrInflateCompletionCount" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Archive_StaleUnlockDoesNotCreateAnEntryOrInflateCompletionCount" methodname="Archive_StaleUnlockDoesNotCreateAnEntryOrInflateCompletionCount" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="262978988" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.006263" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1551" name="Gallery_LockMetadataProtectsTitleAndArtworkAndFreshQueriesSeeUnlocks" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Gallery_LockMetadataProtectsTitleAndArtworkAndFreshQueriesSeeUnlocks" methodname="Gallery_LockMetadataProtectsTitleAndArtworkAndFreshQueriesSeeUnlocks" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="1757558245" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.007124" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1553" name="Gallery_UnlockedMissingSpriteReturnsDeterministicDiagnostic" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Gallery_UnlockedMissingSpriteReturnsDeterministicDiagnostic" methodname="Gallery_UnlockedMissingSpriteReturnsDeterministicDiagnostic" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="869442834" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.005941" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1552" name="Gallery_UsesActualM3SpriteAndIgnoresStaleUnlockIds" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Gallery_UsesActualM3SpriteAndIgnoresStaleUnlockIds" methodname="Gallery_UsesActualM3SpriteAndIgnoresStaleUnlockIds" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="430676509" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.012136" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1557" name="ProjectionCollectionsAreReadOnlySnapshots" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.ProjectionCollectionsAreReadOnlySnapshots" methodname="ProjectionCollectionsAreReadOnlySnapshots" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="706912124" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.024699" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1546" name="ServiceConstructors_RejectNullDependencies" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.ServiceConstructors_RejectNullDependencies" methodname="ServiceConstructors_RejectNullDependencies" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="537002271" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.001890" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1550" name="Timeline_CompletionWinsAndMilestonesAloneRemainHidden" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Timeline_CompletionWinsAndMilestonesAloneRemainHidden" methodname="Timeline_CompletionWinsAndMilestonesAloneRemainHidden" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="788511999" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.020642" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1547" name="Timeline_HidesLockedChaptersAndProjectsOnlyDurablyDiscoveredEntries" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Timeline_HidesLockedChaptersAndProjectsOnlyDurablyDiscoveredEntries" methodname="Timeline_HidesLockedChaptersAndProjectsOnlyDurablyDiscoveredEntries" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="23592194" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.029542" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1549" name="Timeline_OrdersChaptersAndEntriesBySortThenOrdinalId" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Timeline_OrdersChaptersAndEntriesBySortThenOrdinalId" methodname="Timeline_OrdersChaptersAndEntriesBySortThenOrdinalId" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="139910506" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.046979" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1548" name="Timeline_UsesExactM8LineIdsForHiddenDiscoveredCompletedTransitions" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.Timeline_UsesExactM8LineIdsForHiddenDiscoveredCompletedTransitions" methodname="Timeline_UsesExactM8LineIdsForHiddenDiscoveredCompletedTransitions" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="989012949" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.023388" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1545" name="UnlockMapping_UsesCommittedHistoryAndCatchesUpIdempotently" fullname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests.UnlockMapping_UsesCommittedHistoryAndCatchesUpIdempotently" methodname="UnlockMapping_UsesCommittedHistoryAndCatchesUpIdempotently" classname="ProjectAllTime.Tests.Editor.VNRecordsProjectionTests" runstate="Runnable" seed="173793853" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.023534" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1559" name="VNRecordsRuntimeBootstrapTests" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" testcasecount="21" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:23Z" duration="3.327780" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1581" name="Destroy_DisposesOnlyTheOwnedEvaluatorAndRetainsM8AndSceneUi" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.Destroy_DisposesOnlyTheOwnedEvaluatorAndRetainsM8AndSceneUi" methodname="Destroy_DisposesOnlyTheOwnedEvaluatorAndRetainsM8AndSceneUi" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1928062188" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.150141" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1580" name="EvaluatorFailure_PreservesDiagnosticAndDoesNotInitializeViews" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.EvaluatorFailure_PreservesDiagnosticAndDoesNotInitializeViews" methodname="EvaluatorFailure_PreservesDiagnosticAndDoesNotInitializeViews" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="747095502" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.144529" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1579" name="FailedAttempt_DoesNotRetryAfterWiringIsRepaired" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.FailedAttempt_DoesNotRetryAfterWiringIsRepaired" methodname="FailedAttempt_DoesNotRetryAfterWiringIsRepaired" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="196937914" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.137399" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1576" name="InvalidCatalog_PropagatesTheExistingValidatorDiagnostic" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.InvalidCatalog_PropagatesTheExistingValidatorDiagnostic" methodname="InvalidCatalog_PropagatesTheExistingValidatorDiagnostic" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1714406511" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.139944" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1575" name="InvalidView_IsRejectedBeforeEvaluatorSubscription" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.InvalidView_IsRejectedBeforeEvaluatorSubscription" methodname="InvalidView_IsRejectedBeforeEvaluatorSubscription" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="174787731" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:20Z" duration="0.136850" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1573" name="MetaProgress_MustAlreadyBeInitializedAndMustExposeItsSingleAuthority" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.MetaProgress_MustAlreadyBeInitializedAndMustExposeItsSingleAuthority" methodname="MetaProgress_MustAlreadyBeInitializedAndMustExposeItsSingleAuthority" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="790479790" result="Passed" start-time="2026-12-01 07:51:20Z" end-time="2026-12-01 07:51:21Z" duration="0.140992" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1574" name="MissingMetaProgressService_IsRejectedWithoutCreatingAnotherAuthority" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.MissingMetaProgressService_IsRejectedWithoutCreatingAnotherAuthority" methodname="MissingMetaProgressService_IsRejectedWithoutCreatingAnotherAuthority" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1445343887" result="Passed" start-time="2026-12-01 07:51:21Z" end-time="2026-12-01 07:51:21Z" duration="0.137021" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1572" name="NullDependency_FailsBeforeCompositionOrPersistence" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-01 07:51:21Z" end-time="2026-12-01 07:51:23Z" duration="1.778417" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1560" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;metaProgressBootstrap&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;metaProgressBootstrap&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1540859156" result="Passed" start-time="2026-12-01 07:51:21Z" end-time="2026-12-01 07:51:21Z" duration="0.135250" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1561" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;yarnProject&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;yarnProject&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="732735514" result="Passed" start-time="2026-12-01 07:51:21Z" end-time="2026-12-01 07:51:21Z" duration="0.137140" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1562" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;presentationCatalog&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;presentationCatalog&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1365704848" result="Passed" start-time="2026-12-01 07:51:21Z" end-time="2026-12-01 07:51:21Z" duration="0.135843" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1563" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;timelineCatalog&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;timelineCatalog&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="170830774" result="Passed" start-time="2026-12-01 07:51:21Z" end-time="2026-12-01 07:51:21Z" duration="0.135655" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1564" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;galleryCatalog&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;galleryCatalog&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1700142886" result="Passed" start-time="2026-12-01 07:51:21Z" end-time="2026-12-01 07:51:21Z" duration="0.141032" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1565" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;archiveCatalog&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;archiveCatalog&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="735262186" result="Passed" start-time="2026-12-01 07:51:21Z" end-time="2026-12-01 07:51:22Z" duration="0.143388" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1566" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;achievementCatalog&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;achievementCatalog&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="701557672" result="Passed" start-time="2026-12-01 07:51:22Z" end-time="2026-12-01 07:51:22Z" duration="0.141841" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1567" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;timelineView&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;timelineView&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="677346307" result="Passed" start-time="2026-12-01 07:51:22Z" end-time="2026-12-01 07:51:22Z" duration="0.141113" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1568" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;galleryView&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;galleryView&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1687564295" result="Passed" start-time="2026-12-01 07:51:22Z" end-time="2026-12-01 07:51:22Z" duration="0.138861" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1569" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;archiveView&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;archiveView&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="268633063" result="Passed" start-time="2026-12-01 07:51:22Z" end-time="2026-12-01 07:51:22Z" duration="0.149810" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1570" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;achievementsView&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;achievementsView&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1739357121" result="Passed" start-time="2026-12-01 07:51:22Z" end-time="2026-12-01 07:51:22Z" duration="0.150530" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1571" name="NullDependency_FailsBeforeCompositionOrPersistence(&quot;replayController&quot;)" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.NullDependency_FailsBeforeCompositionOrPersistence(&quot;replayController&quot;)" methodname="NullDependency_FailsBeforeCompositionOrPersistence" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1208127745" result="Passed" start-time="2026-12-01 07:51:22Z" end-time="2026-12-01 07:51:23Z" duration="0.222580" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1578" name="SameBootstrap_InitializesServicesAndEvaluatorExactlyOnce" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.SameBootstrap_InitializesServicesAndEvaluatorExactlyOnce" methodname="SameBootstrap_InitializesServicesAndEvaluatorExactlyOnce" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1248621415" result="Passed" start-time="2026-12-01 07:51:23Z" end-time="2026-12-01 07:51:23Z" duration="0.222246" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1577" name="ValidComposition_UsesM8ServiceAndInitializesEvaluationBeforeFirstViewProjection" fullname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests.ValidComposition_UsesM8ServiceAndInitializesEvaluationBeforeFirstViewProjection" methodname="ValidComposition_UsesM8ServiceAndInitializesEvaluationBeforeFirstViewProjection" classname="ProjectAllTime.Tests.Editor.VNRecordsRuntimeBootstrapTests" runstate="Runnable" seed="1820284945" result="Passed" start-time="2026-12-01 07:51:23Z" end-time="2026-12-01 07:51:23Z" duration="0.334262" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1582" name="VNReplayIntegrationTests" fullname="ProjectAllTime.Tests.Editor.VNReplayIntegrationTests" classname="ProjectAllTime.Tests.Editor.VNReplayIntegrationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-01 07:51:23Z" end-time="2026-12-01 07:51:26Z" duration="3.174024" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1584" name="StaleTimelineRow_RechecksFreshSnapshotBeforeCreatingRunner" fullname="ProjectAllTime.Tests.Editor.VNReplayIntegrationTests.StaleTimelineRow_RechecksFreshSnapshotBeforeCreatingRunner" methodname="StaleTimelineRow_RechecksFreshSnapshotBeforeCreatingRunner" classname="ProjectAllTime.Tests.Editor.VNReplayIntegrationTests" runstate="Runnable" seed="33490582" result="Passed" start-time="2026-12-01 07:51:23Z" end-time="2026-12-01 07:51:23Z" duration="0.072618" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1586" name="TimelineReplayFlow_UsesManualNextAndCleansUpOnCompletionCloseTabAndRecordsClose" fullname="ProjectAllTime.Tests.Editor.VNReplayIntegrationTests.TimelineReplayFlow_UsesManualNextAndCleansUpOnCompletionCloseTabAndRecordsClose" methodname="TimelineReplayFlow_UsesManualNextAndCleansUpOnCompletionCloseTabAndRecordsClose" classname="ProjectAllTime.Tests.Editor.VNReplayIntegrationTests" runstate="Runnable" seed="1426874896" result="Passed" start-time="2026-12-01 07:51:23Z" end-time="2026-12-01 07:51:26Z" duration="3.093585" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[M9-09 runtime: Timeline EntryId -> fresh Completed/safe check -> Replay session under ReplayHost -> isolated LinePresenter/manual Next -> visual commands -> completion/cancel/modal/tab cleanup PASS.
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1660" name="VNTimelineRuntimeTests" fullname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" classname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.176369" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1663" name="ChapterCompletion_ConsidersHiddenAuthoredEntries_AndCompletionReadCanRevealEntry" fullname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.ChapterCompletion_ConsidersHiddenAuthoredEntries_AndCompletionReadCanRevealEntry" methodname="ChapterCompletion_ConsidersHiddenAuthoredEntries_AndCompletionReadCanRevealEntry" classname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" runstate="Runnable" seed="1273697494" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.023595" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1662" name="ChapterStates_UseM8CompletionMarkersAndKeepZeroEntryChaptersAvailable" fullname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.ChapterStates_UseM8CompletionMarkersAndKeepZeroEntryChaptersAvailable" methodname="ChapterStates_UseM8CompletionMarkersAndKeepZeroEntryChaptersAvailable" classname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" runstate="Runnable" seed="537878763" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.030696" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1661" name="Constructor_RejectsNullDependencies" fullname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.Constructor_RejectsNullDependencies" methodname="Constructor_RejectsNullDependencies" classname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" runstate="Runnable" seed="1471418433" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.001045" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1666" name="LockedChapters_DoNotInferUnlockFromInconsistentReadHistory" fullname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.LockedChapters_DoNotInferUnlockFromInconsistentReadHistory" methodname="LockedChapters_DoNotInferUnlockFromInconsistentReadHistory" classname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" runstate="Runnable" seed="829873763" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.009645" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1665" name="Ordering_IsSortOrderThenOrdinalIdRegardlessOfAuthoredListOrder" fullname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.Ordering_IsSortOrderThenOrdinalIdRegardlessOfAuthoredListOrder" methodname="Ordering_IsSortOrderThenOrdinalIdRegardlessOfAuthoredListOrder" classname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" runstate="Runnable" seed="1563139142" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.048202" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1667" name="Snapshot_IsImmutableFreshReadOnlyAndIgnoresUnknownMetaProgressIds" fullname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.Snapshot_IsImmutableFreshReadOnlyAndIgnoresUnknownMetaProgressIds" methodname="Snapshot_IsImmutableFreshReadOnlyAndIgnoresUnknownMetaProgressIds" classname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" runstate="Runnable" seed="211376776" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.032735" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1664" name="VisibleTopology_ReparentsChildrenWhenParentBecomesVisibleInFreshSnapshot" fullname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests.VisibleTopology_ReparentsChildrenWhenParentBecomesVisibleInFreshSnapshot" methodname="VisibleTopology_ReparentsChildrenWhenParentBecomesVisibleInFreshSnapshot" classname="ProjectAllTime.Tests.Editor.VNTimelineRuntimeTests" runstate="Runnable" seed="1814882179" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.024872" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1668" name="VNTimelineViewTests" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:27Z" duration="0.348324" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1681" name="ActualM8StableIdsFlowThroughProjectionRuntimeAndUi" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.ActualM8StableIdsFlowThroughProjectionRuntimeAndUi" methodname="ActualM8StableIdsFlowThroughProjectionRuntimeAndUi" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="966006270" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.047594" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1677" name="ChapterItem_RebindingAndDisableEnableNeverAccumulatesClickListeners" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.ChapterItem_RebindingAndDisableEnableNeverAccumulatesClickListeners" methodname="ChapterItem_RebindingAndDisableEnableNeverAccumulatesClickListeners" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="1976692518" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:26Z" duration="0.003738" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1674" name="ChapterStates_RenderLockedAvailableInProgressAndCompletedWithoutCounts" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.ChapterStates_RenderLockedAvailableInProgressAndCompletedWithoutCounts" methodname="ChapterStates_RenderLockedAvailableInProgressAndCompletedWithoutCounts" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="375654467" result="Passed" start-time="2026-12-01 07:51:26Z" end-time="2026-12-01 07:51:27Z" duration="0.038447" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1670" name="EmptySnapshot_ShowsGlobalEmptyStateAndClearsAllContent" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.EmptySnapshot_ShowsGlobalEmptyStateAndClearsAllContent" methodname="EmptySnapshot_ShowsGlobalEmptyStateAndClearsAllContent" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="1840929448" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.004889" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1683" name="EntryItem_WithHiddenOrInvalidStateClearsMetadataAndNeverBecomesInteractive" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.EntryItem_WithHiddenOrInvalidStateClearsMetadataAndNeverBecomesInteractive" methodname="EntryItem_WithHiddenOrInvalidStateClearsMetadataAndNeverBecomesInteractive" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="15333010" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.003444" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1675" name="EntryTree_FlattensDepthFirstInRuntimeChildOrderAndIndentsRows" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.EntryTree_FlattensDepthFirstInRuntimeChildOrderAndIndentsRows" methodname="EntryTree_FlattensDepthFirstInRuntimeChildOrderAndIndentsRows" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="1122751716" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.032666" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1680" name="HiddenParentAndLockedChapterNeverExposeEntryTopologyOrRelatedCgIds" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.HiddenParentAndLockedChapterNeverExposeEntryTopologyOrRelatedCgIds" methodname="HiddenParentAndLockedChapterNeverExposeEntryTopologyOrRelatedCgIds" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="870656691" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.016751" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1669" name="Initialization_RejectsNullIsIdempotentAndRefreshesWhenAlreadyActive" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.Initialization_RejectsNullIsIdempotentAndRefreshesWhenAlreadyActive" methodname="Initialization_RejectsNullIsIdempotentAndRefreshesWhenAlreadyActive" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="366953003" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.003938" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1682" name="InitializeRefreshSelectionScrollAndRootLifecycleProduceZeroWrites" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.InitializeRefreshSelectionScrollAndRootLifecycleProduceZeroWrites" methodname="InitializeRefreshSelectionScrollAndRootLifecycleProduceZeroWrites" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="508359458" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.023932" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1672" name="InitialSelection_SkipsEarlierLockedChapterAndPreservesValidSelection" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.InitialSelection_SkipsEarlierLockedChapterAndPreservesValidSelection" methodname="InitialSelection_SkipsEarlierLockedChapterAndPreservesValidSelection" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="499720281" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.016133" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1673" name="InitialSelection_UsesFirstLockedWhenEveryVisibleChapterIsLocked" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.InitialSelection_UsesFirstLockedWhenEveryVisibleChapterIsLocked" methodname="InitialSelection_UsesFirstLockedWhenEveryVisibleChapterIsLocked" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="267652214" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.005476" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1671" name="InvalidWiring_ReturnsDiagnosticAndClearsRatherThanThrowing" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.InvalidWiring_ReturnsDiagnosticAndClearsRatherThanThrowing" methodname="InvalidWiring_ReturnsDiagnosticAndClearsRatherThanThrowing" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="1298178758" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.003092" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1676" name="Pools_GrowToMaximumReuseInstancesAndDeactivateSurplus" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.Pools_GrowToMaximumReuseInstancesAndDeactivateSurplus" methodname="Pools_GrowToMaximumReuseInstancesAndDeactivateSurplus" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="559389553" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.055605" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1684" name="ReplayButton_RequiresCompletedVisibleSafeEntryAndRebindingKeepsOneListener" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.ReplayButton_RequiresCompletedVisibleSafeEntryAndRebindingKeepsOneListener" methodname="ReplayButton_RequiresCompletedVisibleSafeEntryAndRebindingKeepsOneListener" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="1794805124" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.033434" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1679" name="RootReactivationBuildsFreshSnapshotAndPreservesSelection" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.RootReactivationBuildsFreshSnapshotAndPreservesSelection" methodname="RootReactivationBuildsFreshSnapshotAndPreservesSelection" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="1107077125" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.021329" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1678" name="SelectingDifferentChapterAndRefreshingResetScrollToTop" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.SelectingDifferentChapterAndRefreshingResetScrollToTop" methodname="SelectingDifferentChapterAndRefreshingResetScrollToTop" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="1040943429" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.025252" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1685" name="UiComponentsExposeNoReplayCatalogMetaProgressOrGalleryDependency" fullname="ProjectAllTime.Tests.Editor.VNTimelineViewTests.UiComponentsExposeNoReplayCatalogMetaProgressOrGalleryDependency" methodname="UiComponentsExposeNoReplayCatalogMetaProgressOrGalleryDependency" classname="ProjectAllTime.Tests.Editor.VNTimelineViewTests" runstate="Runnable" seed="566688880" result="Passed" start-time="2026-12-01 07:51:27Z" end-time="2026-12-01 07:51:27Z" duration="0.005645" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/UserK/AppData/LocalLow/DefaultCompany/My project\TestResults.xml
+Saving results to: C:/Users/UserK/AppData/LocalLow/DefaultCompany/My project\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

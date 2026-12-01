@@ -18,12 +18,16 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         [SerializeField] private ScrollRect entryScrollRect;
         [SerializeField] private Transform entryContent;
         [SerializeField] private VNTimelineEntryItem entryItemPrefab;
+        [SerializeField] private Transform chapterGuidance;
         [SerializeField] private TMP_Text selectedChapterTitleText;
         [SerializeField] private GameObject globalEmptyStateRoot;
         [SerializeField] private GameObject chapterLockedStateRoot;
         [SerializeField] private GameObject chapterEmptyStateRoot;
         [SerializeField] private GameObject chapterContentStateRoot;
         [SerializeField] private TMP_Text selectedChapterStateText;
+        [SerializeField] private TMP_Text selectedEntryTitleText;
+        [SerializeField] private TMP_Text selectedEntryStateText;
+        [SerializeField] private Button selectedReplayButton;
 
         private readonly List<VNTimelineChapterItem> chapterItems = new();
         private readonly List<VNTimelineEntryItem> entryItems = new();
@@ -32,6 +36,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         private VNReplayController replayController;
         private VNTimelineSnapshot currentSnapshot;
         private string selectedChapterId;
+        private string selectedEntryId;
         private bool initialized;
 
         public string SelectedChapterId => selectedChapterId;
@@ -41,6 +46,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         {
             SetStateRoots(globalEmpty: false, locked: false, empty: false, content: false);
             ClearSelectedChapterText();
+            selectedReplayButton?.onClick.AddListener(ReplaySelected);
         }
 
         private void OnEnable()
@@ -51,6 +57,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         private void OnDestroy()
         {
             if (replayController != null) replayController.ReplayEnded -= HandleReplayEnded;
+            selectedReplayButton?.onClick.RemoveListener(ReplaySelected);
         }
 
         public bool Initialize(VNTimelineRuntime timelineRuntime)
@@ -145,6 +152,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             BindChapterItems(snapshot.Chapters, selectedChapterId);
             if (snapshot.Chapters.Count == 0)
             {
+                SetSelectedEntry(null);
                 SetStateRoots(globalEmpty: true, locked: false, empty: false, content: false);
                 ClearSelectedChapterText();
                 DeactivateEntryItems();
@@ -171,6 +179,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             if (string.Equals(selectedChapterId, chapterId, StringComparison.Ordinal)) return true;
 
             selectedChapterId = chapterId;
+            selectedEntryId = null;
             BindChapterItems(currentSnapshot.Chapters, selectedChapterId);
             if (!BindSelectedChapter(chapter))
             {
@@ -192,6 +201,7 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
 
             if (chapter == null)
             {
+                SetSelectedEntry(null);
                 SetStateRoots(globalEmpty: true, locked: false, empty: false, content: false);
                 return true;
             }
@@ -199,15 +209,18 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             switch (chapter.State)
             {
                 case VNTimelineChapterState.Locked:
+                    SetSelectedEntry(null);
                     SetStateRoots(globalEmpty: false, locked: true, empty: false, content: false);
                     return true;
                 case VNTimelineChapterState.Available:
+                    SetSelectedEntry(null);
                     SetStateRoots(globalEmpty: false, locked: false, empty: true, content: false);
                     return true;
                 case VNTimelineChapterState.InProgress:
                 case VNTimelineChapterState.Completed:
                     if (chapter.Roots == null || chapter.Roots.Count == 0)
                     {
+                        SetSelectedEntry(null);
                         SetStateRoots(globalEmpty: false, locked: false, empty: true, content: false);
                         return true;
                     }
@@ -217,7 +230,13 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
                         return false;
                     }
                     SetStateRoots(globalEmpty: false, locked: false, empty: false, content: true);
-                    return BindEntryItems();
+                    var bound = BindEntryItems();
+                    if (bound && flattenedEntries.Count > 0)
+                    {
+                        var existing = flattenedEntries.FindIndex(x => x.EntryId == selectedEntryId);
+                        SetSelectedEntry(flattenedEntries[existing >= 0 ? existing : 0]);
+                    }
+                    return bound;
                 default:
                     LastDiagnostic = "Timeline chapter has an unsupported state.";
                     return false;
@@ -227,6 +246,11 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         private void BindChapterItems(IReadOnlyList<VNTimelineChapterRuntime> chapters, string selectedId)
         {
             EnsureChapterPool(chapters.Count);
+            if (chapterGuidance != null)
+            {
+                chapterGuidance.gameObject.SetActive(chapters.Count > 0);
+                chapterGuidance.SetAsLastSibling();
+            }
             for (var index = 0; index < chapterItems.Count; index++)
             {
                 var item = chapterItems[index];
@@ -255,12 +279,13 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
                 {
                     var entry = flattenedEntries[index];
                     var canReplay = replayController != null && replayController.CanReplay(entry.EntryId);
-                    if (!item.Bind(entry.EntryId, entry.DisplayTitle, entry.State, entry.Depth, canReplay, HandleReplayRequested))
+                    if (!item.Bind(entry.EntryId, entry.DisplayTitle, entry.State, entry.Depth, canReplay, HandleReplayRequested, HandleEntrySelected))
                     {
                         DeactivateEntryItems();
                         LastDiagnostic = "Timeline runtime exposed an unsupported entry state.";
                         return false;
                     }
+                    item.SetSequencePosition(index, flattenedEntries.Count);
                     if (!item.gameObject.activeSelf) item.gameObject.SetActive(true);
                 }
                 else
@@ -352,6 +377,28 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
             entryScrollRect.verticalNormalizedPosition = 1f;
         }
 
+        private void HandleEntrySelected(string id)
+        {
+            foreach (var entry in flattenedEntries)
+                if (string.Equals(entry.EntryId, id, StringComparison.Ordinal)) { SetSelectedEntry(entry); return; }
+        }
+        private void SetSelectedEntry(FlattenedEntry? entry)
+        {
+            selectedEntryId = entry?.EntryId;
+            for (var i = 0; i < entryItems.Count; i++)
+                if (entryItems[i] != null) entryItems[i].SetSelected(entry.HasValue && i < flattenedEntries.Count && flattenedEntries[i].EntryId == selectedEntryId);
+            if (selectedEntryTitleText != null) selectedEntryTitleText.text = entry?.DisplayTitle ?? "선택된 장면 없음";
+            if (selectedEntryStateText != null) selectedEntryStateText.text = entry.HasValue
+                ? (entry.Value.State == VNTimelineEntryState.Completed ? "완료한 장면" : "발견한 장면")
+                : "장면을 선택하면 여기에 표시됩니다.";
+            if (selectedReplayButton != null)
+                selectedReplayButton.interactable = entry.HasValue && entry.Value.State == VNTimelineEntryState.Completed && replayController != null && replayController.CanReplay(entry.Value.EntryId);
+        }
+        private void ReplaySelected()
+        {
+            if (!string.IsNullOrEmpty(selectedEntryId) && flattenedEntries.Exists(x => x.EntryId == selectedEntryId && x.State == VNTimelineEntryState.Completed) && replayController != null && replayController.CanReplay(selectedEntryId))
+                replayController.TryStartReplay(selectedEntryId);
+        }
         private void HandleChapterSelected(string chapterId) => TrySelectChapter(chapterId);
 
         private void HandleReplayRequested(string entryId)
@@ -384,6 +431,8 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         private bool FailAndClear(string diagnostic)
         {
             currentSnapshot = null;
+            selectedChapterId = null;
+            SetSelectedEntry(null);
             DeactivateChapterItems();
             DeactivateEntryItems();
             SetStateRoots(globalEmpty: false, locked: false, empty: false, content: false);
@@ -421,10 +470,10 @@ namespace ProjectAllTime.VN.Records.Timeline.UI
         {
             return state switch
             {
-                VNTimelineChapterState.Locked => "Locked",
-                VNTimelineChapterState.Available => "Available",
-                VNTimelineChapterState.InProgress => "In progress",
-                VNTimelineChapterState.Completed => "Completed",
+                VNTimelineChapterState.Locked => "잠김",
+                VNTimelineChapterState.Available => "열림",
+                VNTimelineChapterState.InProgress => "진행 중",
+                VNTimelineChapterState.Completed => "완료",
                 _ => string.Empty,
             };
         }

@@ -19,6 +19,10 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
         [SerializeField] private GameObject contentStateRoot;
         [SerializeField] private GameObject errorStateRoot;
         [SerializeField] private TMP_Text errorText;
+        [SerializeField] private TMP_Text progressText;
+        [SerializeField] private Image progressFill;
+        [SerializeField] private TMP_Text progressPercent;
+        [SerializeField] private TMP_Text sectionCount;
 
         private readonly List<VNAchievementItem> items = new();
         private VNAchievementService achievementService;
@@ -125,6 +129,15 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
             if (achievements == null)
                 return FailAndClear("Achievement service returned no projection list.");
             currentAchievements = achievements;
+            if (progressText != null || progressFill != null || sectionCount != null)
+            {
+                var unlocked = 0;
+                foreach (var achievement in achievements) if (achievement != null && achievement.IsUnlocked) unlocked++;
+                if (sectionCount != null) sectionCount.text = $"달성 {unlocked} / {achievements.Count}";
+                if (progressText != null) progressText.text = "수집한 업적 " + unlocked + " / " + achievements.Count;
+                if (progressPercent != null) progressPercent.text = achievements.Count == 0 ? "0%" : Mathf.RoundToInt(100f * unlocked / achievements.Count) + "%";
+                if (progressFill != null) SetProgress(achievements.Count == 0 ? 0f : (float)unlocked / achievements.Count);
+            }
             if (achievements.Count == 0)
             {
                 selectedAchievementId = null;
@@ -238,11 +251,24 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
         {
             DeactivateAllItems();
             currentAchievements = null;
+            if (progressText != null) progressText.text = string.Empty;
+            if (progressPercent != null) progressPercent.text = string.Empty;
+            if (sectionCount != null) sectionCount.text = string.Empty;
+            if (progressFill != null) SetProgress(0f);
             if (detailView != null) detailView.Clear();
             SetStateRoots(errorStateRoot == null, false, errorStateRoot != null, diagnostic);
             ResetScrollToTop();
             LastDiagnostic = diagnostic;
             return false;
+        }
+
+        private void SetProgress(float value)
+        {
+            var rect = progressFill.rectTransform;
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = new Vector2(Mathf.Clamp01(value), 1f);
+            rect.offsetMin = Vector2.zero;
+            rect.offsetMax = Vector2.zero;
         }
 
         private void DeactivateAllItems()

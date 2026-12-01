@@ -1,0 +1,8 @@
+460 Shader: ConvGeneric
+9 Shader: Hidden/Sentis/ScatterND
+6 Shader: Hidden/Sentis/ConvTranspose
+4 Shader: Hidden/Sentis/SliceSet
+3 Shader: Hidden/Sentis/GridSample
+2 Shader: Hidden/Sentis/ScatterElements
+1 Pipeline: No RuntimePipelineConfig asset found (Project Settings > Pipeline > Runtime). Pipeline will be disabled in Player builds.
+1 Shader: Hidden/Sentis/Pad

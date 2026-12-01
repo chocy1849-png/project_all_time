@@ -1,0 +1,2 @@
+command	success	result	parameters
+build	true	{"status":"queued","buildId":"build_1de2b10e70f8"}	{"target":"StandaloneWindows64","outputPath":"Temp/RecordsParityWin64/ProjectAllTime.exe","confirm":"true"}

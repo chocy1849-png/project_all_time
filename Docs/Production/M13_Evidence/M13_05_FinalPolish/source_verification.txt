@@ -1,0 +1,5 @@
+Restored committed scratch state: Assets/TextMesh Pro/Resources/Fonts & Materials/NotoSansKR-Regular SDF.asset
+Restored committed scratch state: Assets/_Project/Fonts/Pretendard/Pretendard-Medium SDF.asset
+Restored committed scratch state: Assets/_Project/Fonts/Pretendard/Pretendard-Regular SDF.asset
+Restored committed scratch state: Assets/_Project/Fonts/Pretendard/Pretendard-SemiBold SDF.asset
+Compared changed Assets, Packages and ProjectSettings paths against 70e1535f49704fdc12198023ac4373143c3967f8

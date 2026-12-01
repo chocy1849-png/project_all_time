@@ -74,6 +74,8 @@ namespace ProjectAllTime.VN.Dialogue
             return true;
         }
 
+        public bool TryDismissNested() => ActiveModal == VNConvenienceModalKind.Records && recordsModal != null && recordsModal.TryDismissNested();
+
         public bool CloseActiveModal()
         {
             if (!IsConvenienceModalOpen) return false;

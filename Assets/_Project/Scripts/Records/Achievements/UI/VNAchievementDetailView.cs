@@ -16,6 +16,8 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
         [SerializeField] private GameObject lockedStateRoot;
         [SerializeField] private GameObject unlockedStateRoot;
         [SerializeField] private GameObject secretLockedStateRoot;
+        [SerializeField] private GameObject secretCopy;
+        [SerializeField] private ScrollRect detailScroll;
 
         public bool TryValidateWiring(out string diagnostic)
         {
@@ -45,6 +47,8 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
 
             ClearMetadata();
             detailRoot.SetActive(true);
+            var secret = !projection.IsUnlocked && projection.DisplayTitle == null;
+            VNAchievementItem.SetGenericBadge(detailRoot.transform, projection.IsUnlocked, secret, projection.OptionalIcon != null && !secret);
 
             if (projection.IsUnlocked)
             {
@@ -67,6 +71,19 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
                 if (secretLockedStateRoot != null) secretLockedStateRoot.SetActive(true);
             }
 
+            if (secretCopy != null)
+            {
+                secretCopy.SetActive(secret);
+                titleText.gameObject.SetActive(!secret);
+                descriptionText.gameObject.SetActive(!secret);
+            }
+            if (detailScroll != null)
+            {
+                detailScroll.StopMovement();
+                if (detailScroll.content != null)
+                    LayoutRebuilder.ForceRebuildLayoutImmediate(detailScroll.content);
+                detailScroll.verticalNormalizedPosition = 1f;
+            }
             diagnostic = null;
             return true;
         }
@@ -91,6 +108,7 @@ namespace ProjectAllTime.VN.Records.Achievements.UI
         {
             if (titleText != null) titleText.text = string.Empty;
             if (descriptionText != null) descriptionText.text = string.Empty;
+            if (secretCopy != null) secretCopy.SetActive(false);
             SetIcon(null);
         }
 
