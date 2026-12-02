@@ -1,0 +1,889 @@
+{
+  "scene": "Assets/_Project/Scenes/VN_Main.unity",
+  "width": 1600,
+  "height": 900,
+  "cases": [
+    {
+      "phase": "cold",
+      "count": 12,
+      "milliseconds": 90.2292,
+      "managedHeapDelta": 2424832,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "expansion",
+      "count": 12,
+      "milliseconds": 4.5252,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "cold",
+      "count": 12,
+      "milliseconds": 16.0465,
+      "managedHeapDelta": 2478080,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "expansion",
+      "count": 12,
+      "milliseconds": 4.5869,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "cold",
+      "count": 12,
+      "milliseconds": 15.901900000000001,
+      "managedHeapDelta": 2527232,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "expansion",
+      "count": 12,
+      "milliseconds": 4.5131000000000006,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "cold",
+      "count": 12,
+      "milliseconds": 15.962800000000001,
+      "managedHeapDelta": 2613248,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "expansion",
+      "count": 12,
+      "milliseconds": 4.7021000000000006,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "cold",
+      "count": 12,
+      "milliseconds": 15.4238,
+      "managedHeapDelta": 2654208,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "expansion",
+      "count": 12,
+      "milliseconds": 4.558,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 5.1453000000000007,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 5.4399000000000006,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 4.9596,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 4.9262000000000006,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 5.0213,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 5.0096,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 5.2637,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 5.3768,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 4.9686,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "warm",
+      "count": 12,
+      "milliseconds": 4.9941,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "append",
+      "count": 12,
+      "milliseconds": 3.2326,
+      "managedHeapDelta": 12288,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "wheel50",
+      "count": 12,
+      "milliseconds": 3.7284,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 8
+    },
+    {
+      "phase": "close",
+      "count": 12,
+      "milliseconds": 0.8403,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    },
+    {
+      "phase": "closedFlush",
+      "count": 12,
+      "milliseconds": 0.0304,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    },
+    {
+      "phase": "cold",
+      "count": 100,
+      "milliseconds": 20.4552,
+      "managedHeapDelta": 1888256,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 100,
+      "milliseconds": 10.5793,
+      "managedHeapDelta": 253952,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 100,
+      "milliseconds": 20.4893,
+      "managedHeapDelta": 2048000,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 100,
+      "milliseconds": 10.165700000000001,
+      "managedHeapDelta": 258048,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 100,
+      "milliseconds": 20.8636,
+      "managedHeapDelta": 1990656,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 100,
+      "milliseconds": 10.2141,
+      "managedHeapDelta": 253952,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 100,
+      "milliseconds": 20.1033,
+      "managedHeapDelta": 1990656,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 100,
+      "milliseconds": 10.4677,
+      "managedHeapDelta": 249856,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 100,
+      "milliseconds": 20.2348,
+      "managedHeapDelta": 1986560,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 100,
+      "milliseconds": 10.296100000000001,
+      "managedHeapDelta": 253952,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 3.2574,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 3.0161000000000002,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 2.7087000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 2.688,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 2.704,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 2.6881,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 3.4633000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 2.8679,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 3.2377000000000002,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 100,
+      "milliseconds": 3.2960000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "append",
+      "count": 100,
+      "milliseconds": 3.309,
+      "managedHeapDelta": 16384,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "wheel50",
+      "count": 100,
+      "milliseconds": 3.2834000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "close",
+      "count": 100,
+      "milliseconds": 0.7619,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    },
+    {
+      "phase": "closedFlush",
+      "count": 100,
+      "milliseconds": 0.0313,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    },
+    {
+      "phase": "cold",
+      "count": 400,
+      "milliseconds": 45.4921,
+      "managedHeapDelta": 2023424,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 400,
+      "milliseconds": 36.74,
+      "managedHeapDelta": 339968,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 400,
+      "milliseconds": 46.1636,
+      "managedHeapDelta": 2056192,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 400,
+      "milliseconds": 36.6495,
+      "managedHeapDelta": 344064,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 400,
+      "milliseconds": 46.3478,
+      "managedHeapDelta": 2060288,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 400,
+      "milliseconds": 35.305800000000005,
+      "managedHeapDelta": 335872,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 400,
+      "milliseconds": 45.310900000000004,
+      "managedHeapDelta": 2064384,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 400,
+      "milliseconds": 35.4662,
+      "managedHeapDelta": 344064,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 400,
+      "milliseconds": 45.3268,
+      "managedHeapDelta": 2072576,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 400,
+      "milliseconds": 35.145,
+      "managedHeapDelta": 335872,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.6648,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.6116,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.6853000000000002,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.8841,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.8566000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.9158,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.9327,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.7959,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.7536,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 400,
+      "milliseconds": 2.6285000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "append",
+      "count": 400,
+      "milliseconds": 2.9504,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "wheel50",
+      "count": 400,
+      "milliseconds": 3.2043000000000004,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "close",
+      "count": 400,
+      "milliseconds": 0.786,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    },
+    {
+      "phase": "closedFlush",
+      "count": 400,
+      "milliseconds": 0.0308,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    },
+    {
+      "phase": "cold",
+      "count": 1000,
+      "milliseconds": 96.421900000000008,
+      "managedHeapDelta": 2105344,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 1000,
+      "milliseconds": 86.7429,
+      "managedHeapDelta": 176128,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 1000,
+      "milliseconds": 97.0023,
+      "managedHeapDelta": 2076672,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 1000,
+      "milliseconds": 86.934400000000011,
+      "managedHeapDelta": 167936,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 1000,
+      "milliseconds": 96.8258,
+      "managedHeapDelta": 2080768,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 1000,
+      "milliseconds": 86.7771,
+      "managedHeapDelta": 172032,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 1000,
+      "milliseconds": 96.7907,
+      "managedHeapDelta": 2166784,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 1000,
+      "milliseconds": 86.8739,
+      "managedHeapDelta": 225280,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "cold",
+      "count": 1000,
+      "milliseconds": 96.510100000000008,
+      "managedHeapDelta": 2146304,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "expansion",
+      "count": 1000,
+      "milliseconds": 87.0194,
+      "managedHeapDelta": 225280,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.7194000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.8501000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.7402,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.7347,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.8280000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.7600000000000002,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.6588000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.7036000000000002,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.6628000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "warm",
+      "count": 1000,
+      "milliseconds": 2.9165,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "append",
+      "count": 1000,
+      "milliseconds": 2.9901,
+      "managedHeapDelta": 36864,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "wheel50",
+      "count": 1000,
+      "milliseconds": 3.2089000000000003,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 7
+    },
+    {
+      "phase": "close",
+      "count": 1000,
+      "milliseconds": 0.7738,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    },
+    {
+      "phase": "closedFlush",
+      "count": 1000,
+      "milliseconds": 0.034800000000000005,
+      "managedHeapDelta": 0,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    },
+    {
+      "phase": "clearToThree",
+      "count": 3,
+      "milliseconds": 1.8897000000000002,
+      "managedHeapDelta": 40960,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 3
+    },
+    {
+      "phase": "empty",
+      "count": 0,
+      "milliseconds": 72.1619,
+      "managedHeapDelta": 16384,
+      "threadAllocated": 0,
+      "retainedRows": 11,
+      "activeRows": 0
+    }
+  ]
+}

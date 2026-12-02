@@ -1,0 +1,42 @@
+{
+  "scene": "Assets/_Project/Scenes/VN_Main.unity",
+  "source": "Editor",
+  "rows": 400,
+  "measurements": [
+    {
+      "operation": "open or expand existing 12-row pool to 400",
+      "milliseconds": 568.9126,
+      "managedHeapDeltaBytes": 60624896
+    },
+    {
+      "operation": "reopen #1",
+      "milliseconds": 17.825,
+      "managedHeapDeltaBytes": 4096
+    },
+    {
+      "operation": "reopen #2",
+      "milliseconds": 19.3273,
+      "managedHeapDeltaBytes": 0
+    },
+    {
+      "operation": "reopen #3",
+      "milliseconds": 16.5023,
+      "managedHeapDeltaBytes": 0
+    },
+    {
+      "operation": "reopen #4",
+      "milliseconds": 19.6244,
+      "managedHeapDeltaBytes": 0
+    },
+    {
+      "operation": "reopen #5",
+      "milliseconds": 18.243100000000002,
+      "managedHeapDeltaBytes": 4096
+    },
+    {
+      "operation": "50 wheel event dispatches and canvas flushes",
+      "milliseconds": 159.6398,
+      "managedHeapDeltaBytes": 0
+    }
+  ]
+}

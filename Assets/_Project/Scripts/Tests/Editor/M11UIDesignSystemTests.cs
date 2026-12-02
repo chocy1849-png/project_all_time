@@ -140,17 +140,23 @@ namespace ProjectAllTime.Tests.Editor
                 var dialoguePrefab = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/UI/VNDialoguePanel.prefab");
                 var marker = (RectTransform)dialoguePrefab.transform.Find("DialoguePanel/ContinueIndicator");
                 Assert.That(marker.anchoredPosition.y, Is.EqualTo(76).Within(.01f));
-                var content = (RectTransform)backlog.transform.Find("Panel/ScrollView/Viewport/Content");
-                Assert.That(content.sizeDelta.x, Is.EqualTo(0).Within(.01f));
-                Assert.That(content.anchoredPosition.x, Is.EqualTo(0).Within(.01f));
+                var modalFields = new SerializedObject(backlog);
+                var scroll = (ScrollRect)modalFields.FindProperty("scrollRect").objectReferenceValue;
+                Assert.That(scroll.content.parent, Is.SameAs(scroll.viewport));
+                Assert.That(scroll.content.offsetMin.x, Is.EqualTo(0).Within(.01f));
+                Assert.That(scroll.content.offsetMax.x, Is.EqualTo(-10.8f).Within(.01f));
+                Assert.That(scroll.viewport.GetComponent<RectMask2D>(), Is.Not.Null);
+                var rail = (VNBacklogRail)modalFields.FindProperty("rail").objectReferenceValue;
+                Assert.That(rail.transform.parent, Is.SameAs(scroll.viewport.parent));
                 var panel = backlog.transform.Find("Panel").GetComponent<Image>();
-                Assert.That(panel.color, Is.EqualTo((Color)new Color32(37, 43, 50, 250)));
+                Assert.That(panel.color, Is.EqualTo((Color)new Color32(139, 124, 102, 255)));
+                Assert.That(panel.GetComponentInChildren<VNBacklogMatte>(true), Is.Not.Null);
                 var item = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Project/Prefabs/UI/M6/BacklogItem.prefab");
                 var speaker = item.transform.Find("SpeakerContainer/SpeakerNameText").GetComponent<TMP_Text>();
                 var body = item.transform.Find("DialogueText").GetComponent<TMP_Text>();
-                Assert.That(speaker.rectTransform.anchorMin, Is.EqualTo(Vector2.zero));
-                Assert.That(speaker.rectTransform.anchorMax, Is.EqualTo(Vector2.one));
-                Assert.That(speaker.color, Is.EqualTo((Color)new Color32(229, 202, 162, 255)));
+                Assert.That(speaker.rectTransform.anchorMin, Is.EqualTo(Vector2.up));
+                Assert.That(speaker.rectTransform.anchorMax, Is.EqualTo(Vector2.up));
+                Assert.That(speaker.color, Is.EqualTo((Color)new Color32(215, 184, 138, 255)));
                 Assert.That(body.textWrappingMode, Is.EqualTo(TextWrappingModes.Normal));
             }
             finally { EditorSceneManager.CloseScene(scene, true); }

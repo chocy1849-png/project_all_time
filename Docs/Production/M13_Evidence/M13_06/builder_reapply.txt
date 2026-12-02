@@ -1,0 +1,16 @@
+Reapplied Tools/M13/Apply Backlog Direction B twice in Edit Mode, Unity 6000.3.21f1
+Pass 1
+command	success	result	parameters
+menu	true	{"success":true,"path":"Tools/M13/Apply Backlog Direction B","items":null,"message":"Executed menu item 'Tools/M13/Apply Backlog Direction B'"}	{"path":"Tools/M13/Apply Backlog Direction B"}
+A95289D6E1C83B03B2C75E7B8C3DF35831AB0646BD2841BDF060323489D34BDA VN_Main.unity
+2925701DD658ED5CEAD5990F97EDD3ACED52D9261D11BDCC21350A2B9F8A7B4C BacklogItem.prefab
+Reader roots: 2; latest prefab marker: 1
+Pass 2
+command	success	result	parameters
+menu	true	{"success":true,"path":"Tools/M13/Apply Backlog Direction B","items":null,"message":"Executed menu item 'Tools/M13/Apply Backlog Direction B'"}	{"path":"Tools/M13/Apply Backlog Direction B"}
+A58A6DA34998D3D6549EA24EDFD0FCBCBB41A03836BBC0380B64CE1668DB88DD VN_Main.unity
+2925701DD658ED5CEAD5990F97EDD3ACED52D9261D11BDCC21350A2B9F8A7B4C BacklogItem.prefab
+Reader roots: 2; latest prefab marker: 1
+
+
+Root counts rechecked against serialized names with multiline matching. The two reader root names are ReaderHeader and ReaderFooter. The prefab has one LatestTag. A third save compared against the second changed only six RectTransform offsets by less than 0.00001 Canvas units, in inset focus-stroke rules. The prefab bytes were identical. The production commit excludes 29 unrelated Unity reserialization blocks and dynamic font atlas output. The Editor subsequently reloaded the committed VN_Main before the final capture matrix.

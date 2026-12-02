@@ -1,0 +1,10 @@
+Windows SendInput in the Unity Game view. Fixture setup via Pipeline. Desktop input evidence is not owner hardware or standalone Player acceptance.
+New Game and production Quick Control click opened Backlog with the real first dialogue entry. Fixture then supplied 12 entries at 1600x900.
+Viewport click transferred focus. A mouse-wheel input of -600 moved latest to first. Dragged the thumb from first to latest. Click First moved to first and repaired focus to the viewport.
+After PageDown:
+command	success	result	parameters
+eval_file	true	{"output":null,"diagnostics":[],"success":true,"result":{"IsOpen":true,"scroll":1,"focus":"Viewport","CurrentLineId":"line:prologue_s001_001","CurrentPresentationOccurrence":2}}	{"file":"C:/Dev/project_all_time/Temp/m1306_live_state.cs"}
+PageDown and Escape sent through the desktop helper did not change state. Device-event injection (held across frames) verified both independently.
+Mouse Latest reached the final tagged row. X and Return closed Backlog without advancing. Reopen through Quick Control started at latest.
+command	success	result	parameters
+eval_file	true	{"output":null,"diagnostics":[],"success":true,"result":{"IsOpen":false,"scroll":0,"focus":"Backlog","CurrentLineId":"line:prologue_s001_001","CurrentPresentationOccurrence":2}}	{"file":"C:/Dev/project_all_time/Temp/m1306_live_state.cs"}

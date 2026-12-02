@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Passed" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-02 01:42:15Z" end-time="2026-12-02 01:42:19Z" duration="4.4755744">
+  <test-suite type="TestSuite" id="1000" name="My project" fullname="My project" runstate="Runnable" testcasecount="617" result="Passed" start-time="2026-12-02 01:42:15Z" end-time="2026-12-02 01:42:19Z" duration="4.475574" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1703" name="Assembly-CSharp-Editor.dll" fullname="C:/Users/UserK/.codex/worktrees/m13-06-verification/project_all_time/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" runstate="Runnable" testcasecount="617" result="Passed" start-time="2026-12-02 01:42:15Z" end-time="2026-12-02 01:42:19Z" duration="4.461277" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="33888" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1704" name="ProjectAllTime" fullname="ProjectAllTime" runstate="Runnable" testcasecount="578" result="Passed" start-time="2026-12-02 01:42:15Z" end-time="2026-12-02 01:42:19Z" duration="4.453901" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1705" name="Tests" fullname="ProjectAllTime.Tests" runstate="Runnable" testcasecount="578" result="Passed" start-time="2026-12-02 01:42:15Z" end-time="2026-12-02 01:42:19Z" duration="4.447891" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1706" name="Editor" fullname="ProjectAllTime.Tests.Editor" runstate="Runnable" testcasecount="578" result="Passed" start-time="2026-12-02 01:42:15Z" end-time="2026-12-02 01:42:19Z" duration="4.441679" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1139" name="M1306BacklogTests" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-02 01:42:15Z" end-time="2026-12-02 01:42:19Z" duration="4.432545" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1144" name="Bind_WhenWrappedRowIsReused_ShouldRenderOnlyTheCurrentOccurrenceAtEachWidth" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.Bind_WhenWrappedRowIsReused_ShouldRenderOnlyTheCurrentOccurrenceAtEachWidth" methodname="Bind_WhenWrappedRowIsReused_ShouldRenderOnlyTheCurrentOccurrenceAtEachWidth" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="2055557852" result="Passed" start-time="2026-12-02 01:42:15Z" end-time="2026-12-02 01:42:16Z" duration="1.456443" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1143" name="ProductionReferences_WhenDeserialized_ShouldUseOneViewportAndPretendardForRows" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.ProductionReferences_WhenDeserialized_ShouldUseOneViewportAndPretendardForRows" methodname="ProductionReferences_WhenDeserialized_ShouldUseOneViewportAndPretendardForRows" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="1843668318" result="Passed" start-time="2026-12-02 01:42:16Z" end-time="2026-12-02 01:42:16Z" duration="0.123235" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1142" name="TryOpen_WhenHistoryOverflows_ShouldOpenAtLatestWithReachableScrollEndpoints" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.TryOpen_WhenHistoryOverflows_ShouldOpenAtLatestWithReachableScrollEndpoints" methodname="TryOpen_WhenHistoryOverflows_ShouldOpenAtLatestWithReachableScrollEndpoints" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="399184427" result="Passed" start-time="2026-12-02 01:42:16Z" end-time="2026-12-02 01:42:18Z" duration="1.882972" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1145" name="TryOpen_WhenLargeHistoryGrows_ShouldReuseWindowAndMoveTheLatestMarker" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.TryOpen_WhenLargeHistoryGrows_ShouldReuseWindowAndMoveTheLatestMarker" methodname="TryOpen_WhenLargeHistoryGrows_ShouldReuseWindowAndMoveTheLatestMarker" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="1704773591" result="Passed" start-time="2026-12-02 01:42:18Z" end-time="2026-12-02 01:42:19Z" duration="0.246120" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1140" name="TryOpen_WhenOccurrencesRepeat_ShouldPreserveOrderAndMarkOnlyTheLastRow" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.TryOpen_WhenOccurrencesRepeat_ShouldPreserveOrderAndMarkOnlyTheLastRow" methodname="TryOpen_WhenOccurrencesRepeat_ShouldPreserveOrderAndMarkOnlyTheLastRow" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="560934856" result="Passed" start-time="2026-12-02 01:42:19Z" end-time="2026-12-02 01:42:19Z" duration="0.468197" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1141" name="TryOpen_WhenPoolRebinds_ShouldMeasureLongRowsAndExcludeUnusedRows" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.TryOpen_WhenPoolRebinds_ShouldMeasureLongRowsAndExcludeUnusedRows" methodname="TryOpen_WhenPoolRebinds_ShouldMeasureLongRowsAndExcludeUnusedRows" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="489722150" result="Passed" start-time="2026-12-02 01:42:19Z" end-time="2026-12-02 01:42:19Z" duration="0.237763" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/UserK/AppData/LocalLow/DefaultCompany/My project\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

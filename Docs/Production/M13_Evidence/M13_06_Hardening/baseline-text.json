@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "eval_file",
+    "parameters": {
+      "file": "C:/Dev/project_all_time/Temp/M1306Hardening/text-probe.cs"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": [
+        {
+          "length": 385,
+          "same": true,
+          "actualLength": 283
+        },
+        {
+          "length": 8,
+          "same": true,
+          "actualLength": 7
+        },
+        {
+          "length": 151,
+          "same": true,
+          "actualLength": 149
+        }
+      ]
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\UserK\\.codex\\worktrees\\m13-06-verification\\project_all_time"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
