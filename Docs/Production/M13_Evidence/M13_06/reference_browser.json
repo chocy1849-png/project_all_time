@@ -1,0 +1,84 @@
+{
+  "report": [
+    {
+      "state": "latest",
+      "position": "top",
+      "width": 1280,
+      "height": 720,
+      "rows": 12,
+      "scroll": 0,
+      "horizontal": false
+    },
+    {
+      "state": "latest",
+      "position": "top",
+      "width": 1920,
+      "height": 1080,
+      "rows": 12,
+      "scroll": 0,
+      "horizontal": false
+    },
+    {
+      "state": "latest",
+      "position": "middle",
+      "width": 1600,
+      "height": 900,
+      "rows": 12,
+      "scroll": 224,
+      "horizontal": false
+    },
+    {
+      "state": "short",
+      "position": "latest",
+      "width": 1280,
+      "height": 720,
+      "rows": 3,
+      "scroll": 0,
+      "horizontal": false
+    },
+    {
+      "state": "short",
+      "position": "latest",
+      "width": 1920,
+      "height": 1080,
+      "rows": 3,
+      "scroll": 0,
+      "horizontal": false
+    },
+    {
+      "state": "empty",
+      "position": "latest",
+      "width": 1920,
+      "height": 1080,
+      "rows": 0,
+      "scroll": 0,
+      "horizontal": false
+    },
+    {
+      "state": "long",
+      "position": "latest",
+      "width": 1920,
+      "height": 1080,
+      "rows": 13,
+      "scroll": 696,
+      "horizontal": false
+    },
+    {
+      "state": "dark",
+      "position": "latest",
+      "width": 1280,
+      "height": 720,
+      "rows": 12,
+      "scroll": 467,
+      "horizontal": false
+    }
+  ],
+  "interaction": {
+    "newest": 467,
+    "top": 0,
+    "returned": 467,
+    "closed": true,
+    "reopened": true,
+    "reopenedScroll": 467
+  }
+}

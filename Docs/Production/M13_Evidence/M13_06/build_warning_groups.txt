@@ -1,0 +1,16 @@
+Unity BuildReport — 0 errors, 486 warnings. Historical M13-05 report — 0 errors, 486 warnings.
+The following are raw log occurrences by shader. They are diagnostic categories rather than the BuildReport total.
+460  ConvGeneric
+9  Hidden/Sentis/ScatterND
+6  Hidden/Sentis/ConvTranspose
+4  Hidden/Sentis/SliceSet
+3  Hidden/Sentis/GridSample
+2  Hidden/Sentis/ScatterElements
+1  Hidden/Sentis/Pad
+
+Unique compiler diagnostics in prebuild/Player compilation logs:
+11  CS0618
+1  CS8632
+
+The CLI additionally reported licensing client validation and entitlement HTTP 404 messages.
+The build command, Unity BuildReport, and CLI provenance all reported success.

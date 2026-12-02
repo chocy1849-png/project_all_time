@@ -1,0 +1,1476 @@
+{
+ "scene": "Assets/_Project/Scenes/VN_Main.unity",
+ "source": "Editor Game View",
+ "size": [
+  1920,
+  1080
+ ],
+ "state": "Short",
+ "open": true,
+ "Count": 3,
+ "CurrentLineId": "line:prologue_s001_001",
+ "CurrentPresentationOccurrence": 2,
+ "scroll": 0.0,
+ "background": "bg_family_kitchen_morning",
+ "focus": null,
+ "storageRoots": [
+  "C:\\Dev\\project_all_time\\Temp\\M1306Verification\\isolated-progress\\SaveData",
+  "C:\\Dev\\project_all_time\\Temp\\M1306Verification\\isolated-progress\\Settings",
+  "C:\\Dev\\project_all_time\\Temp\\M1306Verification\\isolated-progress\\MetaProgress"
+ ],
+ "frame": 9254,
+ "geometry": [
+  {
+   "path": "VNCanvas/ModalLayer/BacklogModal",
+   "bounds": [
+    0.0,
+    0.0,
+    1600.0,
+    900.0
+   ],
+   "active": true,
+   "color": "00000000",
+   "raycast": true,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Dimmer",
+   "bounds": [
+    0.0,
+    0.0,
+    1600.0,
+    900.0
+   ],
+   "active": true,
+   "color": "030609F0",
+   "raycast": true,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel",
+   "bounds": [
+    77.99998,
+    37.99998,
+    1444.0,
+    823.000061
+   ],
+   "active": true,
+   "color": "8B7C66FF",
+   "raycast": true,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/SurfaceFace",
+   "bounds": [
+    78.99999,
+    39.000042,
+    1442.0,
+    820.999939
+   ],
+   "active": true,
+   "color": "FFFFFFFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader",
+   "bounds": [
+    78.99999,
+    39.000042,
+    1442.0,
+    132.000015
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark",
+   "bounds": [
+    111.000008,
+    92.99998,
+    55.0000076,
+    55.0000076
+   ],
+   "active": true,
+   "color": "657A74FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/SurfaceFace",
+   "bounds": [
+    112.000008,
+    93.99999,
+    53.0000076,
+    52.9999771
+   ],
+   "active": true,
+   "color": "304442FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/Speech",
+   "bounds": [
+    123.500008,
+    105.499977,
+    30.0000076,
+    30.0000076
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/Speech/Top",
+   "bounds": [
+    128.500015,
+    109.749962,
+    20.0,
+    1.50003815
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/Speech/Right",
+   "bounds": [
+    149.25,
+    110.499977,
+    -1.5,
+    15.0
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/Speech/Bottom",
+   "bounds": [
+    148.500015,
+    126.25,
+    -14.0000153,
+    -1.50003815
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/Speech/Tail",
+   "bounds": [
+    134.980164,
+    126.076149,
+    -6.96028137,
+    3.84766388
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/Speech/Left",
+   "bounds": [
+    127.750015,
+    130.499985,
+    1.49998474,
+    -20.0000076
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/Speech/Text1",
+   "bounds": [
+    133.500015,
+    114.749962,
+    10.0,
+    1.50003815
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/SpeechMark/Speech/Text2",
+   "bounds": [
+    133.500015,
+    119.749962,
+    8.0,
+    1.50003815
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/Eyebrow",
+   "bounds": [
+    183.999985,
+    63.99999,
+    540.0,
+    21.0000114
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 13.0,
+    "glyphs": 23,
+    "lines": 1,
+    "original": "ALL TIME / INTERFACE SYSTEM",
+    "baselines": [
+     78.61959
+    ],
+    "bounds": [
+     183.915359,
+     68.65804,
+     414.7506,
+     80.34195
+    ]
+   }
+  },
+  {
+   "path": "Panel/ReaderHeader/Title",
+   "bounds": [
+    183.999985,
+    87.99998,
+    540.0,
+    42.0000229
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 34.0,
+    "glyphs": 4,
+    "lines": 1,
+    "original": "대화 기록",
+    "baselines": [
+     121.052757
+    ],
+    "bounds": [
+     185.04039,
+     93.10679,
+     309.496765,
+     124.893188
+    ]
+   }
+  },
+  {
+   "path": "Panel/ReaderHeader/Subtitle",
+   "bounds": [
+    183.999985,
+    133.999985,
+    680.000061,
+    22.00003
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-Regular SDF",
+    "size": 16.0,
+    "glyphs": 14,
+    "lines": 1,
+    "original": "지나온 대화를 다시 살펴봅니다.",
+    "baselines": [
+     150.664063
+    ],
+    "bounds": [
+     184.145813,
+     137.622375,
+     379.2604,
+     152.377625
+    ]
+   }
+  },
+  {
+   "path": "Panel/ReaderHeader/Close",
+   "bounds": [
+    1445.0,
+    80.0,
+    44.0,
+    43.9999924
+   ],
+   "active": true,
+   "color": "79847DFF",
+   "raycast": true,
+   "eligible": true,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/Close/Face",
+   "bounds": [
+    1446.00012,
+    81.00001,
+    42.0,
+    42.0000229
+   ],
+   "active": true,
+   "color": "3A4445FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderHeader/Close/Text (TMP)",
+   "bounds": [
+    1445.00012,
+    80.0,
+    44.0,
+    44.00004
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 26.0,
+    "glyphs": 1,
+    "lines": 1,
+    "original": "×",
+    "baselines": [
+     111.235863
+    ],
+    "bounds": [
+     1460.0769,
+     97.00012,
+     1473.974,
+     110.871887
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader",
+   "bounds": [
+    110.999962,
+    170.999954,
+    1378.0,
+    594.000061
+   ],
+   "active": true,
+   "color": "52625EFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/SurfaceFace",
+   "bounds": [
+    111.999969,
+    172.000015,
+    1376.00012,
+    592.000061
+   ],
+   "active": true,
+   "color": "222D30FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ColumnHeading",
+   "bounds": [
+    111.999969,
+    172.000015,
+    1376.00012,
+    62.9999847
+   ],
+   "active": true,
+   "color": "263337FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ColumnHeading/SquareLowerCorners",
+   "bounds": [
+    111.999969,
+    180.999954,
+    1376.00012,
+    54.0
+   ],
+   "active": true,
+   "color": "263337FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ColumnHeading/Speaker",
+   "bounds": [
+    143.999939,
+    172.000015,
+    174.0,
+    62.9999847
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 14.999999,
+    "glyphs": 2,
+    "lines": 1,
+    "original": "화자",
+    "baselines": [
+     208.817337
+    ],
+    "bounds": [
+     143.887634,
+     196.488235,
+     170.201111,
+     210.511673
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ColumnHeading/Body",
+   "bounds": [
+    341.999969,
+    172.000015,
+    200.000031,
+    62.9999847
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 14.999999,
+    "glyphs": 4,
+    "lines": 1,
+    "original": "대화 내용",
+    "baselines": [
+     208.817337
+    ],
+    "bounds": [
+     342.458954,
+     196.488235,
+     397.351532,
+     210.511673
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ColumnHeading/CountCaption",
+   "bounds": [
+    1354.0,
+    172.000015,
+    74.0,
+    62.9999847
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-Regular SDF",
+    "size": 14.0,
+    "glyphs": 4,
+    "lines": 1,
+    "original": "현재 세션",
+    "baselines": [
+     208.469742
+    ],
+    "bounds": [
+     1354.14124,
+     197.058258,
+     1405.0188,
+     209.941711
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ColumnHeading/Count",
+   "bounds": [
+    1413.0,
+    172.000015,
+    35.0,
+    62.9999847
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 16.0,
+    "glyphs": 2,
+    "lines": 1,
+    "original": "3개",
+    "baselines": [
+     209.17186
+    ],
+    "bounds": [
+     1424.50537,
+     196.020813,
+     1447.18237,
+     210.979156
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ColumnHeading/Separator",
+   "bounds": [
+    111.999969,
+    233.999985,
+    1376.00012,
+    1.00001526
+   ],
+   "active": true,
+   "color": "465654FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView",
+   "bounds": [
+    135.999954,
+    252.000015,
+    1334.0,
+    496.0
+   ],
+   "active": true,
+   "color": "00000000",
+   "raycast": true,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport",
+   "bounds": [
+    135.999954,
+    252.000015,
+    1286.0,
+    496.0
+   ],
+   "active": true,
+   "color": "00000000",
+   "raycast": true,
+   "eligible": true,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content",
+   "bounds": [
+    135.999954,
+    251.999924,
+    1277.0,
+    262.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#0",
+   "bounds": [
+    135.999954,
+    251.999924,
+    1277.0,
+    77.9999847
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#0/SpeakerContainer",
+   "bounds": [
+    135.999954,
+    251.999969,
+    1277.0,
+    77.99997
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#0/SpeakerContainer/SpeakerNameText",
+   "bounds": [
+    159.999954,
+    270.999969,
+    157.999985,
+    24.1666565
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 20.0,
+    "glyphs": 2,
+    "lines": 1,
+    "original": "준호",
+    "baselines": [
+     290.033173
+    ],
+    "bounds": [
+     160.045517,
+     273.828735,
+     194.524689,
+     291.9407
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#0/DialogueText",
+   "bounds": [
+    341.999969,
+    272.999939,
+    1049.0,
+    27.5
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-Regular SDF",
+    "size": 23.0,
+    "glyphs": 11,
+    "lines": 1,
+    "original": "엄마. 누나가 내 거 뺏어.",
+    "baselines": [
+     294.8881
+    ],
+    "bounds": [
+     342.524048,
+     276.140747,
+     561.1937,
+     297.351318
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#0/Divider",
+   "bounds": [
+    135.999954,
+    328.999878,
+    1277.0,
+    0.9999695
+   ],
+   "active": true,
+   "color": "43524FFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#0/SpeakerRule",
+   "bounds": [
+    143.999939,
+    270.999969,
+    2.0,
+    24.1666565
+   ],
+   "active": true,
+   "color": "8C8873FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#1",
+   "bounds": [
+    135.999954,
+    329.999939,
+    1277.0,
+    78.00003
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#1/SpeakerContainer",
+   "bounds": [
+    135.999954,
+    329.999939,
+    1277.0,
+    78.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#1/SpeakerContainer/SpeakerNameText",
+   "bounds": [
+    159.999954,
+    348.999939,
+    157.999985,
+    24.1666565
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 20.0,
+    "glyphs": 2,
+    "lines": 1,
+    "original": "나래",
+    "baselines": [
+     368.033142
+    ],
+    "bounds": [
+     160.690048,
+     351.59433,
+     193.587189,
+     370.292267
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#1/DialogueText",
+   "bounds": [
+    341.999969,
+    350.999969,
+    1049.0,
+    27.5
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-Regular SDF",
+    "size": 23.0,
+    "glyphs": 18,
+    "lines": 1,
+    "original": "네 거 아니거든. 아직 아무도 안 먹었거든.",
+    "baselines": [
+     372.888123
+    ],
+    "bounds": [
+     343.197876,
+     354.140717,
+     716.0241,
+     375.351349
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#1/Divider",
+   "bounds": [
+    135.999954,
+    406.999969,
+    1277.0,
+    0.9999695
+   ],
+   "active": true,
+   "color": "43524FFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#1/SpeakerRule",
+   "bounds": [
+    143.999939,
+    348.999939,
+    2.0,
+    24.1666565
+   ],
+   "active": true,
+   "color": "8C8873FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2",
+   "bounds": [
+    135.999954,
+    414.999939,
+    1277.0,
+    99.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/LatestSurface",
+   "bounds": [
+    135.999954,
+    414.999939,
+    1277.0,
+    99.0
+   ],
+   "active": true,
+   "color": "618A81FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/LatestSurface/SurfaceFace",
+   "bounds": [
+    136.999969,
+    415.999969,
+    1274.99988,
+    97.00003
+   ],
+   "active": true,
+   "color": "304744FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/LatestSurface/Accent",
+   "bounds": [
+    136.999954,
+    415.999969,
+    3.00001526,
+    97.00003
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/SpeakerContainer",
+   "bounds": [
+    135.999954,
+    414.999939,
+    1277.0,
+    99.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/SpeakerContainer/SpeakerNameText",
+   "bounds": [
+    159.999954,
+    432.999939,
+    157.999985,
+    24.1666565
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 20.0,
+    "glyphs": 2,
+    "lines": 1,
+    "original": "진희",
+    "baselines": [
+     452.033142
+    ],
+    "bounds": [
+     160.201767,
+     435.59433,
+     193.0989,
+     454.292236
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/DialogueText",
+   "bounds": [
+    341.999969,
+    434.999939,
+    1049.0,
+    27.5
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-Regular SDF",
+    "size": 23.0,
+    "glyphs": 13,
+    "lines": 1,
+    "original": "싸우는 사람부터 작은 거 준다.",
+    "baselines": [
+     456.888123
+    ],
+    "bounds": [
+     341.917633,
+     438.140717,
+     615.941345,
+     459.351349
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/LatestTag",
+   "bounds": [
+    341.999969,
+    475.499939,
+    150.0,
+    17.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/LatestTag/Dot",
+   "bounds": [
+    341.999969,
+    481.499939,
+    6.0,
+    6.0
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)#2/LatestTag/Label",
+   "bounds": [
+    353.999939,
+    475.499939,
+    135.0,
+    17.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 12.0,
+    "glyphs": 6,
+    "lines": 1,
+    "original": "가장 최근 대화",
+    "baselines": [
+     488.248
+    ],
+    "bounds": [
+     353.9804,
+     478.3847,
+     422.082,
+     489.615173
+    ]
+   }
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Rail",
+   "bounds": [
+    1434.0,
+    252.000015,
+    36.0,
+    496.0
+   ],
+   "active": false,
+   "color": "00000000",
+   "raycast": true,
+   "eligible": true,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Rail/Track",
+   "bounds": [
+    1448.00012,
+    252.000015,
+    7.999878,
+    496.0
+   ],
+   "active": false,
+   "color": "405652FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Rail/Thumb",
+   "bounds": [
+    1444.0,
+    252.000015,
+    16.0,
+    255.203384
+   ],
+   "active": false,
+   "color": "B5D4CCFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/Reader/ScrollView/Rail/Focus",
+   "bounds": [
+    1435.0,
+    252.999985,
+    34.0,
+    494.0
+   ],
+   "active": false,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter",
+   "bounds": [
+    78.99999,
+    765.0,
+    1442.0,
+    95.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/PositionDot",
+   "bounds": [
+    111.000008,
+    798.0,
+    6.0,
+    6.0
+   ],
+   "active": true,
+   "color": "83B7ADFF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Position",
+   "bounds": [
+    125.0,
+    788.0,
+    450.0,
+    26.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-Regular SDF",
+    "size": 14.999999,
+    "glyphs": 7,
+    "lines": 1,
+    "original": "최신 대화 표시 중",
+    "baselines": [
+     806.310059
+    ],
+    "bounds": [
+     125.209961,
+     794.0835,
+     226.860352,
+     807.9165
+    ]
+   }
+  },
+  {
+   "path": "Panel/ReaderFooter/Hint",
+   "bounds": [
+    111.000008,
+    812.0,
+    450.0,
+    24.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-Regular SDF",
+    "size": 13.0,
+    "glyphs": 6,
+    "lines": 1,
+    "original": "읽기 전용 기록",
+    "baselines": [
+     828.614746
+    ],
+    "bounds": [
+     111.385094,
+     818.0184,
+     184.819031,
+     829.9816
+    ]
+   }
+  },
+  {
+   "path": "Panel/ReaderFooter/First",
+   "bounds": [
+    1063.00012,
+    790.0,
+    122.0,
+    44.0
+   ],
+   "active": true,
+   "color": "758781FF",
+   "raycast": true,
+   "eligible": false,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/First/Face",
+   "bounds": [
+    1064.0,
+    791.0,
+    120.0,
+    42.0
+   ],
+   "active": true,
+   "color": "354244FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/First/JumpIcon",
+   "bounds": [
+    1080.0,
+    803.0,
+    18.0,
+    18.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/First/JumpIcon/Stem",
+   "bounds": [
+    1088.25,
+    819.0,
+    1.5,
+    -10.0
+   ],
+   "active": true,
+   "color": "EDEAE3FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/First/JumpIcon/TipLeft",
+   "bounds": [
+    1084.46973,
+    812.469666,
+    5.060547,
+    -2.939331
+   ],
+   "active": true,
+   "color": "EDEAE3FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/First/JumpIcon/TipRight",
+   "bounds": [
+    1092.46973,
+    813.530334,
+    -2.939331,
+    -5.060669
+   ],
+   "active": true,
+   "color": "EDEAE3FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/First/JumpIcon/Stop",
+   "bounds": [
+    1084.0,
+    804.25,
+    10.0,
+    1.5
+   ],
+   "active": true,
+   "color": "EDEAE3FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/First/Label",
+   "bounds": [
+    1099.0,
+    790.0,
+    75.0,
+    44.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 16.0,
+    "glyphs": 4,
+    "lines": 1,
+    "original": "처음으로",
+    "baselines": [
+     817.6836
+    ],
+    "bounds": [
+     1108.86475,
+     804.532532,
+     1164.11987,
+     819.506531
+    ]
+   }
+  },
+  {
+   "path": "Panel/ReaderFooter/Latest",
+   "bounds": [
+    1195.0,
+    790.0,
+    122.0,
+    44.0
+   ],
+   "active": true,
+   "color": "758781FF",
+   "raycast": true,
+   "eligible": false,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Latest/Face",
+   "bounds": [
+    1196.0,
+    791.0,
+    120.0,
+    42.0
+   ],
+   "active": true,
+   "color": "354244FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Latest/JumpIcon",
+   "bounds": [
+    1212.00012,
+    803.0,
+    18.0,
+    18.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Latest/JumpIcon/Stem",
+   "bounds": [
+    1221.75,
+    805.0,
+    -1.5,
+    10.0
+   ],
+   "active": true,
+   "color": "EDEAE3FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Latest/JumpIcon/TipLeft",
+   "bounds": [
+    1217.5304,
+    810.469666,
+    2.939331,
+    5.060669
+   ],
+   "active": true,
+   "color": "EDEAE3FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Latest/JumpIcon/TipRight",
+   "bounds": [
+    1225.53027,
+    811.530334,
+    -5.060547,
+    2.939331
+   ],
+   "active": true,
+   "color": "EDEAE3FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Latest/JumpIcon/Stop",
+   "bounds": [
+    1216.0,
+    818.25,
+    10.0,
+    1.5
+   ],
+   "active": true,
+   "color": "EDEAE3FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Latest/Label",
+   "bounds": [
+    1231.0,
+    790.0,
+    75.0,
+    44.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 16.0,
+    "glyphs": 4,
+    "lines": 1,
+    "original": "최신으로",
+    "baselines": [
+     817.6836
+    ],
+    "bounds": [
+     1240.9585,
+     804.532532,
+     1296.11975,
+     819.506531
+    ]
+   }
+  },
+  {
+   "path": "Panel/ReaderFooter/Return",
+   "bounds": [
+    1327.00012,
+    790.0,
+    162.0,
+    44.0
+   ],
+   "active": true,
+   "color": "85B7ADFF",
+   "raycast": true,
+   "eligible": true,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Return/Face",
+   "bounds": [
+    1328.00012,
+    791.0,
+    160.0,
+    42.0
+   ],
+   "active": true,
+   "color": "426B64FF",
+   "raycast": false,
+   "eligible": null,
+   "text": null
+  },
+  {
+   "path": "Panel/ReaderFooter/Return/Label",
+   "bounds": [
+    1327.00012,
+    790.0,
+    161.999878,
+    44.0
+   ],
+   "active": true,
+   "color": null,
+   "raycast": null,
+   "eligible": null,
+   "text": {
+    "font": "Pretendard-SemiBold SDF",
+    "size": 16.0,
+    "glyphs": 8,
+    "lines": 1,
+    "original": "게임으로 돌아가기",
+    "baselines": [
+     817.6836
+    ],
+    "bounds": [
+     1350.73181,
+     804.532532,
+     1464.06519,
+     819.4909
+    ]
+   }
+  }
+ ],
+ "implementationCommit": "1634934f9bd6c8216671f5a46eb3775df648631e",
+ "actualSha256": "e69452dad68b68395c9534515b36774b1f1d65fef3fbf1c2439284146dadf91b",
+ "fixture": true,
+ "reference": "short_latest_1080.png"
+}

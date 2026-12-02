@@ -1,0 +1,551 @@
+{
+  "implementationCommit": "1634934f9bd6c8216671f5a46eb3775df648631e",
+  "cases": [
+    {
+      "case": "Latest_720",
+      "reference": "M13_06_Backlog_Latest_720.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "9503452dee27438c030a11d88ad4c905af7e133999d5cbc3c9a1af2f42ea7f62"
+    },
+    {
+      "case": "Latest_900",
+      "reference": "M13_06_Backlog_Latest_900.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "1d51b7481dac8262e3cc5e9159b62aa1e3dc96a0aea303f1abbaf4666b4e0b61"
+    },
+    {
+      "case": "Latest_1080",
+      "reference": "M13_06_Backlog_Latest_1080.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        135.999954,
+        252.000015,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "c0898bd1ec056ac2311cee75be93f8dd68d01cf0e0f752bc3f63f59f4e0cbcf4"
+    },
+    {
+      "case": "Top_720",
+      "reference": "latest_top_720.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "c4e1ca04b4039a8bf1e678bd47e6c29de95d2e8cea4f1789ccdfd44c23c8643b"
+    },
+    {
+      "case": "Top_900",
+      "reference": "M13_06_Backlog_Top_900.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "ba8bbd6199b76d2e9e9869ae450ad02caf0a6c5f2eb37be495e7fd578010e827"
+    },
+    {
+      "case": "Top_1080",
+      "reference": "latest_top_1080.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        135.999954,
+        252.000015,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "ecd3affe77026f8f5c9fba3e37164316aa24e2b74464149f3c6f5f9180482c20"
+    },
+    {
+      "case": "Short_720",
+      "reference": "short_latest_720.png",
+      "rows": 3,
+      "glyphBoundsChecked": 7,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": false,
+      "sha256": "fc2d723afda02546bdec9ba9bda9fcd17ab0a3e870231b99873e743e693b9bb7"
+    },
+    {
+      "case": "Short_900",
+      "reference": "M13_06_Backlog_Short_900.png",
+      "rows": 3,
+      "glyphBoundsChecked": 7,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": false,
+      "sha256": "146aceeeaf9926073ea2c70ce08be783f687b4a31c0cd2437686c757b37c53f5"
+    },
+    {
+      "case": "Short_1080",
+      "reference": "short_latest_1080.png",
+      "rows": 3,
+      "glyphBoundsChecked": 7,
+      "viewport": [
+        135.999954,
+        252.000015,
+        1286.0,
+        496.0
+      ],
+      "railVisible": false,
+      "sha256": "e69452dad68b68395c9534515b36774b1f1d65fef3fbf1c2439284146dadf91b"
+    },
+    {
+      "case": "Empty_720",
+      "reference": "M13_06_Backlog_Empty_720.png",
+      "rows": 0,
+      "glyphBoundsChecked": 0,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": false,
+      "sha256": "78e4ae5defa80cee9485424474369ea17389128abc591eb33d2f74e3b5ce9f5d"
+    },
+    {
+      "case": "Empty_900",
+      "reference": "M13_06_Backlog_Empty_900.png",
+      "rows": 0,
+      "glyphBoundsChecked": 0,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": false,
+      "sha256": "5549f9f29d2d7dc27ea4feffb236fda6f1ac1f288bf9f280fb95e7b2d400be71"
+    },
+    {
+      "case": "Empty_1080",
+      "reference": "empty_latest_1080.png",
+      "rows": 0,
+      "glyphBoundsChecked": 0,
+      "viewport": [
+        135.999954,
+        252.000015,
+        1286.0,
+        496.0
+      ],
+      "railVisible": false,
+      "sha256": "e63ee3f0bd2f75cb749f61470edf9ee99213c89d2f1e5e10fbfe228ff0053ba8"
+    },
+    {
+      "case": "Long_720",
+      "reference": "M13_06_Backlog_Long_720.png",
+      "rows": 13,
+      "glyphBoundsChecked": 27,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "288979b05701dce6daf3eb53bb5aef252431a0b3918fbdc8f9cd44cd204feb67"
+    },
+    {
+      "case": "Long_900",
+      "reference": "M13_06_Backlog_Long_900.png",
+      "rows": 13,
+      "glyphBoundsChecked": 27,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "f1cc0986f8963bea2c6ea5748006a741a5cea3584e2abe6f836d86753d696c03"
+    },
+    {
+      "case": "Long_1080",
+      "reference": "long_latest_1080.png",
+      "rows": 13,
+      "glyphBoundsChecked": 27,
+      "viewport": [
+        135.999954,
+        252.000015,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "c35620941db56c171d9e689c1f790410035b402fc38eaadf4e39a4fa256844d6"
+    },
+    {
+      "case": "Tall_Top_720",
+      "reference": null,
+      "rows": 1,
+      "glyphBoundsChecked": 3,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "1adf8b086bf1d7770174509e4f146221ed0cd0a919da83e4b48442188edc1347"
+    },
+    {
+      "case": "Tall_Top_900",
+      "reference": null,
+      "rows": 1,
+      "glyphBoundsChecked": 3,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "29febe52967269b122d897a0f62f6fee9b724d186b56c493ab830e4c3d126751"
+    },
+    {
+      "case": "Tall_Top_1080",
+      "reference": null,
+      "rows": 1,
+      "glyphBoundsChecked": 3,
+      "viewport": [
+        135.999954,
+        252.000015,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "90c08766c7f49240b5c05e7e79a37d954a8504b95c589659ba48f5feeb7bd30a"
+    },
+    {
+      "case": "Tall_Bottom_720",
+      "reference": null,
+      "rows": 1,
+      "glyphBoundsChecked": 3,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "7c5d6d4ab86b497f47ca996756991b11600f93c853e1c2e1a10881c571209d3d"
+    },
+    {
+      "case": "Tall_Bottom_900",
+      "reference": null,
+      "rows": 1,
+      "glyphBoundsChecked": 3,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "ef698c9fb5ead771ba5160431badb9c399beec2295f87fe12741244e0f7e9439"
+    },
+    {
+      "case": "Tall_Bottom_1080",
+      "reference": null,
+      "rows": 1,
+      "glyphBoundsChecked": 3,
+      "viewport": [
+        135.999954,
+        252.000015,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "62c950f10b23cfc60de1d42b678a67040a93c9a896883d43cb51cc9557253f25"
+    },
+    {
+      "case": "Dark_720",
+      "reference": "dark_latest_720.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "3eaad841eab6d6dbd470cbcbe1a0e10354d8849a6c2e7881dc646e8456bcd43e"
+    },
+    {
+      "case": "Dark_900",
+      "reference": "M13_06_Backlog_Dark_900.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "cfc14a9c3008b887b59c054632e5e296a1c3661175b576d22d24965ac649269a"
+    },
+    {
+      "case": "Focus_720",
+      "reference": null,
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "155c2ef54e441b13496b698940fb4bda8549dd9e2a22a15f0aaad76b683a5311"
+    },
+    {
+      "case": "Focus_900",
+      "reference": null,
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "6bb27e4bd9ad7b480c68e73a7dc9be3569afae73153566f7e87bc57b1b381dd2"
+    },
+    {
+      "case": "Hover_720",
+      "reference": null,
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "9799f4553b5189c147166220d31bc41fb1edcf4d767d4734c6c7e9a3d4aad9ed"
+    },
+    {
+      "case": "Hover_900",
+      "reference": null,
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "07233d673a354c9e893a4ad167d1516e2021955de22b3d2d8176b7d405bb6e17"
+    },
+    {
+      "case": "Rail_Drag_720",
+      "reference": null,
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        135.999908,
+        251.999969,
+        1286.00012,
+        496.000031
+      ],
+      "railVisible": true,
+      "sha256": "a8898f535cddbdf3a9460f5b587ebbbdc4d49aac3d9768a987e0f5659f8484b3"
+    },
+    {
+      "case": "Rail_Drag_900",
+      "reference": null,
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "03dd69a1055d05807bb0216dc8673420676cfb01d196cf9173a9dd364227e48e"
+    },
+    {
+      "case": "Intermediate_900",
+      "reference": "latest_middle_900.png",
+      "rows": 12,
+      "glyphBoundsChecked": 25,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": true,
+      "sha256": "ff722af62b6e13f2caa95deab0a0747761bf8611039ddb7042e9d66e2c75e41e"
+    },
+    {
+      "case": "Gameplay_Closed_900",
+      "reference": null,
+      "rows": 1,
+      "glyphBoundsChecked": 0,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": false,
+      "sha256": "f82cb695c164b7a74c70d397e91cab87640aa4b22d9ae507395965a4f701556a"
+    },
+    {
+      "case": "Gameplay_Reopened_900",
+      "reference": null,
+      "rows": 1,
+      "glyphBoundsChecked": 3,
+      "viewport": [
+        136.0,
+        252.0,
+        1286.0,
+        496.0
+      ],
+      "railVisible": false,
+      "sha256": "ad1b82031771781129ddc18d026d118789db6d7877048960de6b62402ef2aa22"
+    }
+  ],
+  "checks": {
+    "captures": 32,
+    "rows": 236,
+    "labels": 498,
+    "failures": []
+  },
+  "contrast": {
+    "Latest": {
+      "actualPixelRgb": {
+        "reading": [
+          34,
+          46,
+          50
+        ],
+        "latest": [
+          50,
+          71,
+          69
+        ],
+        "footer": [
+          40,
+          47,
+          51
+        ],
+        "rail": [
+          64,
+          86,
+          83
+        ],
+        "thumb": [
+          131,
+          183,
+          173
+        ],
+        "back": [
+          66,
+          106,
+          99
+        ]
+      },
+      "contrastRatios": {
+        "bodyVsReading": 11.62,
+        "narrationVsReading": 8.72,
+        "speakerVsReading": 7.38,
+        "latestBodyVsLatest": 8.59,
+        "latestTagVsLatest": 6.81,
+        "footerStatusVsFooter": 7.42,
+        "thumbVsTrack": 3.49,
+        "goldFocusVsFooter": 7.19,
+        "returnCopyVsButton": 5.03
+      }
+    },
+    "Dark": {
+      "actualPixelRgb": {
+        "reading": [
+          34,
+          46,
+          50
+        ],
+        "latest": [
+          50,
+          71,
+          69
+        ],
+        "footer": [
+          40,
+          47,
+          51
+        ],
+        "rail": [
+          64,
+          86,
+          83
+        ],
+        "thumb": [
+          131,
+          183,
+          173
+        ],
+        "back": [
+          66,
+          106,
+          99
+        ]
+      },
+      "contrastRatios": {
+        "bodyVsReading": 11.62,
+        "narrationVsReading": 8.72,
+        "speakerVsReading": 7.38,
+        "latestBodyVsLatest": 8.59,
+        "latestTagVsLatest": 6.81,
+        "footerStatusVsFooter": 7.42,
+        "thumbVsTrack": 3.49,
+        "goldFocusVsFooter": 7.19,
+        "returnCopyVsButton": 5.03
+      }
+    }
+  }
+}

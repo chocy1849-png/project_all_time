@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "list_tests",
+    "parameters": {
+      "mode": "PlayMode"
+    },
+    "result": {
+      "Mode": "PlayMode",
+      "Count": 0,
+      "Tests": [],
+      "success": true,
+      "result": null,
+      "message": "Found 0 test(s)."
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7805,
+      "projectPath": "C:\\Dev\\project_all_time"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
