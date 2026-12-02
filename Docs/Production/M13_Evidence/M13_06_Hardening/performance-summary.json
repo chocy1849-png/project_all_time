@@ -1,0 +1,786 @@
+{
+  "baseline": {
+    "benchmark": [
+      {
+        "entries": 12,
+        "phase": "cold",
+        "samples": 5,
+        "medianMs": 43.49,
+        "maxMs": 460.424,
+        "maxRetainedRows": 12,
+        "maxActiveRows": 12,
+        "medianHeapDeltaBytes": 2711552
+      },
+      {
+        "entries": 12,
+        "phase": "expansion",
+        "samples": 5,
+        "medianMs": 0.661,
+        "maxMs": 1.035,
+        "maxRetainedRows": 12,
+        "maxActiveRows": 12,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 12,
+        "phase": "warm",
+        "samples": 10,
+        "medianMs": 0.916,
+        "maxMs": 1.59,
+        "maxRetainedRows": 12,
+        "maxActiveRows": 12,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 12,
+        "phase": "append",
+        "samples": 1,
+        "medianMs": 75.287,
+        "maxMs": 75.287,
+        "maxRetainedRows": 13,
+        "maxActiveRows": 13,
+        "medianHeapDeltaBytes": 49152
+      },
+      {
+        "entries": 12,
+        "phase": "wheel50",
+        "samples": 1,
+        "medianMs": 6.526,
+        "maxMs": 6.526,
+        "maxRetainedRows": 13,
+        "maxActiveRows": 13,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 12,
+        "phase": "close",
+        "samples": 1,
+        "medianMs": 0.674,
+        "maxMs": 0.674,
+        "maxRetainedRows": 13,
+        "maxActiveRows": 13,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 12,
+        "phase": "closedFlush",
+        "samples": 1,
+        "medianMs": 0.153,
+        "maxMs": 0.153,
+        "maxRetainedRows": 13,
+        "maxActiveRows": 13,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 100,
+        "phase": "cold",
+        "samples": 5,
+        "medianMs": 152.799,
+        "maxMs": 300.216,
+        "maxRetainedRows": 100,
+        "maxActiveRows": 100,
+        "medianHeapDeltaBytes": 14094336
+      },
+      {
+        "entries": 100,
+        "phase": "expansion",
+        "samples": 5,
+        "medianMs": 123.915,
+        "maxMs": 125.027,
+        "maxRetainedRows": 100,
+        "maxActiveRows": 100,
+        "medianHeapDeltaBytes": 11202560
+      },
+      {
+        "entries": 100,
+        "phase": "warm",
+        "samples": 10,
+        "medianMs": 3.213,
+        "maxMs": 3.724,
+        "maxRetainedRows": 100,
+        "maxActiveRows": 100,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 100,
+        "phase": "append",
+        "samples": 1,
+        "medianMs": 5.456,
+        "maxMs": 5.456,
+        "maxRetainedRows": 101,
+        "maxActiveRows": 101,
+        "medianHeapDeltaBytes": 126976
+      },
+      {
+        "entries": 100,
+        "phase": "wheel50",
+        "samples": 1,
+        "medianMs": 28.018,
+        "maxMs": 28.018,
+        "maxRetainedRows": 101,
+        "maxActiveRows": 101,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 100,
+        "phase": "close",
+        "samples": 1,
+        "medianMs": 1.545,
+        "maxMs": 1.545,
+        "maxRetainedRows": 101,
+        "maxActiveRows": 101,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 100,
+        "phase": "closedFlush",
+        "samples": 1,
+        "medianMs": 0.797,
+        "maxMs": 0.797,
+        "maxRetainedRows": 101,
+        "maxActiveRows": 101,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "cold",
+        "samples": 5,
+        "medianMs": 575.455,
+        "maxMs": 718.863,
+        "maxRetainedRows": 400,
+        "maxActiveRows": 400,
+        "medianHeapDeltaBytes": 50802688
+      },
+      {
+        "entries": 400,
+        "phase": "expansion",
+        "samples": 5,
+        "medianMs": 544.939,
+        "maxMs": 682.243,
+        "maxRetainedRows": 400,
+        "maxActiveRows": 400,
+        "medianHeapDeltaBytes": 52121600
+      },
+      {
+        "entries": 400,
+        "phase": "warm",
+        "samples": 10,
+        "medianMs": 15.337,
+        "maxMs": 15.891,
+        "maxRetainedRows": 400,
+        "maxActiveRows": 400,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "append",
+        "samples": 1,
+        "medianMs": 19.311,
+        "maxMs": 19.311,
+        "maxRetainedRows": 401,
+        "maxActiveRows": 401,
+        "medianHeapDeltaBytes": 147456
+      },
+      {
+        "entries": 400,
+        "phase": "wheel50",
+        "samples": 1,
+        "medianMs": 169.588,
+        "maxMs": 169.588,
+        "maxRetainedRows": 401,
+        "maxActiveRows": 401,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "close",
+        "samples": 1,
+        "medianMs": 8.812,
+        "maxMs": 8.812,
+        "maxRetainedRows": 401,
+        "maxActiveRows": 401,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "closedFlush",
+        "samples": 1,
+        "medianMs": 3.905,
+        "maxMs": 3.905,
+        "maxRetainedRows": 401,
+        "maxActiveRows": 401,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 1000,
+        "phase": "cold",
+        "samples": 5,
+        "medianMs": 1588.946,
+        "maxMs": 1643.368,
+        "maxRetainedRows": 1000,
+        "maxActiveRows": 1000,
+        "medianHeapDeltaBytes": 67592192
+      },
+      {
+        "entries": 1000,
+        "phase": "expansion",
+        "samples": 5,
+        "medianMs": 1435.29,
+        "maxMs": 2293.216,
+        "maxRetainedRows": 1000,
+        "maxActiveRows": 1000,
+        "medianHeapDeltaBytes": 157196288
+      },
+      {
+        "entries": 1000,
+        "phase": "warm",
+        "samples": 10,
+        "medianMs": 39.041,
+        "maxMs": 40.559,
+        "maxRetainedRows": 1000,
+        "maxActiveRows": 1000,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 1000,
+        "phase": "append",
+        "samples": 1,
+        "medianMs": 46.524,
+        "maxMs": 46.524,
+        "maxRetainedRows": 1001,
+        "maxActiveRows": 1001,
+        "medianHeapDeltaBytes": 200704
+      },
+      {
+        "entries": 1000,
+        "phase": "wheel50",
+        "samples": 1,
+        "medianMs": 601.748,
+        "maxMs": 601.748,
+        "maxRetainedRows": 1001,
+        "maxActiveRows": 1001,
+        "medianHeapDeltaBytes": 4096
+      },
+      {
+        "entries": 1000,
+        "phase": "close",
+        "samples": 1,
+        "medianMs": 23.211,
+        "maxMs": 23.211,
+        "maxRetainedRows": 1001,
+        "maxActiveRows": 1001,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 1000,
+        "phase": "closedFlush",
+        "samples": 1,
+        "medianMs": 11.825,
+        "maxMs": 11.825,
+        "maxRetainedRows": 1001,
+        "maxActiveRows": 1001,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 3,
+        "phase": "clearToThree",
+        "samples": 1,
+        "medianMs": 89.256,
+        "maxMs": 89.256,
+        "maxRetainedRows": 1001,
+        "maxActiveRows": 3,
+        "medianHeapDeltaBytes": 4096
+      },
+      {
+        "entries": 0,
+        "phase": "empty",
+        "samples": 1,
+        "medianMs": 96.83,
+        "maxMs": 96.83,
+        "maxRetainedRows": 1001,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 24576
+      }
+    ],
+    "frameProfiler": {
+      "idleClosed": {
+        "samples": 15,
+        "medianIntervalMs": 2.67,
+        "maxIntervalMs": 20.315,
+        "medianManagedHeapUsedBytes": 1360547840,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 0,
+        "medianTmpGenerateTextNs": 0
+      },
+      "coldOpen": {
+        "samples": 1,
+        "medianIntervalMs": 1036.943,
+        "maxIntervalMs": 1036.943,
+        "medianManagedHeapUsedBytes": 1419743232,
+        "medianGcFrameAllocatedBytes": 64709311,
+        "medianCanvasBuildBatchNs": 349800,
+        "medianTmpGenerateTextNs": 139098200
+      },
+      "settleOpen": {
+        "samples": 14,
+        "medianIntervalMs": 7.598,
+        "maxIntervalMs": 8.887,
+        "medianManagedHeapUsedBytes": 1419747328,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 0,
+        "medianTmpGenerateTextNs": 0
+      },
+      "wheel": {
+        "samples": 31,
+        "medianIntervalMs": 9.382,
+        "maxIntervalMs": 12.233,
+        "medianManagedHeapUsedBytes": 1419771904,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 30900,
+        "medianTmpGenerateTextNs": 0
+      },
+      "drag": {
+        "samples": 31,
+        "medianIntervalMs": 9.621,
+        "maxIntervalMs": 17.555,
+        "medianManagedHeapUsedBytes": 1419796480,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 29800,
+        "medianTmpGenerateTextNs": 0
+      },
+      "close": {
+        "samples": 1,
+        "medianIntervalMs": 24.637,
+        "maxIntervalMs": 24.637,
+        "medianManagedHeapUsedBytes": 1419821056,
+        "medianGcFrameAllocatedBytes": 14744,
+        "medianCanvasBuildBatchNs": 58200,
+        "medianTmpGenerateTextNs": 0
+      },
+      "closed": {
+        "samples": 16,
+        "medianIntervalMs": 7.221,
+        "maxIntervalMs": 8.353,
+        "medianManagedHeapUsedBytes": 1419829248,
+        "medianGcFrameAllocatedBytes": 9719,
+        "medianCanvasBuildBatchNs": 33200,
+        "medianTmpGenerateTextNs": 0
+      },
+      "warmOpen": {
+        "samples": 1,
+        "medianIntervalMs": 29.329,
+        "maxIntervalMs": 29.329,
+        "medianManagedHeapUsedBytes": 1419833344,
+        "medianGcFrameAllocatedBytes": 16023,
+        "medianCanvasBuildBatchNs": 36900,
+        "medianTmpGenerateTextNs": 101200
+      },
+      "closedAgain": {
+        "samples": 14,
+        "medianIntervalMs": 7.325,
+        "maxIntervalMs": 20.311,
+        "medianManagedHeapUsedBytes": 1419841536,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 33100,
+        "medianTmpGenerateTextNs": 0
+      }
+    },
+    "isolatedStorageAfter": {
+      "SaveData": [],
+      "Settings": [],
+      "MetaProgress": []
+    }
+  },
+  "candidate": {
+    "benchmark": [
+      {
+        "entries": 12,
+        "phase": "cold",
+        "samples": 5,
+        "medianMs": 15.907,
+        "maxMs": 60.381,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 8,
+        "medianHeapDeltaBytes": 2576384
+      },
+      {
+        "entries": 12,
+        "phase": "expansion",
+        "samples": 5,
+        "medianMs": 0.472,
+        "maxMs": 0.508,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 8,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 12,
+        "phase": "warm",
+        "samples": 10,
+        "medianMs": 0.821,
+        "maxMs": 1.112,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 8,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 12,
+        "phase": "append",
+        "samples": 1,
+        "medianMs": 3.676,
+        "maxMs": 3.676,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 8,
+        "medianHeapDeltaBytes": 16384
+      },
+      {
+        "entries": 12,
+        "phase": "wheel50",
+        "samples": 1,
+        "medianMs": 3.581,
+        "maxMs": 3.581,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 8,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 12,
+        "phase": "close",
+        "samples": 1,
+        "medianMs": 1.297,
+        "maxMs": 1.297,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 12,
+        "phase": "closedFlush",
+        "samples": 1,
+        "medianMs": 0.048,
+        "maxMs": 0.048,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 100,
+        "phase": "cold",
+        "samples": 5,
+        "medianMs": 20.777,
+        "maxMs": 20.936,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 2011136
+      },
+      {
+        "entries": 100,
+        "phase": "expansion",
+        "samples": 5,
+        "medianMs": 10.523,
+        "maxMs": 10.743,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 253952
+      },
+      {
+        "entries": 100,
+        "phase": "warm",
+        "samples": 10,
+        "medianMs": 2.724,
+        "maxMs": 2.942,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 100,
+        "phase": "append",
+        "samples": 1,
+        "medianMs": 2.928,
+        "maxMs": 2.928,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 16384
+      },
+      {
+        "entries": 100,
+        "phase": "wheel50",
+        "samples": 1,
+        "medianMs": 3.161,
+        "maxMs": 3.161,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 100,
+        "phase": "close",
+        "samples": 1,
+        "medianMs": 0.781,
+        "maxMs": 0.781,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 100,
+        "phase": "closedFlush",
+        "samples": 1,
+        "medianMs": 0.038,
+        "maxMs": 0.038,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "cold",
+        "samples": 5,
+        "medianMs": 45.485,
+        "maxMs": 77.795,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 2187264
+      },
+      {
+        "entries": 400,
+        "phase": "expansion",
+        "samples": 5,
+        "medianMs": 35.995,
+        "maxMs": 40.526,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 339968
+      },
+      {
+        "entries": 400,
+        "phase": "warm",
+        "samples": 10,
+        "medianMs": 2.812,
+        "maxMs": 3.058,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "append",
+        "samples": 1,
+        "medianMs": 2.987,
+        "maxMs": 2.987,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "wheel50",
+        "samples": 1,
+        "medianMs": 3.19,
+        "maxMs": 3.19,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "close",
+        "samples": 1,
+        "medianMs": 0.729,
+        "maxMs": 0.729,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 400,
+        "phase": "closedFlush",
+        "samples": 1,
+        "medianMs": 0.033,
+        "maxMs": 0.033,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 1000,
+        "phase": "cold",
+        "samples": 5,
+        "medianMs": 98.097,
+        "maxMs": 99.362,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 1699840
+      },
+      {
+        "entries": 1000,
+        "phase": "expansion",
+        "samples": 5,
+        "medianMs": 87.74,
+        "maxMs": 88.662,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 139264
+      },
+      {
+        "entries": 1000,
+        "phase": "warm",
+        "samples": 10,
+        "medianMs": 2.87,
+        "maxMs": 3.032,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 1000,
+        "phase": "append",
+        "samples": 1,
+        "medianMs": 3.268,
+        "maxMs": 3.268,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 24576
+      },
+      {
+        "entries": 1000,
+        "phase": "wheel50",
+        "samples": 1,
+        "medianMs": 3.183,
+        "maxMs": 3.183,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 7,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 1000,
+        "phase": "close",
+        "samples": 1,
+        "medianMs": 0.716,
+        "maxMs": 0.716,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 1000,
+        "phase": "closedFlush",
+        "samples": 1,
+        "medianMs": 0.029,
+        "maxMs": 0.029,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 0
+      },
+      {
+        "entries": 3,
+        "phase": "clearToThree",
+        "samples": 1,
+        "medianMs": 1.978,
+        "maxMs": 1.978,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 3,
+        "medianHeapDeltaBytes": 24576
+      },
+      {
+        "entries": 0,
+        "phase": "empty",
+        "samples": 1,
+        "medianMs": 73.155,
+        "maxMs": 73.155,
+        "maxRetainedRows": 11,
+        "maxActiveRows": 0,
+        "medianHeapDeltaBytes": 12288
+      }
+    ],
+    "frameProfiler": {
+      "idleClosed": {
+        "samples": 15,
+        "medianIntervalMs": 2.665,
+        "maxIntervalMs": 15.907,
+        "medianManagedHeapUsedBytes": 1356910592,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 0,
+        "medianTmpGenerateTextNs": 0
+      },
+      "coldOpen": {
+        "samples": 1,
+        "medianIntervalMs": 42.311,
+        "maxIntervalMs": 42.311,
+        "medianManagedHeapUsedBytes": 1356963840,
+        "medianGcFrameAllocatedBytes": 38944,
+        "medianCanvasBuildBatchNs": 26800,
+        "medianTmpGenerateTextNs": 1041600
+      },
+      "settleOpen": {
+        "samples": 14,
+        "medianIntervalMs": 2.958,
+        "maxIntervalMs": 4.267,
+        "medianManagedHeapUsedBytes": 1356998656,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 15150,
+        "medianTmpGenerateTextNs": 0
+      },
+      "wheel": {
+        "samples": 31,
+        "medianIntervalMs": 3.834,
+        "maxIntervalMs": 5.071,
+        "medianManagedHeapUsedBytes": 1357139968,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 16300,
+        "medianTmpGenerateTextNs": 0
+      },
+      "drag": {
+        "samples": 31,
+        "medianIntervalMs": 6.936,
+        "maxIntervalMs": 9.732,
+        "medianManagedHeapUsedBytes": 1357324288,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 29100,
+        "medianTmpGenerateTextNs": 1274700
+      },
+      "close": {
+        "samples": 1,
+        "medianIntervalMs": 4.607,
+        "maxIntervalMs": 4.607,
+        "medianManagedHeapUsedBytes": 1357434880,
+        "medianGcFrameAllocatedBytes": 14397,
+        "medianCanvasBuildBatchNs": 22000,
+        "medianTmpGenerateTextNs": 0
+      },
+      "closed": {
+        "samples": 16,
+        "medianIntervalMs": 2.697,
+        "maxIntervalMs": 3.407,
+        "medianManagedHeapUsedBytes": 1357479936,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 16100,
+        "medianTmpGenerateTextNs": 0
+      },
+      "warmOpen": {
+        "samples": 1,
+        "medianIntervalMs": 7.16,
+        "maxIntervalMs": 7.16,
+        "medianManagedHeapUsedBytes": 1357524992,
+        "medianGcFrameAllocatedBytes": 16463,
+        "medianCanvasBuildBatchNs": 36600,
+        "medianTmpGenerateTextNs": 1071800
+      },
+      "closedAgain": {
+        "samples": 14,
+        "medianIntervalMs": 2.967,
+        "maxIntervalMs": 4.279,
+        "medianManagedHeapUsedBytes": 1357570048,
+        "medianGcFrameAllocatedBytes": 9693,
+        "medianCanvasBuildBatchNs": 16400,
+        "medianTmpGenerateTextNs": 0
+      }
+    },
+    "isolatedStorageAfter": {
+      "SaveData": [],
+      "Settings": [],
+      "MetaProgress": []
+    }
+  }
+}

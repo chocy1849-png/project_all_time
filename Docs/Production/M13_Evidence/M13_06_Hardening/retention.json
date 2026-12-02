@@ -1,0 +1,51 @@
+[
+  {
+    "phase": "largeOpen",
+    "history": 400,
+    "active": 7,
+    "stale": 0,
+    "retained": 11
+  },
+  {
+    "phase": "largeClosed",
+    "history": 400,
+    "active": 0,
+    "stale": 0,
+    "retained": 11
+  },
+  {
+    "phase": "shortOpen",
+    "history": 3,
+    "active": 3,
+    "stale": 0,
+    "retained": 11
+  },
+  {
+    "phase": "shortClosedCache",
+    "history": 3,
+    "active": 3,
+    "stale": 0,
+    "retained": 11
+  },
+  {
+    "phase": "closedSessionCleared",
+    "history": 0,
+    "active": 0,
+    "stale": 0,
+    "retained": 11
+  },
+  {
+    "phase": "emptyOpen",
+    "history": 0,
+    "active": 0,
+    "stale": 0,
+    "retained": 11
+  },
+  {
+    "phase": "newSessionOpen",
+    "history": 1,
+    "active": 1,
+    "stale": 0,
+    "retained": 11
+  }
+]

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="5" result="Failed(Child)" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-02 01:31:52Z" end-time="2026-12-02 01:31:56Z" duration="4.2599407">
+  <test-suite type="TestSuite" id="1000" name="My project" fullname="My project" runstate="Runnable" testcasecount="616" result="Failed" site="Child" start-time="2026-12-02 01:31:52Z" end-time="2026-12-02 01:31:56Z" duration="4.259941" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1702" name="Assembly-CSharp-Editor.dll" fullname="C:/Users/UserK/.codex/worktrees/m13-06-verification/project_all_time/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" runstate="Runnable" testcasecount="616" result="Failed" site="Child" start-time="2026-12-02 01:31:52Z" end-time="2026-12-02 01:31:56Z" duration="4.244888" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="5160" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1703" name="ProjectAllTime" fullname="ProjectAllTime" runstate="Runnable" testcasecount="577" result="Failed" site="Child" start-time="2026-12-02 01:31:52Z" end-time="2026-12-02 01:31:56Z" duration="4.237986" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1704" name="Tests" fullname="ProjectAllTime.Tests" runstate="Runnable" testcasecount="577" result="Failed" site="Child" start-time="2026-12-02 01:31:52Z" end-time="2026-12-02 01:31:56Z" duration="4.232182" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1705" name="Editor" fullname="ProjectAllTime.Tests.Editor" runstate="Runnable" testcasecount="577" result="Failed" site="Child" start-time="2026-12-02 01:31:52Z" end-time="2026-12-02 01:31:56Z" duration="4.226337" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1139" name="M1306BacklogTests" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2026-12-02 01:31:52Z" end-time="2026-12-02 01:31:56Z" duration="4.216381" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1144" name="Bind_WhenWrappedRowIsReused_ShouldRenderOnlyTheCurrentOccurrenceAtEachWidth" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.Bind_WhenWrappedRowIsReused_ShouldRenderOnlyTheCurrentOccurrenceAtEachWidth" methodname="Bind_WhenWrappedRowIsReused_ShouldRenderOnlyTheCurrentOccurrenceAtEachWidth" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="363921859" result="Passed" start-time="2026-12-02 01:31:52Z" end-time="2026-12-02 01:31:53Z" duration="1.423152" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1143" name="ProductionReferences_WhenDeserialized_ShouldUseOneViewportAndPretendardForRows" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.ProductionReferences_WhenDeserialized_ShouldUseOneViewportAndPretendardForRows" methodname="ProductionReferences_WhenDeserialized_ShouldUseOneViewportAndPretendardForRows" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="698671482" result="Passed" start-time="2026-12-02 01:31:53Z" end-time="2026-12-02 01:31:53Z" duration="0.122389" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1142" name="TryOpen_WhenHistoryOverflows_ShouldOpenAtLatestWithReachableScrollEndpoints" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.TryOpen_WhenHistoryOverflows_ShouldOpenAtLatestWithReachableScrollEndpoints" methodname="TryOpen_WhenHistoryOverflows_ShouldOpenAtLatestWithReachableScrollEndpoints" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="1183660390" result="Passed" start-time="2026-12-02 01:31:53Z" end-time="2026-12-02 01:31:55Z" duration="1.858266" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1140" name="TryOpen_WhenOccurrencesRepeat_ShouldPreserveOrderAndMarkOnlyTheLastRow" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.TryOpen_WhenOccurrencesRepeat_ShouldPreserveOrderAndMarkOnlyTheLastRow" methodname="TryOpen_WhenOccurrencesRepeat_ShouldPreserveOrderAndMarkOnlyTheLastRow" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="1380068945" result="Passed" start-time="2026-12-02 01:31:55Z" end-time="2026-12-02 01:31:56Z" duration="0.555476" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1141" name="TryOpen_WhenPoolRebinds_ShouldMeasureLongRowsAndExcludeUnusedRows" fullname="ProjectAllTime.Tests.Editor.M1306BacklogTests.TryOpen_WhenPoolRebinds_ShouldMeasureLongRowsAndExcludeUnusedRows" methodname="TryOpen_WhenPoolRebinds_ShouldMeasureLongRowsAndExcludeUnusedRows" classname="ProjectAllTime.Tests.Editor.M1306BacklogTests" runstate="Runnable" seed="1795356521" result="Failed" start-time="2026-12-02 01:31:56Z" end-time="2026-12-02 01:31:56Z" duration="0.239040" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Expected: True
+  But was:  False
+]]></message>
+                  <stack-trace><![CDATA[at ProjectAllTime.Tests.Editor.M1306BacklogTests.TryOpen_WhenPoolRebinds_ShouldMeasureLongRowsAndExcludeUnusedRows () [0x0039d] in C:\Users\UserK\.codex\worktrees\m13-06-verification\project_all_time\Assets\_Project\Scripts\Tests\Editor\M1306BacklogTests.cs:96
+]]></stack-trace>
+                </failure>
+                <output><![CDATA[Saving results to: C:/Users/UserK/AppData/LocalLow/DefaultCompany/My project\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

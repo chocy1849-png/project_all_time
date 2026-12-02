@@ -1,0 +1,34 @@
+VN_Main production Editor, synthetic EventSystem actions.
+Gameplay_Closed_900 738
+Gameplay_Reopened_900 752
+Latest_720 766
+Top_720 780
+Short_720 794
+Empty_720 808
+Long_720 822
+Tall_Top_720 836
+Tall_Bottom_720 850
+Latest_900 864
+Top_900 878
+Short_900 892
+Empty_900 906
+Long_900 920
+Tall_Top_900 934
+Tall_Bottom_900 948
+Latest_1080 962
+Top_1080 976
+Short_1080 990
+Empty_1080 1004
+Long_1080 1018
+Tall_Top_1080 1032
+Tall_Bottom_1080 1046
+Dark_720 1060
+Focus_720 1074
+Hover_720 1088
+Rail_Drag_720 1102
+Dark_900 1116
+Focus_900 1130
+Hover_900 1144
+Rail_Drag_900 1158
+Intermediate_900 1172
+DONE

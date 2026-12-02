@@ -1,0 +1,23 @@
+Input System keyboard injection and EventSystem pointer dispatch.
+PASS Quick Control acquired Backlog, focused viewport, and opened at latest
+PASS Modal shield owned input and rejected Settings and Records
+PASS Underlying dialogue occurrence, line and choice flag preserved
+PASS Underlying quick Save, Load, Auto and Skip were blocked
+PASS PageUp scrolled focused viewport
+PASS PageDown scrolled back toward latest
+PASS Home reached first
+PASS End reached latest
+PASS Tab moved focus to scroll rail
+PASS Shift+Tab moved focus back to the reading viewport
+PASS Tab returned focus to the scroll rail
+PASS Up on rail scrolled without leaving rail
+PASS Enter submitted the focused First control and repaired focus
+PASS Escape released ownership and restored Quick Control focus
+PASS Underlying dialogue occurrence, line and choice flag preserved
+PASS Quick Control acquired Backlog, focused viewport, and opened at latest
+PASS First jumped and repaired in-modal focus
+PASS X released ownership and restored focus
+PASS Quick Control acquired Backlog, focused viewport, and opened at latest
+PASS Return released ownership and restored focus
+PASS Underlying dialogue occurrence, line and choice flag preserved
+DONE

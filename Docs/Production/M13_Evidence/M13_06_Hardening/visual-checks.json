@@ -1,0 +1,669 @@
+[
+  {
+    "case": "Latest_720",
+    "size": [
+      1280,
+      720
+    ],
+    "viewport": [
+      135.999908,
+      251.999969,
+      1286.00012,
+      496.000031
+    ],
+    "shell": [
+      77.99996,
+      37.9999542,
+      1444.0,
+      823.0001
+    ],
+    "glyphBoundsChecked": 17,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Latest_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 17,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Latest_1080",
+    "size": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      135.999954,
+      252.000015,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      77.99998,
+      37.99998,
+      1444.0,
+      823.000061
+    ],
+    "glyphBoundsChecked": 17,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Long_720",
+    "size": [
+      1280,
+      720
+    ],
+    "viewport": [
+      135.999908,
+      251.999969,
+      1286.00012,
+      496.000031
+    ],
+    "shell": [
+      77.99996,
+      37.9999542,
+      1444.0,
+      823.0001
+    ],
+    "glyphBoundsChecked": 13,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.9649
+  },
+  {
+    "case": "Long_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 13,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.8733
+  },
+  {
+    "case": "Long_1080",
+    "size": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      135.999954,
+      252.000015,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      77.99998,
+      37.99998,
+      1444.0,
+      823.000061
+    ],
+    "glyphBoundsChecked": 13,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.7978
+  },
+  {
+    "case": "Tall_Top_720",
+    "size": [
+      1280,
+      720
+    ],
+    "viewport": [
+      135.999908,
+      251.999969,
+      1286.00012,
+      496.000031
+    ],
+    "shell": [
+      77.99996,
+      37.9999542,
+      1444.0,
+      823.0001
+    ],
+    "glyphBoundsChecked": 3,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.2678
+  },
+  {
+    "case": "Tall_Top_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 3,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.2418
+  },
+  {
+    "case": "Tall_Top_1080",
+    "size": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      135.999954,
+      252.000015,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      77.99998,
+      37.99998,
+      1444.0,
+      823.000061
+    ],
+    "glyphBoundsChecked": 3,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.2102
+  },
+  {
+    "case": "Tall_Bottom_720",
+    "size": [
+      1280,
+      720
+    ],
+    "viewport": [
+      135.999908,
+      251.999969,
+      1286.00012,
+      496.000031
+    ],
+    "shell": [
+      77.99996,
+      37.9999542,
+      1444.0,
+      823.0001
+    ],
+    "glyphBoundsChecked": 3,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.3891
+  },
+  {
+    "case": "Tall_Bottom_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 3,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.3497
+  },
+  {
+    "case": "Tall_Bottom_1080",
+    "size": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      135.999954,
+      252.000015,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      77.99998,
+      37.99998,
+      1444.0,
+      823.000061
+    ],
+    "glyphBoundsChecked": 3,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.3174
+  },
+  {
+    "case": "Empty_720",
+    "size": [
+      1280,
+      720
+    ],
+    "viewport": [
+      135.999908,
+      251.999969,
+      1286.00012,
+      496.000031
+    ],
+    "shell": [
+      77.99996,
+      37.9999542,
+      1444.0,
+      823.0001
+    ],
+    "glyphBoundsChecked": 0,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Empty_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 0,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Empty_1080",
+    "size": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      135.999954,
+      252.000015,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      77.99998,
+      37.99998,
+      1444.0,
+      823.000061
+    ],
+    "glyphBoundsChecked": 0,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Short_720",
+    "size": [
+      1280,
+      720
+    ],
+    "viewport": [
+      135.999908,
+      251.999969,
+      1286.00012,
+      496.000031
+    ],
+    "shell": [
+      77.99996,
+      37.9999542,
+      1444.0,
+      823.0001
+    ],
+    "glyphBoundsChecked": 7,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Short_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 7,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Short_1080",
+    "size": [
+      1920,
+      1080
+    ],
+    "viewport": [
+      135.999954,
+      252.000015,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      77.99998,
+      37.99998,
+      1444.0,
+      823.000061
+    ],
+    "glyphBoundsChecked": 7,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Intermediate_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 19,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Rail_Drag_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 20,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Focus_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 17,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Gameplay_Closed_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 3,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  },
+  {
+    "case": "Gameplay_Reopened_900",
+    "size": [
+      1600,
+      900
+    ],
+    "viewport": [
+      136.0,
+      252.0,
+      1286.0,
+      496.0
+    ],
+    "shell": [
+      78.0,
+      38.0,
+      1444.0,
+      823.0
+    ],
+    "glyphBoundsChecked": 3,
+    "landmarkMaximumDeltas": {
+      "Panel/ReaderHeader": 0.0,
+      "Panel/Reader": 0.0,
+      "Panel/ReaderFooter": 0.0,
+      "Panel/Reader/ScrollView/Rail": 0.0,
+      "Panel/Reader/ScrollView/Rail/Track": 0.0,
+      "Panel/Reader/ScrollView/Rail/Thumb": 0.0
+    },
+    "viewportPixelsChangedOver7": 0.0
+  }
+]
