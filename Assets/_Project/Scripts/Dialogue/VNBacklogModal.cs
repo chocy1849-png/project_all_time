@@ -82,6 +82,7 @@ namespace ProjectAllTime.VN.Dialogue
             if (firstButton != null) firstButton.onClick.RemoveListener(ScrollToFirst);
             if (latestButton != null) latestButton.onClick.RemoveListener(ScrollToLatest);
             if (scrollRect != null) scrollRect.onValueChanged.RemoveListener(HandleScroll);
+            if (readingArea != null) ReleaseVisibleRows();
         }
 
         public bool TryOpen()
@@ -148,6 +149,7 @@ namespace ProjectAllTime.VN.Dialogue
             {
                 var item = Instantiate(itemPrefab, content);
                 item.gameObject.SetActive(false);
+                if (readingArea != null) item.Release();
                 itemPool.Add(item);
                 boundSlots.Add(-1);
             }
@@ -342,10 +344,10 @@ namespace ProjectAllTime.VN.Dialogue
         private static void SetJumpAvailable(Button button, bool available)
         {
             if (button == null) return;
-            if (button.interactable == available && button.GetComponent<CanvasGroup>()?.alpha == (available ? 1f : .47f)) return;
-            button.interactable = available;
-            if (button.TryGetComponent<CanvasGroup>(out var group))
-                group.alpha = available ? 1f : .47f;
+            if (button.interactable != available) button.interactable = available;
+            var alpha = available ? 1f : .47f;
+            if (button.TryGetComponent<CanvasGroup>(out var group) && group.alpha != alpha)
+                group.alpha = alpha;
         }
 
         private void RepairFocus(Selectable target)
