@@ -30,6 +30,8 @@ namespace ProjectAllTime.VN.Title
         [SerializeField] private GameObject gameMenu;
         [SerializeField] private GameObject confirmation;
         [SerializeField] private TMP_Text confirmationText;
+        [SerializeField] private TMP_Text confirmationHeading;
+        [SerializeField] private TMP_Text confirmationActionLabel;
         [SerializeField] private TMP_Text statusText;
         [SerializeField] private Button newGame, continueGame, loadGame, recordsButton, settingsButton, quitButton;
         [SerializeField] private Button resumeButton, titleButton, gameQuitButton, confirmButton, cancelButton;
@@ -107,7 +109,7 @@ namespace ProjectAllTime.VN.Title
             settingsButton.interactable = settings != null && settings.IsInitialized && modals != null;
             recordsButton.interactable = records != null && records.IsInitialized && modals != null;
             if (!core) statusText.text = "게임 서비스를 준비하지 못했습니다.";
-            else statusText.text = "";
+            else statusText.text = continueGame.interactable ? "" : "이어갈 수 있는 저장 기록이 없습니다.";
         }
         private async void NewGame()
         {
@@ -211,6 +213,9 @@ namespace ProjectAllTime.VN.Title
         private void AskQuit() { if (state != State.Menu && !CanUseTitle()) return; state = State.ConfirmQuit; ShowConfirmation("게임을 종료하시겠습니까?"); }
         private void ShowConfirmation(string message)
         {
+            bool returning = state == State.ConfirmTitle;
+            if (confirmationHeading != null) confirmationHeading.text = returning ? "타이틀로 돌아가기" : "게임 종료";
+            if (confirmationActionLabel != null) confirmationActionLabel.text = returning ? "돌아가기" : "종료";
             if (gameMenu != null && gameMenu.activeSelf) SetGroupInteraction(gameMenu, false);
             SetTitleInteraction(false);
             confirmationText.text = message;
@@ -221,13 +226,14 @@ namespace ProjectAllTime.VN.Title
         private void CancelConfirmation()
         {
             if (state != State.ConfirmTitle && state != State.ConfirmQuit) return;
+            bool returning = state == State.ConfirmTitle;
             SetGroupInteraction(confirmation, false);
             confirmation.SetActive(false);
             state = gameMenu.activeSelf ? State.Menu : State.Title;
             if (state == State.Menu)
             {
                 SetGroupInteraction(gameMenu, true);
-                Select(resumeButton);
+                Select(returning ? titleButton : gameQuitButton);
             }
             else
             {
