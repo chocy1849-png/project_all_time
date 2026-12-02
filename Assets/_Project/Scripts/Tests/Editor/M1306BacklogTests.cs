@@ -185,6 +185,41 @@ namespace ProjectAllTime.Tests.Editor
             }
         }
 
+        [Test]
+        public void TryOpen_WhenLargeHistoryGrows_ShouldReuseWindowAndMoveTheLatestMarker()
+        {
+            modal.transform.SetParent(null, false);
+            for (var index = 0; index < 1000; index++)
+                Append("repeated", index % 3 == 0 ? "" : "준호", $"Occurrence {index}");
+            var count = Field<TMP_Text>("countText");
+            var scrollChanged = typeof(VNBacklogModal).GetMethod("HandleScroll", BindingFlags.Instance | BindingFlags.NonPublic);
+
+            Assert.That(modal.TryOpen(), Is.True);
+            var initialPool = modal.PooledItemCount;
+            Assert.That(initialPool, Is.LessThan(20));
+            Assert.That(count.text, Is.EqualTo("1000개"));
+            Assert.That(ActiveRows().Where(HasLatestTag).Select(Body), Is.EqualTo(new[] { "Occurrence 999" }));
+
+            scroll.verticalNormalizedPosition = .5f;
+            scrollChanged.Invoke(modal, new object[] { Vector2.zero });
+            var rows = ActiveRows().OrderByDescending(item => ((RectTransform)item.transform).anchoredPosition.y).ToArray();
+            var occurrenceNumbers = rows.Select(item => int.Parse(Body(item).Substring("Occurrence ".Length))).ToArray();
+            CollectionAssert.IsOrdered(occurrenceNumbers);
+            Assert.That(occurrenceNumbers.Distinct().Count(), Is.EqualTo(rows.Length));
+            Assert.That(rows.Any(HasLatestTag), Is.False);
+            Assert.That(modal.PooledItemCount, Is.EqualTo(initialPool));
+
+            Assert.That(modal.Close(), Is.True);
+            Assert.That(ActiveRows(), Is.Empty);
+            Append("repeated", "", "Occurrence 1000");
+            Assert.That(modal.TryOpen(), Is.True);
+            Assert.That(count.text, Is.EqualTo("1001개"));
+            Assert.That(ActiveRows().Where(HasLatestTag).Select(Body), Is.EqualTo(new[] { "Occurrence 1000" }));
+            Assert.That(ActiveRows().Single(item => Body(item) == "Occurrence 999"), Is.Not.Null);
+            Assert.That(modal.PooledItemCount, Is.EqualTo(initialPool));
+            Assert.That(history.Count, Is.EqualTo(1001));
+        }
+
         private static string Rendered(TMP_Text label) => WithoutWhitespace(new string(label.textInfo.characterInfo
             .Take(label.textInfo.characterCount).Where(glyph => glyph.isVisible).Select(glyph => glyph.character).ToArray()));
 
