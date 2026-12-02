@@ -9,7 +9,7 @@ These captures are from VN_Main in Unity 6000.3.21f1. The actual Game View was 1
 | Pause at the dark opening dialogue | [Pause](pause_900.png) | Menu | 12113 |
 | Return-to-title confirmation | [Return](return_900.png) | ConfirmTitle | 15494 |
 
-Cancel on the Return dialog restored focus from CancelButton to TitleButton. Startup briefly returned a five-second main-thread timeout and the already-running Editor responded on retry. This initial set covers the dark opening dialogue. Further states are indexed below. Loading and physical input remain pending.
+Cancel on the Return dialog restored focus from CancelButton to TitleButton. Startup briefly returned a five-second main-thread timeout and the already-running Editor responded on retry. This initial set covers the dark opening dialogue. Further states are indexed below. Physical input remains pending.
 
 The approved reference is the local M13_07_Echoes_of_Time_Approved_Reference_V4.zip. See the extracted title_900.png, dark_900.png, return_900.png and quit_900.png in Docs/DesignReferences/M13_07_TitleMenu_Concept_V4.
 
@@ -37,4 +37,4 @@ A successful production QuickSave in the isolated root enabled Continue after a 
 | Game menu | Approved pause_900.png and dark_900.png | Straight rail, three actions, actual dialogue retained behind dimming | Dim-only gameplay treatment. The bright image uses an injected production background rather than the exact reference story moment. |
 | Confirmations | Approved return_900.png, quit_900.png and gamequit_900.png | Parent route visible behind scrim, contextual heading and action, cancel focus and return | Panel and control treatment are simpler than the reference. |
 
-The production state evidence does not yet cover a rendered loading frame. The current contrast measurements sample text only and do not establish all focus or state boundaries. No physical Player input was exercised.
+[Loading at 900p](loading_900.png) was captured at frame 6406 after invoking the production OnLoadState callback in isolation. Title controls and raycasts were disabled. This reproduces the loading presentation without timing a real asynchronous load. The current contrast measurements sample text only and do not establish all focus or state boundaries. No physical Player input was exercised.
