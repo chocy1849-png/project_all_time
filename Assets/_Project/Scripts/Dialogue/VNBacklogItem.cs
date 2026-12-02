@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -16,29 +17,30 @@ namespace ProjectAllTime.VN.Dialogue
         [SerializeField] private Image speakerRule;
         [SerializeField] private GameObject divider;
 
-        private VNBacklogEntry boundEntry;
-        private bool hasBinding;
-        private float placedWidth = -1;
-        private float placedTop;
-        private float placedHeight;
-        private bool isLatest;
-        private bool isNarration;
         private DialogueLayout dialogueLayout;
-        private string measuredDialogue;
-        private float measuredBodyWidth;
-        private float measuredBodyHeight;
+
+        internal readonly struct Layout
+        {
+            internal readonly float SpeakerHeight;
+            internal readonly float BodyHeight;
+            internal readonly float Height;
+            internal readonly int[] Breaks;
+
+            internal Layout(float speakerHeight, float bodyHeight, float height, int[] breaks)
+            {
+                SpeakerHeight = speakerHeight;
+                BodyHeight = bodyHeight;
+                Height = height;
+                Breaks = breaks;
+            }
+        }
 
         public void Bind(VNBacklogEntry entry) => Bind(entry, false);
 
         public void Bind(VNBacklogEntry entry, bool latest)
         {
-            if (hasBinding && ReferenceEquals(boundEntry, entry) && isLatest == latest) return;
-            hasBinding = true;
-            boundEntry = entry;
-            placedWidth = -1;
             var narration = entry == null || entry.IsNarration;
-            isNarration = narration;
-            isLatest = latest;
+            ClearPreparedText();
             if (speakerNameText != null) speakerNameText.text = narration ? "내레이션" : entry.SpeakerName;
             if (dialogueText != null) dialogueText.text = entry?.Text ?? string.Empty;
             if (speakerContainer != null) speakerContainer.SetActive(true);
@@ -59,86 +61,117 @@ namespace ProjectAllTime.VN.Dialogue
                 dialogueText.color = latest ? new Color32(240, 239, 234, 255) :
                     narration ? new Color32(196, 207, 202, 255) : new Color32(237, 234, 227, 255);
         }
-        internal float Place(float top, float width)
+        internal void Release()
         {
-            if (latestSurface == null) return 0f;
-            if (Mathf.Approximately(width, placedWidth) && Mathf.Approximately(top, placedTop))
-                return placedHeight;
-            placedWidth = width;
-            placedTop = top;
-            const float speakerWidth = 158f * 1.2f;
-            var bodyWidth = Mathf.Max(1f, width - 237f * 1.2f);
-            var speakerHeight = Mathf.Ceil(speakerNameText.GetPreferredValues(speakerNameText.text,
-                speakerWidth, float.PositiveInfinity).y);
-            var bodyHeight = MeasureDialogue(bodyWidth);
-            var gap = isLatest ? 8.4f : 0f;
-            var padding = isLatest ? 21.6f : 22.8f;
-            var bodyLeading = isLatest ? 0f : 12f;
-            var tagSpace = isLatest ? 42.6f : 0f;
-            var speakerOffset = isNarration ? 4.8f : 0f;
-            var height = Mathf.Max(93.6f, 2f * padding + Mathf.Max(speakerHeight + speakerOffset, bodyHeight + bodyLeading + tagSpace));
+            if (speakerNameText != null) speakerNameText.text = string.Empty;
+            if (dialogueText != null) dialogueText.text = string.Empty;
+            ClearPreparedText();
+        }
+
+        internal Layout Measure(VNBacklogEntry entry, bool latest, float width)
+        {
+            var source = entry.Text;
+            var bodyWidth = BodyWidth(width);
+            const float unbounded = float.PositiveInfinity;
+            var oldSpeakerSize = speakerNameText.fontSize;
+            speakerNameText.fontSize = entry.IsNarration ? 18f : 24f;
+            var speakerHeight = Mathf.Ceil(speakerNameText.GetPreferredValues(
+                entry.IsNarration ? "내레이션" : entry.SpeakerName, 189.6f, unbounded).y);
+            speakerNameText.fontSize = oldSpeakerSize;
+            var bodyHeight = dialogueText.GetPreferredValues(source, bodyWidth, unbounded).y;
+            int[] breaks = null;
+            if (bodyHeight > dialogueText.fontSize * 1.5f && HasHangul(source))
+            {
+                breaks = FindWordBreaks(source, bodyWidth);
+                if (breaks != null)
+                    bodyHeight = dialogueText.GetPreferredValues(Prepare(source, breaks), bodyWidth, unbounded).y;
+            }
+
+            bodyHeight = Mathf.Ceil(bodyHeight);
+            var padding = latest ? 21.6f : 22.8f;
+            var speakerOffset = entry.IsNarration ? 4.8f : 0f;
+            var height = Mathf.Max(93.6f, 2f * padding +
+                Mathf.Max(speakerHeight + speakerOffset, bodyHeight + (latest ? 42.6f : 12f)));
+            return new Layout(speakerHeight, bodyHeight, height + (latest ? 8.4f : 0f), breaks);
+        }
+
+        internal void Place(VNBacklogEntry entry, bool latest, float top, float width, Layout layout)
+        {
+            var gap = latest ? 8.4f : 0f;
+            var padding = latest ? 21.6f : 22.8f;
+            var speakerOffset = entry.IsNarration ? 4.8f : 0f;
+            if (layout.Breaks != null)
+            {
+                dialogueLayout ??= new DialogueLayout();
+                dialogueLayout.Source = entry.Text;
+                dialogueLayout.Display = Prepare(entry.Text, layout.Breaks);
+                dialogueText.textPreprocessor = dialogueLayout;
+            }
+
             var row = (RectTransform)transform;
             row.anchoredPosition = new Vector2(0, -top - gap);
-            row.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, height);
-            PlaceText(speakerNameText.rectTransform, 28.8f, padding + speakerOffset, speakerWidth, speakerHeight);
-            PlaceText(dialogueText.rectTransform, 247.2f, padding + 2.4f, bodyWidth, bodyHeight);
+            row.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, layout.Height - gap);
+            PlaceText(speakerNameText.rectTransform, 28.8f, padding + speakerOffset, 189.6f, layout.SpeakerHeight);
+            PlaceText(dialogueText.rectTransform, 247.2f, padding + 2.4f, BodyWidth(width), layout.BodyHeight);
             if (speakerRule != null)
-                PlaceText(speakerRule.rectTransform, 9.6f, padding, 2.4f, speakerHeight + speakerOffset);
-            if (isLatest)
-                PlaceText((RectTransform)latestTag.transform, 247.2f, padding + bodyHeight + 18f, 180f, 20.4f);
-            placedHeight = height + gap;
-            return placedHeight;
+                PlaceText(speakerRule.rectTransform, 9.6f, padding, 2.4f, layout.SpeakerHeight + speakerOffset);
+            if (latest)
+                PlaceText((RectTransform)latestTag.transform, 247.2f, padding + layout.BodyHeight + 18f, 180f, 20.4f);
+            dialogueText.SetVerticesDirty();
         }
 
-        private float MeasureDialogue(float width)
+        private void ClearPreparedText()
         {
-            var source = dialogueText.text;
-            if (source == measuredDialogue && Mathf.Approximately(width, measuredBodyWidth))
-                return measuredBodyHeight;
-
-            var height = dialogueText.GetPreferredValues(source, width, float.PositiveInfinity).y;
-            var display = height > dialogueText.fontSize * 1.5f ? WrapKoreanWords(source, width) : source;
-            if (display != source)
-                height = dialogueText.GetPreferredValues(display, width, float.PositiveInfinity).y;
-
-            dialogueLayout ??= new DialogueLayout();
-            dialogueText.textPreprocessor = dialogueLayout;
-            dialogueLayout.Display = display;
-            dialogueText.SetAllDirty();
-            measuredDialogue = source;
-            measuredBodyWidth = width;
-            measuredBodyHeight = Mathf.Ceil(height);
-            return measuredBodyHeight;
+            if (dialogueLayout == null) return;
+            dialogueLayout.Source = null;
+            dialogueLayout.Display = null;
+            dialogueText.textPreprocessor = null;
+            dialogueText.SetVerticesDirty();
         }
 
-        private string WrapKoreanWords(string source, float width)
-        {
-            // Keep Korean words together at ordinary spaces. TMP still wraps a token
-            // wider than the whole column. The stored entry and TMP's source stay intact.
-            if (source.IndexOf(' ') < 0 || !HasHangul(source))
-                return source;
+        private static float BodyWidth(float width) => Mathf.Max(1f, width - 284.4f);
 
-            char[] display = null;
+        private int[] FindWordBreaks(string source, float width)
+        {
+            List<int> breaks = null;
             var lineStart = 0;
-            var separator = -1;
-            for (var index = 0; index <= source.Length; index++)
+            while (lineStart < source.Length)
             {
-                var newline = index == source.Length || source[index] is '\n' or '\r';
-                if (!newline && source[index] != ' ') continue;
-                if (separator >= lineStart && index > separator + 1)
+                var paragraphEnd = source.IndexOfAny(ParagraphBreaks, lineStart);
+                if (paragraphEnd < 0) paragraphEnd = source.Length;
+
+                // Most authored paragraphs already fit and need no individual word probes.
+                if (paragraphEnd > lineStart && PreferredWidth(source, lineStart, paragraphEnd) > width)
                 {
-                    var candidate = source.Substring(lineStart, index - lineStart);
-                    if (dialogueText.GetPreferredValues(candidate, float.PositiveInfinity, float.PositiveInfinity).x > width)
+                    var separator = -1;
+                    for (var index = lineStart; index <= paragraphEnd; index++)
                     {
-                        display ??= source.ToCharArray();
-                        display[separator] = '\n';
-                        lineStart = separator + 1;
+                        if (index != paragraphEnd && source[index] != ' ') continue;
+                        if (separator >= lineStart && index > separator + 1 &&
+                            PreferredWidth(source, lineStart, index) > width)
+                        {
+                            (breaks ??= new List<int>()).Add(separator);
+                            lineStart = separator + 1;
+                        }
+                        separator = index;
                     }
                 }
-                if (newline) lineStart = index + 1;
-                separator = newline ? -1 : index;
+                lineStart = paragraphEnd + 1;
             }
-            return display == null ? source : new string(display);
+            return breaks?.ToArray();
+        }
+
+        private static readonly char[] ParagraphBreaks = { '\n', '\r' };
+
+        private float PreferredWidth(string source, int start, int end) =>
+            dialogueText.GetPreferredValues(start == 0 && end == source.Length ? source : source.Substring(start, end - start),
+                float.PositiveInfinity, float.PositiveInfinity).x;
+
+        private static string Prepare(string source, int[] breaks)
+        {
+            var display = source.ToCharArray();
+            foreach (var index in breaks) display[index] = '\n';
+            return new string(display);
         }
 
         private static bool HasHangul(string source)
@@ -150,8 +183,9 @@ namespace ProjectAllTime.VN.Dialogue
 
         private sealed class DialogueLayout : ITextPreprocessor
         {
+            public string Source { get; set; }
             public string Display { get; set; }
-            public string PreprocessText(string text) => Display ?? text;
+            public string PreprocessText(string text) => ReferenceEquals(Source, text) ? Display : text;
         }
 
         private static void PlaceText(RectTransform rect, float left, float top, float width, float height)

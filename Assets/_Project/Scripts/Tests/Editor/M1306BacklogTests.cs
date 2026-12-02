@@ -58,10 +58,12 @@ namespace ProjectAllTime.Tests.Editor
         {
             var token = new string('p', 240);
             var longText = string.Join("\n\n", Enumerable.Repeat("한글 English punctuation / 2026 (p, y). " + token, 16));
+            modal.transform.SetParent(null, false);
             Append("long", new string('나', 50), longText);
             for (var i = 0; i < 200; i++) Append("repeat", "준호", $"Line {i}.");
             Assert.That(modal.TryOpen(), Is.True);
-            var longRow = ActiveRows()[0];
+            typeof(VNBacklogModal).GetMethod("ScrollToFirst", BindingFlags.Instance | BindingFlags.NonPublic).Invoke(modal, null);
+            var longRow = ActiveRows().Single(item => Body(item) == longText);
             var row = (RectTransform)longRow.transform;
             var body = (RectTransform)longRow.transform.Find("DialogueText");
             Assert.That(row.rect.height, Is.GreaterThan(scroll.viewport.rect.height));
@@ -75,9 +77,11 @@ namespace ProjectAllTime.Tests.Editor
 
             Assert.That(modal.TryOpen(), Is.True);
             Assert.That(ActiveRows(), Has.Length.EqualTo(1));
-            Assert.That(ActiveRows()[0], Is.SameAs(longRow));
+            var shortRow = ActiveRows()[0];
+            Assert.That(shortRow, Is.SameAs(longRow));
+            Assert.That(Body(shortRow), Is.EqualTo("Short"));
             Assert.That(row.rect.height, Is.LessThan(scroll.viewport.rect.height));
-            Assert.That(HasLatestTag(longRow), Is.True);
+            Assert.That(HasLatestTag(shortRow), Is.True);
             Assert.That(Field<VNBacklogRail>("rail").gameObject.activeSelf, Is.False);
             Assert.That(scroll.viewport.rect.width, Is.EqualTo(width));
             Assert.That(modal.Close(), Is.True);
@@ -88,7 +92,12 @@ namespace ProjectAllTime.Tests.Editor
             Assert.That(Field<GameObject>("emptyState").activeSelf, Is.True);
             Assert.That(Field<Button>("firstButton").interactable, Is.False);
             Assert.That(Field<Button>("latestButton").interactable, Is.False);
-            Assert.That(modal.PooledItemCount, Is.EqualTo(201));
+            Assert.That(modal.PooledItemCount, Is.LessThan(20));
+            Assert.That(scroll.content.GetComponentsInChildren<VNBacklogItem>(true).All(item => Body(item) == ""), Is.True);
+            Assert.That(modal.Close(), Is.True);
+            Append("new-session", "나래", "Fresh");
+            Assert.That(modal.TryOpen(), Is.True);
+            Assert.That(ActiveRows().Select(Body), Is.EqualTo(new[] { "Fresh" }));
         }
 
         [Test]
@@ -100,6 +109,8 @@ namespace ProjectAllTime.Tests.Editor
             for (var i = 0; i < 400; i++) Append("repeat", "진희", $"Dialogue {i}");
             Assert.That(modal.TryOpen(), Is.True);
             Assert.That(scroll.verticalNormalizedPosition, Is.EqualTo(0).Within(.001f));
+            Assert.That(ActiveRows().Any(item => Body(item) == "Dialogue 399"), Is.True);
+            Assert.That(ActiveRows().Any(item => Body(item) == "Dialogue 0"), Is.False);
             Assert.That(Field<Button>("firstButton").interactable, Is.True);
             Assert.That(Field<Button>("latestButton").interactable, Is.False);
             var rail = Field<VNBacklogRail>("rail");
@@ -135,6 +146,49 @@ namespace ProjectAllTime.Tests.Editor
                 Assert.That(label.raycastTarget, Is.False);
             }
         }
+
+        [Test]
+        public void Bind_WhenWrappedRowIsReused_ShouldRenderOnlyTheCurrentOccurrenceAtEachWidth()
+        {
+            var row = UnityEngine.Object.Instantiate(Field<VNBacklogItem>("itemPrefab"), scroll.content);
+            var body = row.transform.Find("DialogueText").GetComponent<TMP_Text>();
+            var speaker = row.transform.Find("SpeakerContainer/SpeakerNameText").GetComponent<TMP_Text>();
+            var place = typeof(VNBacklogItem).GetMethod("Place", BindingFlags.Instance | BindingFlags.NonPublic);
+            var measure = typeof(VNBacklogItem).GetMethod("Measure", BindingFlags.Instance | BindingFlags.NonPublic);
+            var first = "FIRST 시작 " + string.Concat(Enumerable.Repeat("한글 English (p, y) 2026 ", 18)) + "\n첫 끝 ONE";
+            var other = "SECOND 시작 " + new string('p', 140) + "\n다른 끝 TWO";
+            var fixtures = new[]
+            {
+                (new VNBacklogEntry("repeat", new string('나', 42), first), true, 1543.2f),
+                (new VNBacklogEntry("repeat", "", "Short 교체"), false, 1100f),
+                (new VNBacklogEntry("other", "준호", other), true, 980f),
+                (new VNBacklogEntry("identical-copy", "준호", other), false, 1543.2f)
+            };
+
+            foreach (var (entry, latest, width) in fixtures)
+            {
+                row.Bind(entry, latest);
+                var layout = measure.Invoke(row, new object[] { entry, latest, width });
+                place.Invoke(row, new[] { (object)entry, latest, 0f, width, layout });
+                body.ForceMeshUpdate(true, true);
+                speaker.ForceMeshUpdate(true, true);
+
+                Assert.That(body.text, Is.EqualTo(entry.Text));
+                Assert.That(Rendered(body), Is.EqualTo(WithoutWhitespace(entry.Text)));
+                Assert.That(Rendered(speaker), Is.EqualTo(WithoutWhitespace(entry.IsNarration ? "내레이션" : entry.SpeakerName)));
+                Assert.That(HasLatestTag(row), Is.EqualTo(latest));
+                foreach (var glyph in body.textInfo.characterInfo.Take(body.textInfo.characterCount).Where(g => g.isVisible))
+                {
+                    Assert.That(glyph.bottomLeft.y, Is.GreaterThanOrEqualTo(body.rectTransform.rect.yMin - 2f));
+                    Assert.That(glyph.topRight.x, Is.LessThanOrEqualTo(body.rectTransform.rect.xMax + 2f));
+                }
+            }
+        }
+
+        private static string Rendered(TMP_Text label) => WithoutWhitespace(new string(label.textInfo.characterInfo
+            .Take(label.textInfo.characterCount).Where(glyph => glyph.isVisible).Select(glyph => glyph.character).ToArray()));
+
+        private static string WithoutWhitespace(string value) => new string(value.Where(c => !char.IsWhiteSpace(c)).ToArray());
 
         private VNBacklogEntry Append(string id, string speaker, string text)
         {

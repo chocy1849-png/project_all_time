@@ -17,6 +17,7 @@ namespace ProjectAllTime.VN.Dialogue
 
         public IReadOnlyList<VNBacklogEntry> Entries => readOnlyEntries;
         public int Count => entries.Count;
+        internal uint ClearVersion { get; private set; }
 
         public event Action<VNBacklogEntry> EntryAdded;
 
@@ -30,6 +31,7 @@ namespace ProjectAllTime.VN.Dialogue
         public void ClearSession()
         {
             entries.Clear();
+            ClearVersion++;
         }
     }
 }

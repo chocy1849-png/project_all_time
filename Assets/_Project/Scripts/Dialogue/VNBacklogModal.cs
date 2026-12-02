@@ -34,7 +34,27 @@ namespace ProjectAllTime.VN.Dialogue
         private int boundCount;
         private float measuredWidth = -1;
         private readonly List<VNBacklogItem> itemPool = new();
+        private const float Overscan = 93.6f;
+        private readonly List<int> boundSlots = new();
+        private readonly List<RowMetrics> metrics = new();
+        private VNBacklogItem measurer;
+        private uint measuredVersion;
+        private float contentHeight;
+        private int windowStart = -1;
+        private int windowEnd = -1;
         private bool isOpen;
+
+        private readonly struct RowMetrics
+        {
+            internal readonly float Top;
+            internal readonly VNBacklogItem.Layout Layout;
+
+            internal RowMetrics(float top, VNBacklogItem.Layout layout)
+            {
+                Top = top;
+                Layout = layout;
+            }
+        }
 
         public bool IsOpen => isOpen;
         public int PooledItemCount => itemPool.Count;
@@ -68,11 +88,15 @@ namespace ProjectAllTime.VN.Dialogue
         {
             if (!HasRequiredReferences()) return false;
             if (!isOpen) previousSelection = EventSystem.current?.currentSelectedGameObject;
-            Bind(sessionState.Backlog.Entries);
+            if (readingArea == null)
+                BindLegacy(sessionState.Backlog.Entries);
+            else
+            {
+                if (scrollRect.viewport.rect.width <= 0f) Canvas.ForceUpdateCanvases();
+                UpdateSnapshot(sessionState.Backlog.Count);
+            }
             SetVisible(true);
             isOpen = true;
-            Canvas.ForceUpdateCanvases();
-            MeasureRows();
             ScrollToLatest();
             readingArea?.Select();
             return true;
@@ -85,6 +109,7 @@ namespace ProjectAllTime.VN.Dialogue
             SetVisible(false);
             isOpen = false;
             scrollRect?.StopMovement();
+            if (readingArea != null) ReleaseVisibleRows();
             var selection = previousSelection == null ? null : previousSelection.GetComponent<Selectable>();
             EventSystem.current?.SetSelectedGameObject(selection != null && selection.IsActive() &&
                 selection.IsInteractable() ? previousSelection : null);
@@ -92,7 +117,7 @@ namespace ProjectAllTime.VN.Dialogue
             return true;
         }
 
-        private void Bind(IReadOnlyList<VNBacklogEntry> entries)
+        private void BindLegacy(IReadOnlyList<VNBacklogEntry> entries)
         {
             var count = entries?.Count ?? 0;
             boundCount = count;
@@ -104,6 +129,11 @@ namespace ProjectAllTime.VN.Dialogue
                 if (active) itemPool[index].Bind(entries[index], index == count - 1);
             }
 
+            UpdateCountDisplay(count);
+        }
+
+        private void UpdateCountDisplay(int count)
+        {
             if (countText != null) countText.text = $"{count}개";
             if (emptyState != null) emptyState.SetActive(count == 0);
             if (emptyStateText != null)
@@ -119,6 +149,7 @@ namespace ProjectAllTime.VN.Dialogue
                 var item = Instantiate(itemPrefab, content);
                 item.gameObject.SetActive(false);
                 itemPool.Add(item);
+                boundSlots.Add(-1);
             }
         }
 
@@ -143,25 +174,129 @@ namespace ProjectAllTime.VN.Dialogue
             if (isOpen) UpdateScrollState();
         }
 
-        private void MeasureRows()
+        private void UpdateSnapshot(int count)
         {
-            if (readingArea == null) return;
-            if (scrollRect == null || scrollRect.content == null || scrollRect.viewport == null) return;
-            var rect = scrollRect.content;
-            measuredWidth = scrollRect.viewport.rect.width;
-            var top = 0f;
-            for (var index = 0; index < boundCount; index++)
-                top += itemPool[index].Place(top, measuredWidth);
-            rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, top);
+            var history = sessionState.Backlog;
+            var width = scrollRect.viewport.rect.width;
+            var invalidated = measuredVersion != history.ClearVersion ||
+                !Mathf.Approximately(measuredWidth, width);
+            if (invalidated)
+            {
+                measuredVersion = history.ClearVersion;
+                measuredWidth = width;
+                metrics.Clear();
+                contentHeight = 0f;
+            }
+
+            if (metrics.Count != count)
+            {
+                // The previous last row changes height when the latest marker moves.
+                var firstChanged = Mathf.Max(0, Mathf.Min(metrics.Count, count) - 1);
+                var top = firstChanged == metrics.Count ? contentHeight : metrics[firstChanged].Top;
+                if (firstChanged < metrics.Count)
+                    metrics.RemoveRange(firstChanged, metrics.Count - firstChanged);
+                if (count > firstChanged && measurer == null)
+                {
+                    measurer = Instantiate(itemPrefab, transform);
+                    measurer.gameObject.SetActive(false);
+                }
+                for (var index = firstChanged; index < count; index++)
+                {
+                    var layout = measurer.Measure(history.Entries[index], index == count - 1, width);
+                    metrics.Add(new RowMetrics(top, layout));
+                    top += layout.Height;
+                }
+                contentHeight = top;
+                invalidated = true;
+            }
+
+            if (invalidated) ReleaseVisibleRows();
+            boundCount = count;
+            if (!Mathf.Approximately(scrollRect.content.rect.height, contentHeight))
+                scrollRect.content.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, contentHeight);
+            UpdateCountDisplay(count);
+
+            var capacity = Mathf.CeilToInt((scrollRect.viewport.rect.height + 2 * Overscan) / 93.6f) + 2;
+            var needed = Mathf.Min(count, capacity);
+            if (needed > itemPool.Count)
+            {
+                ReleaseVisibleRows();
+                EnsurePool(needed);
+            }
+        }
+
+        private int FindRow(float offset)
+        {
+            var low = 0;
+            var high = boundCount;
+            while (low < high)
+            {
+                var middle = low + (high - low) / 2;
+                var row = metrics[middle];
+                if (row.Top + row.Layout.Height <= offset) low = middle + 1;
+                else high = middle;
+            }
+            return low;
+        }
+
+        private void RefreshVisibleRows()
+        {
+            if (readingArea == null || boundCount == 0 ||
+                measuredVersion != sessionState.Backlog.ClearVersion) return;
+
+            var viewportHeight = scrollRect.viewport.rect.height;
+            var top = Mathf.Clamp(scrollRect.content.anchoredPosition.y, 0f,
+                Mathf.Max(0f, contentHeight - viewportHeight));
+            var first = FindRow(Mathf.Max(0f, top - Overscan));
+            var last = Mathf.Min(boundCount, FindRow(top + viewportHeight + Overscan) + 1);
+            if (first == windowStart && last == windowEnd) return;
+            windowStart = first;
+            windowEnd = last;
+
+            for (var slot = 0; slot < itemPool.Count; slot++)
+            {
+                var index = boundSlots[slot];
+                if (index >= 0 && (index < first || index >= last)) ReleaseSlot(slot);
+            }
+            for (var index = first; index < last; index++)
+            {
+                var slot = index % itemPool.Count;
+                if (boundSlots[slot] == index) continue;
+                var row = itemPool[slot];
+                var entry = sessionState.Backlog.Entries[index];
+                var latest = index == boundCount - 1;
+                row.Bind(entry, latest);
+                var layout = metrics[index];
+                row.Place(entry, latest, layout.Top, measuredWidth, layout.Layout);
+                row.gameObject.SetActive(true);
+                boundSlots[slot] = index;
+            }
+        }
+
+        private void ReleaseSlot(int slot)
+        {
+            var row = itemPool[slot];
+            row.gameObject.SetActive(false);
+            row.Release();
+            boundSlots[slot] = -1;
+        }
+
+        private void ReleaseVisibleRows()
+        {
+            for (var slot = 0; slot < boundSlots.Count; slot++)
+                if (boundSlots[slot] >= 0) ReleaseSlot(slot);
+            windowStart = windowEnd = -1;
         }
 
         private void Update()
         {
             if (!isOpen || scrollRect == null || scrollRect.viewport == null) return;
-            if (readingArea != null && !Mathf.Approximately(measuredWidth, scrollRect.viewport.rect.width))
+            if (readingArea != null && (measuredVersion != sessionState.Backlog.ClearVersion ||
+                !Mathf.Approximately(measuredWidth, scrollRect.viewport.rect.width)))
             {
-                var position = scrollRect.verticalNormalizedPosition;
-                MeasureRows();
+                var cleared = measuredVersion != sessionState.Backlog.ClearVersion;
+                var position = cleared ? 0f : scrollRect.verticalNormalizedPosition;
+                UpdateSnapshot(cleared ? sessionState.Backlog.Count : boundCount);
                 scrollRect.verticalNormalizedPosition = position;
                 UpdateScrollState();
             }
@@ -207,6 +342,7 @@ namespace ProjectAllTime.VN.Dialogue
         private static void SetJumpAvailable(Button button, bool available)
         {
             if (button == null) return;
+            if (button.interactable == available && button.GetComponent<CanvasGroup>()?.alpha == (available ? 1f : .47f)) return;
             button.interactable = available;
             if (button.TryGetComponent<CanvasGroup>(out var group))
                 group.alpha = available ? 1f : .47f;
@@ -221,6 +357,7 @@ namespace ProjectAllTime.VN.Dialogue
         private void UpdateScrollState()
         {
             if (scrollRect == null || scrollRect.content == null || scrollRect.viewport == null) return;
+            RefreshVisibleRows();
             var count = boundCount;
             var extent = Mathf.Max(0, scrollRect.content.rect.height - scrollRect.viewport.rect.height);
             var offset = (1f - scrollRect.verticalNormalizedPosition) * extent;
