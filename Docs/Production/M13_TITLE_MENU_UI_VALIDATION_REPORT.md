@@ -22,3 +22,9 @@ Remaining developer work includes approved-reference geometry and interaction co
 - Package: 203 files in [SHA-256 manifest](M13_Evidence/M13_07/windows-x64-sha256.txt).
 
 The remaining picture and input checks are still open. Any production changes after this commit require a new build and manifest.
+
+## Focus contrast rebuild
+
+Production commit ec3aa2377dcb28dc69239bbc70344b184c5e4729 supersedes the earlier package entry. The corrected focus sample is 3.94:1. The fresh EditMode run completed at 06:41:40 UTC with 618 passed, 0 failed and 0 skipped. [NUnit XML](M13_Evidence/M13_07/editmode-results.xml) contains all 618 cases and redacts the local user-profile path.
+
+Windows build build_627343312cf1 succeeded with 0 errors and 488 warnings. The [updated manifest](M13_Evidence/M13_07/windows-x64-sha256.txt) covers 203 files. Scene SHA-256 2E8ADD240809C0DAE78BEF9C5A2F11E8EE3318C676FA39B833B76EB17A523108. Executable SHA-256 48EFAB523AA684C653BD1254A6962D3410127B5C02DC1310F6F16F4810666556. Output Builds/M13_07_TitleMenu/ProjectAllTime.exe.
