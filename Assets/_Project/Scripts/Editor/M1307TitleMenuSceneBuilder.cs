@@ -154,7 +154,9 @@ internal static class M1307TitleMenuSceneBuilder
             Box(icon.rectTransform, utility ? (width - size) / 2 : exit ? width - 30 : 15,
                 utility ? 17 : (height - size) / 2, size, size, width, height);
         }
-        var outline = Picture(rect, "M1307_Focus", Gold);
+        // The shared sprite already carries its gold color. Multiplying it by gold
+        // darkens the line below the required contrast against the selected fill.
+        var outline = Picture(rect, "M1307_Focus", Color.white);
         outline.sprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/_Project/Art/UI/M13/B_focus.png");
         outline.type = Image.Type.Sliced;
         Box(outline.rectTransform, 3, 3, width - 6, height - 6, width, height);
