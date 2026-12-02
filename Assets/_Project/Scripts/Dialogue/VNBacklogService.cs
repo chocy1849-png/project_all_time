@@ -20,6 +20,7 @@ namespace ProjectAllTime.VN.Dialogue
         internal uint ClearVersion { get; private set; }
 
         public event Action<VNBacklogEntry> EntryAdded;
+        internal event Action Cleared;
 
         internal void Append(VNBacklogEntry entry)
         {
@@ -32,6 +33,7 @@ namespace ProjectAllTime.VN.Dialogue
         {
             entries.Clear();
             ClearVersion++;
+            Cleared?.Invoke();
         }
     }
 }

@@ -86,6 +86,8 @@ namespace ProjectAllTime.Tests.Editor
             Assert.That(scroll.viewport.rect.width, Is.EqualTo(width));
             Assert.That(modal.Close(), Is.True);
             history.ClearSession();
+            Assert.That(ActiveRows(), Is.Empty);
+            Assert.That(scroll.content.GetComponentsInChildren<VNBacklogItem>(true).All(item => Body(item) == ""), Is.True);
 
             Assert.That(modal.TryOpen(), Is.True);
             Assert.That(ActiveRows(), Is.Empty);

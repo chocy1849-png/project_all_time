@@ -35,6 +35,8 @@ namespace ProjectAllTime.VN.Dialogue
         private float measuredWidth = -1;
         private readonly List<VNBacklogItem> itemPool = new();
         private const float Overscan = 93.6f;
+        private const int SmallHistoryCacheLimit = 12;
+        private VNBacklogService observedHistory;
         private readonly List<int> boundSlots = new();
         private readonly List<RowMetrics> metrics = new();
         private VNBacklogItem measurer;
@@ -82,7 +84,12 @@ namespace ProjectAllTime.VN.Dialogue
             if (firstButton != null) firstButton.onClick.RemoveListener(ScrollToFirst);
             if (latestButton != null) latestButton.onClick.RemoveListener(ScrollToLatest);
             if (scrollRect != null) scrollRect.onValueChanged.RemoveListener(HandleScroll);
-            if (readingArea != null) ReleaseVisibleRows();
+            if (observedHistory != null)
+            {
+                observedHistory.Cleared -= DiscardPresentation;
+                observedHistory = null;
+            }
+            if (readingArea != null) DiscardPresentation();
         }
 
         public bool TryOpen()
@@ -93,6 +100,11 @@ namespace ProjectAllTime.VN.Dialogue
                 BindLegacy(sessionState.Backlog.Entries);
             else
             {
+                if (observedHistory == null)
+                {
+                    observedHistory = sessionState.Backlog;
+                    observedHistory.Cleared += DiscardPresentation;
+                }
                 if (scrollRect.viewport.rect.width <= 0f) Canvas.ForceUpdateCanvases();
                 UpdateSnapshot(sessionState.Backlog.Count);
             }
@@ -110,7 +122,8 @@ namespace ProjectAllTime.VN.Dialogue
             SetVisible(false);
             isOpen = false;
             scrollRect?.StopMovement();
-            if (readingArea != null) ReleaseVisibleRows();
+            // Keep a single short viewport warm while its entries still belong to the session.
+            if (readingArea != null && boundCount > SmallHistoryCacheLimit) ReleaseVisibleRows();
             var selection = previousSelection == null ? null : previousSelection.GetComponent<Selectable>();
             EventSystem.current?.SetSelectedGameObject(selection != null && selection.IsActive() &&
                 selection.IsInteractable() ? previousSelection : null);
@@ -281,6 +294,14 @@ namespace ProjectAllTime.VN.Dialogue
             row.gameObject.SetActive(false);
             row.Release();
             boundSlots[slot] = -1;
+        }
+
+        private void DiscardPresentation()
+        {
+            ReleaseVisibleRows();
+            metrics.Clear();
+            contentHeight = 0f;
+            measuredWidth = -1f;
         }
 
         private void ReleaseVisibleRows()
