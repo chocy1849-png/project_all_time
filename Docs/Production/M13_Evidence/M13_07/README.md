@@ -38,3 +38,5 @@ A successful production QuickSave in the isolated root enabled Continue after a 
 | Confirmations | Approved return_900.png, quit_900.png and gamequit_900.png | Parent route visible behind scrim, contextual heading and action, cancel focus and return | Panel and control treatment are simpler than the reference. |
 
 [Loading at 900p](loading_900.png) was captured at frame 6406 after invoking the production OnLoadState callback in isolation. Title controls and raycasts were disabled. This reproduces the loading presentation without timing a real asynchronous load. The current contrast measurements sample text only and do not establish all focus or state boundaries. No physical Player input was exercised.
+
+[Corrected focus at 900p](focus_corrected_900.png) supersedes the earlier title capture for focus color. Sampling the solid stroke at (1370, 156) and adjacent active fill at (1370, 166) gave 2.47:1 before and 3.94:1 after removing the extra sprite tint. Earlier captures retain the prior tint and still document the layout and controller states.
