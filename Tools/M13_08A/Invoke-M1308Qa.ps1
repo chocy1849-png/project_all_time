@@ -89,7 +89,8 @@ $editorPlay = $Action -in 'EditorWrite','EditorRead'
 $root = if ($editorPlay) { Join-Path $run 'storage' } else { $persistent }
 Assert-NoReparsePoint $root
 if ($Action -in 'PlayerWrite','EditorWrite') {
-    $paths = @($root,$persistent,"HKCU:/Software/$company/$product","HKCU:/Software/Unity/UnityEditor/$company/$product")
+    $registryPath = if ($editorPlay) { "HKCU:/Software/Unity/UnityEditor/$company/$product" } else { "HKCU:/Software/$company/$product" }
+    $paths = @($root,$persistent,$registryPath)
     foreach ($path in $paths) {
         if (Test-Path -LiteralPath $path) { throw "QA namespace already exists: $path" }
     }

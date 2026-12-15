@@ -61,7 +61,7 @@ namespace ProjectAllTime.QA
             var output = Environment.GetEnvironmentVariable("M1308_OUTPUT");
             var mode = Environment.GetEnvironmentVariable("M1308_MODE");
             if (!ValidProduct(product) || PlayerSettings.companyName != Company || PlayerSettings.productName != product ||
-                persistent == null || !string.Equals(Application.persistentDataPath, persistent, StringComparison.OrdinalIgnoreCase) ||
+                persistent == null || !string.Equals(Path.GetFullPath(Application.persistentDataPath), Path.GetFullPath(persistent), StringComparison.OrdinalIgnoreCase) ||
                 root == null || output == null || (mode != "write" && mode != "read") ||
                 File.ReadAllText(Path.Combine(output, ".m1308")) != product ||
                 Environment.GetEnvironmentVariable("PROJECT_ALL_TIME_TEST_ROOT") != root)
