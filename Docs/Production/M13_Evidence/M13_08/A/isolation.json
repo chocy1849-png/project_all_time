@@ -1,0 +1,124 @@
+{
+  "Editor": {
+    "product": "QA_e1aa5a992fa940c88c3976fb6f9234d7",
+    "syntheticArtifacts": [
+      {
+        "path": "MetaProgress/meta_progress.json",
+        "bytes": 227,
+        "sha256": "99b7d08ab7a8fc16e34f171f4fdd3866bfdb26438188189996658e51acea8ed5"
+      },
+      {
+        "path": "SaveData/quick_00.json",
+        "bytes": 829,
+        "sha256": "e72d99dcecfcb795bfc07f382518d84c0b4628213083a0d2ca358317fb1979b8"
+      },
+      {
+        "path": "Settings/settings.json",
+        "bytes": 407,
+        "sha256": "c89e1440920998df4bbc204bf96c8143a81d6a6800dbfd828192da4defa46abf"
+      }
+    ],
+    "otherEngineFiles": 0,
+    "preference": {
+      "key": "Software\\Unity\\UnityEditor\\ProjectAllTime_M13_08A_QA\\QA_e1aa5a992fa940c88c3976fb6f9234d7",
+      "count": 8,
+      "sha256": "24d6f34b279fb930157da88de51fa8fdbbe19b9ed02ff28647701f6c2d764550",
+      "marker": {
+        "type": 4,
+        "value": 1308
+      }
+    },
+    "runs": {
+      "write": {
+        "exitCode": 0,
+        "events": [
+          "[M13-08A] preflight: ProjectAllTime_M13_08A_QA/QA_e1aa5a992fa940c88c3976fb6f9234d7; engine path and all three roots match; mode=write; build=00000000000000000000000000000000",
+          "[M13-08A] write: settings=0.375, meta marker present, QuickSave valid, preference=1308; scene=VN_Main; frame=2; focused=False; background=True"
+        ]
+      },
+      "read": {
+        "exitCode": 0,
+        "events": [
+          "[M13-08A] preflight: ProjectAllTime_M13_08A_QA/QA_e1aa5a992fa940c88c3976fb6f9234d7; engine path and all three roots match; mode=read; build=00000000000000000000000000000000",
+          "[M13-08A] read: settings=0.375, meta marker present, QuickSave valid, preference=1308; scene=VN_Main; frame=1; focused=False; background=True"
+        ]
+      }
+    }
+  },
+  "Player": {
+    "product": "QA_4e04356acb2b4ba2a0636439840bbbb9",
+    "syntheticArtifacts": [
+      {
+        "path": "MetaProgress/meta_progress.json",
+        "bytes": 227,
+        "sha256": "99b7d08ab7a8fc16e34f171f4fdd3866bfdb26438188189996658e51acea8ed5"
+      },
+      {
+        "path": "SaveData/quick_00.jpg",
+        "bytes": 5761,
+        "sha256": "4aea44290114caf51f78c25a1942dad33bb52e10c236e5bfe647392678058a25"
+      },
+      {
+        "path": "SaveData/quick_00.json",
+        "bytes": 830,
+        "sha256": "7fa18babb336376fa8e408763def46a9fbd678b152467ba5ed99ff2cfb8e666f"
+      },
+      {
+        "path": "Settings/settings.json",
+        "bytes": 407,
+        "sha256": "c89e1440920998df4bbc204bf96c8143a81d6a6800dbfd828192da4defa46abf"
+      }
+    ],
+    "otherEngineFiles": 13,
+    "preference": {
+      "key": "Software\\ProjectAllTime_M13_08A_QA\\QA_4e04356acb2b4ba2a0636439840bbbb9",
+      "count": 23,
+      "sha256": "bd0ab728d42ddfbd1c385f3cbd1d90cc20599c665272b00e4e03d7c96e7e81de",
+      "marker": {
+        "type": 4,
+        "value": 1308
+      }
+    },
+    "runs": {
+      "write": {
+        "exitCode": 0,
+        "events": [
+          "[M13-08A] preflight: ProjectAllTime_M13_08A_QA/QA_4e04356acb2b4ba2a0636439840bbbb9; engine path and all three roots match; mode=write; build=06f8b99c075f419794089e533927428a",
+          "[M13-08A] capture title 1280x720; scene=VN_Main; frames=1->3; focused=True; background=True",
+          "[M13-08A] capture settings 1280x720; scene=VN_Main; frames=3->5; focused=True; background=True",
+          "[M13-08A] capture title 1600x900; scene=VN_Main; frames=6->8; focused=True; background=True",
+          "[M13-08A] capture settings 1600x900; scene=VN_Main; frames=8->10; focused=True; background=True",
+          "[M13-08A] capture title 1920x1080; scene=VN_Main; frames=11->13; focused=True; background=True",
+          "[M13-08A] capture settings 1920x1080; scene=VN_Main; frames=13->15; focused=True; background=True",
+          "[M13-08A] write: settings=0.375, meta marker present, QuickSave valid, preference=1308; scene=VN_Main; frame=16; focused=True; background=True"
+        ]
+      },
+      "read": {
+        "exitCode": 0,
+        "events": [
+          "[M13-08A] preflight: ProjectAllTime_M13_08A_QA/QA_4e04356acb2b4ba2a0636439840bbbb9; engine path and all three roots match; mode=read; build=06f8b99c075f419794089e533927428a",
+          "[M13-08A] read: settings=0.375, meta marker present, QuickSave valid, preference=1308; scene=VN_Main; frame=1; focused=True; background=True"
+        ]
+      }
+    }
+  },
+  "package": {
+    "verifiedFileCount": 340,
+    "exeX64Sha256": "c8b0d73dc40e4f2cddbf656cfb7257fcb8273da22e44e12a8694cd8e275c6fb2",
+    "unityPlayerX64Sha256": "5e58a1b00f43c2085df78cc4c46ef06af762ef08caec3092a4d68aa00922c24c"
+  },
+  "negativeGuard": "Package manifest identity does not match the QA run.",
+  "owner": {
+    "beforeBaselineSha256": "61212e419ba94900bf8f9c2fb372982190122fd564d07296ee387732246a8586",
+    "afterBaselineSha256": "ede4c31a5db24adfff91341f257b312c4254c2b229cc1fb91d5bd962381f4ab8",
+    "beforeSmokeSha256": "ede4c31a5db24adfff91341f257b312c4254c2b229cc1fb91d5bd962381f4ab8",
+    "afterSmokeSha256": "ede4c31a5db24adfff91341f257b312c4254c2b229cc1fb91d5bd962381f4ab8",
+    "afterValidationSha256": "ede4c31a5db24adfff91341f257b312c4254c2b229cc1fb91d5bd962381f4ab8",
+    "baselineOnlyChanges": [
+      "Unity Test Framework default TestResults.xml",
+      "Unity Editor framework and session registry values"
+    ],
+    "baselineGameAuthoritiesChanged": false,
+    "baselinePlayerPrefsChanged": false
+  }
+}

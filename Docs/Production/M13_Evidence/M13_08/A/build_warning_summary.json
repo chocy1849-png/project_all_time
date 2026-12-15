@@ -1,0 +1,14 @@
+{
+  "report": "[M13-08A] BuildReport Succeeded; errors=0; warnings=486; started=2026-12-15T01:18:02.5779111; ended=2026-12-15T01:20:32.6868683; target=StandaloneWindows64; options=ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development; backend=Mono2x; guid=06f8b99c075f419794089e533927428a; company=ProjectAllTime_M13_08A_QA; product=QA_4e04356acb2b4ba2a0636439840bbbb9; bytes=447714720",
+  "messageRecords": 486,
+  "groups": {
+    "Pipeline: No RuntimePipelineConfig asset found (Project Settings > Pipeline > Runtime). Pipeline will be disabled in Player builds.": 1,
+    "Shader: Hidden/Sentis/Pad": 1,
+    "Shader: Hidden/Sentis/ConvTranspose": 6,
+    "Shader: Hidden/Sentis/ScatterND": 9,
+    "Shader: Hidden/Sentis/GridSample": 3,
+    "Shader: Hidden/Sentis/ScatterElements": 2,
+    "Shader: Hidden/Sentis/SliceSet": 4,
+    "Shader: ConvGeneric": 460
+  }
+}

@@ -1,0 +1,590 @@
+[
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/background.jpg",
+    "bytes": 12871,
+    "sha256": "43C0AD601BF5086101A6F06D76D5315D4E93BB6D279D83F759797CD16DA6F225"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/DESIGN_OVERVIEW.md",
+    "bytes": 2908,
+    "sha256": "45F31AF7AE2CEC17ADBE2CDFD5DC46BA76B13F45369401BF9DC69A125734C947"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/M13_04_Load_900.png",
+    "bytes": 564795,
+    "sha256": "B175280955125BE51DCF6D19D958691DC0A1F2D7339B1F794559ADB0B10A330A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/M13_04_Overwrite_900.png",
+    "bytes": 335338,
+    "sha256": "4CA1F7D089B88BE030D4C18B655BAE8DB4CCDC799C2AD611BCB11DC36DD428CC"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/M13_04_Save_1080.png",
+    "bytes": 765198,
+    "sha256": "84ED90A5B3FC481AD13C8D69519A48EBB2B28A2730856E02870820F3DDBC5B7D"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/M13_04_Save_720.png",
+    "bytes": 413177,
+    "sha256": "043A863340D5D41D9C2C12058BB79FF0F52DC325F8EB159846A99A75759013E9"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/M13_04_Save_900.png",
+    "bytes": 594229,
+    "sha256": "AFA599E712C43F7330958FC892D625ED049AF469E216D50AC2F963EB4274C68B"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/M13_04_SaveLoad_Concept.html",
+    "bytes": 95384,
+    "sha256": "FBA3BF1852FDFF68C53C5B88DF820A25668B24AD7793ACC8FB7D25DF4E449078"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/M13_04_States_900.png",
+    "bytes": 488556,
+    "sha256": "B76FA8B5A433FB4ABD78C7BEE7BB5DF96FEEE1184113E539B015F8655E6BC821"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/thumb_alt.jpg",
+    "bytes": 16181,
+    "sha256": "30397583D9709AAB1286C6BB51844ABC2DDEB686248CB274D612E47ABA19E9E7"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/thumb_kitchen.jpg",
+    "bytes": 9149,
+    "sha256": "42C74DD650473D6CE1EF5FCECD695A6CC66DBCE95B45B37839AC10BF0782C953"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_04_SaveLoad_Concept/thumb_memory.jpg",
+    "bytes": 18474,
+    "sha256": "2C423B75660D97F0751667F47B0A6C9418859CDBBC274E0960A55ED522545A37"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/DESIGN_OVERVIEW.md",
+    "bytes": 6109,
+    "sha256": "89A9AC469ED8BB97DE6B8B939D29816718825482F45A72E742A02E29C6CC2686"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Achievement_Locked_900.png",
+    "bytes": 619500,
+    "sha256": "224F332B7B444F7D12E0460F2451BE6654B7F26B9F8ED99110964CE6DF245A2B"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Achievements_1080.png",
+    "bytes": 794163,
+    "sha256": "7D2EA891B8CA76265CFF095A39C8B29680011D79C770ADCFDDD4C48998B9CE48"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Achievements_720.png",
+    "bytes": 456408,
+    "sha256": "57D81EA011D27B4CE9B6E1627D4906A7A4B2D12938490C6268056FAE704BAC39"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Achievements_900.png",
+    "bytes": 628896,
+    "sha256": "4EEE813742ED520463027978996BE2FF7BA1B0C3531040799CBCE794DF2197E4"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Archive_1080.png",
+    "bytes": 783875,
+    "sha256": "C32965C5154408EF9D2E2CBD6306A88626CAB3557AD6782CB70C88782D830CAD"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Archive_720.png",
+    "bytes": 449896,
+    "sha256": "4D3CB832C93753562047677F2A182AF88648B948107C4507C9CCD0807C6DDCF6"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Archive_900.png",
+    "bytes": 622400,
+    "sha256": "0566BC2DEA59E828221575D3142A593A41182C87D6ECEEB6D2D9CD9CF9E5F33C"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Archive_Locked_900.png",
+    "bytes": 606798,
+    "sha256": "61F06E8568A0456DD7FFCE62E7DD9DC132E2C047D64DE5C121A2F471E8FA5728"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Archive_People_900.png",
+    "bytes": 607053,
+    "sha256": "682B6EE2ADA3702FB457F2347AC458A5B7F9EB8A3AB7ABF53513DC6238385EF9"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Contact_Sheet.jpg",
+    "bytes": 204444,
+    "sha256": "2F57D5B73CC12EB833E60E10E7D38479B1BB05ECC79FDBE473FB40EB3A84ED86"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Gallery_1080.png",
+    "bytes": 1186394,
+    "sha256": "9E9DCD8610C07746938772C49F9C619D8F1E02D9D693CC428589CED7202DD3BB"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Gallery_720.png",
+    "bytes": 633921,
+    "sha256": "1DD622F8E58B544B140B207652667E51340ED03530F918E587250A41144FCA2E"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Gallery_900.png",
+    "bytes": 917648,
+    "sha256": "FF929807818DB38EDCBA1BDFBA92D212113294FDE1178EDA4DBC15230B28EC16"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Gallery_Locked_900.png",
+    "bytes": 131371,
+    "sha256": "E770828D12E675A02312D78F76F18E37D811AF666F71BA8E5F7021798F0D9F2B"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Gallery_Viewer_900.png",
+    "bytes": 638623,
+    "sha256": "D7CF753031A39C887483BDE242E919BE396641A19BA9CD956F9A4967F57F18C0"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Records_Concept.html",
+    "bytes": 33161,
+    "sha256": "9B7DCFD4BAD689559889D209BF45AA5FADA65DD9681032C253A97DE657937F56"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Timeline_1080.png",
+    "bytes": 987725,
+    "sha256": "0D6B253177C5E4F4AA2525602DB13121ACE6D4E5B45E3F271541BDAA49AE5726"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Timeline_720.png",
+    "bytes": 552432,
+    "sha256": "56D11014D11550359D877C300B1C02E9B51AB12DA10666C6B44AB02E5F56CDF9"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Timeline_900.png",
+    "bytes": 776339,
+    "sha256": "BAEB3CA7E91964973781C71CD206774BB709066A45D75DAA35CEBC8FDEA88193"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/M13_05_Timeline_Locked_900.png",
+    "bytes": 692181,
+    "sha256": "27A3BB6FFF8C4E676B2A908452914158CACF75C608850929F364683261AB794C"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/assets/background_kitchen.jpg",
+    "bytes": 108516,
+    "sha256": "AA70D968B8D529AA4DA9AFD1DA34098B7912C2C2BC5512716973A94AB3FB915A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/assets/gallery_sea_study.svg",
+    "bytes": 1479,
+    "sha256": "2C495BB10214C44374191B2964BC3A9C172C52BBA5223B21BFE4D0B81C1BCDF2"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/assets/gallery_shoe_study.svg",
+    "bytes": 1133,
+    "sha256": "11B216E7D023C588AAA0EDB2692F4FD09CC2B079C326D0B344F97AF553D6A3FD"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/assets/gallery_table_preview.jpg",
+    "bytes": 99811,
+    "sha256": "A8DD12BCDAA06C63D968483A282C489A3500B645D908455B1B65B65A4AF42F0A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_05_Records_Concept/assets/production_kitchen_reference.png",
+    "bytes": 2087534,
+    "sha256": "BA2FF4CAA69269CD7AB2FBB5EEEDB424505F3A9369557A31C5DB68A34775B240"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/DESIGN_OVERVIEW.md",
+    "bytes": 7310,
+    "sha256": "3AD825F44B3E8524DA2688A20BE7B826C45C7CEF26AABA1A219388D3982A6B93"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Concept.html",
+    "bytes": 490350,
+    "sha256": "F48792848D7AC3A433FE918EDD00BA6B7F034C0D6A4AFDAA187986A78F171096"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Dark_900.png",
+    "bytes": 635732,
+    "sha256": "18FB22643C83FB5033799AFD8CD0AA3A69C7D671123CCF1FF21C1AA090F1942A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Empty_720.png",
+    "bytes": 386062,
+    "sha256": "68FC1B0AD36AC9C79D9F674A00F0EA502103EE89C192C1633564B0F849F88D1C"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Empty_900.png",
+    "bytes": 567477,
+    "sha256": "CCFD320579F47EB6EE415527E792FF3CD53D4C88571CCBBFF7FB31F891B28340"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Latest_1080.png",
+    "bytes": 825721,
+    "sha256": "155ADB7D1B23C9CEC6800E9858539CF4A5F08B58FBF7C5DD963A5A751C47222A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Latest_720.png",
+    "bytes": 411699,
+    "sha256": "2D3373F1C31F1F08090BF8B3216FBE88D0EE6F2A6694741AA206CA9A77857EE6"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Latest_900.png",
+    "bytes": 598380,
+    "sha256": "6CAEC57A9CC229CE8298ACCE37B8D7A84686AC10C30DDAE18C4E80B937EAB96A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Long_720.png",
+    "bytes": 438953,
+    "sha256": "D8C7F5ED8B2F9D8CA978CDDABB9BDD2516E6E3443FD841D625EAF3FDBF0243C2"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Long_900.png",
+    "bytes": 638396,
+    "sha256": "4057A11B909C787291613FA04F10934DE8640A0DC54CFED6A42E1BE5EF6109B8"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Short_900.png",
+    "bytes": 577912,
+    "sha256": "9D50A6F941374EAC345274A5DC2EF3FB85A8E7DF5562EF3B971C61FB588C270A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Backlog_Top_900.png",
+    "bytes": 591948,
+    "sha256": "7DFD92B61768B2ACC5507C78CFB2E62D7CB363AF1C9BDEB6A33BD70A226769E8"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/M13_06_Contact_Sheet.jpg",
+    "bytes": 191452,
+    "sha256": "7C218BD18422AB6AEE63C881A03C6E649F0404AEFF2B222A1DBC57C5D2255424"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/RENDER_CHECK.json",
+    "bytes": 2856,
+    "sha256": "97E7897EC79DB6A8B087B2509DEB356C6DF498A716C7540DD9584EED92F6AB57"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/assets/background_kitchen.jpg",
+    "bytes": 108516,
+    "sha256": "AA70D968B8D529AA4DA9AFD1DA34098B7912C2C2BC5512716973A94AB3FB915A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_06_Backlog_Concept/assets/background_storage.jpg",
+    "bytes": 247802,
+    "sha256": "74B0389899117EDD18CC94D62EE07E2C7EB21EE31CB80207F4FB5E8C71E679A6"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/Comparison_Sheet.jpg",
+    "bytes": 387885,
+    "sha256": "7739C15E901F0AB5F6C8F791D378DAB26F015449D79BFFB30381687AB013AED5"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/continue_1080.png",
+    "bytes": 1434574,
+    "sha256": "19B836068AB24F2354503C5B9F2D6C28EC31DCAE643C2B4B7E088C350E9D88ED"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/continue_720.png",
+    "bytes": 752734,
+    "sha256": "DB2B5CB4FBBA718CFD5E9782C064E493A63B04D9969DE9CAD952EC5F86857F86"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/continue_900.png",
+    "bytes": 1074143,
+    "sha256": "914B3550F20E3E6A67B514ED1DE8094634E771685CE60A15A667BB291A73AA55"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/dark_900.png",
+    "bytes": 449859,
+    "sha256": "9095695B1D0A1D9E5769BEA870A364BE06CE3F31F769E937538C8A9D797D33B3"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/DESIGN_OVERVIEW.md",
+    "bytes": 4851,
+    "sha256": "AEA554F2EFB782EE6167E07E358D5B5F141085F97A3760E2257C0093492C43D6"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/Direction_B_Consistency.jpg",
+    "bytes": 263765,
+    "sha256": "A8B8CC88C4CE618C39AAF149C5BCC06244389A9E08E885520F0F49DA30A9A8F6"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/gamequit_900.png",
+    "bytes": 278671,
+    "sha256": "6C2AB19BAA12FB506AD2921633FEA70B4E6F51DC7D9A573A8BAB9CE90A1A805E"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/loading_900.png",
+    "bytes": 1062302,
+    "sha256": "BFB9C48C0DC13B24C0C69A79F254CDBC7AD6974BBF89D4C2F988E56567A26318"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/M13_07_Echoes_of_Time_Concept.html",
+    "bytes": 199006,
+    "sha256": "010CC449EDB049832CB2C2AFF0A93FC17383A0DA8158E8B51F3F9A08C886083D"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/PALETTE_CONTRAST.json",
+    "bytes": 152,
+    "sha256": "03D7F89B89FB52F811C8BE35FF0646B1F6AF928413005EABE0B55B682881BB4E"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/pause_1080.png",
+    "bytes": 969130,
+    "sha256": "30DAA54A81757035801EE04AAB3E7F84CA519ADF76843165A2F14264A61B111E"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/pause_720.png",
+    "bytes": 543737,
+    "sha256": "0F48BB215DEFA02C66EAFB9848295360039861774FABD6F34FEF1D38CC15826F"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/pause_900.png",
+    "bytes": 748791,
+    "sha256": "B816D59C907B994381DA63B48849DB8FC79B36AF897CEE8C78D4E61C2C884D29"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/quit_1080.png",
+    "bytes": 418835,
+    "sha256": "EEEAD24C2F9F225B8ECF180098EB1DF79E9D642F16E6944EAD7F312188A32E7C"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/quit_720.png",
+    "bytes": 273323,
+    "sha256": "3370E6235AEEF62E600B856F69C5D45D4FCFE713D560C52FE705D49071823F22"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/quit_900.png",
+    "bytes": 315976,
+    "sha256": "28DB17F0AC51184E90B89172955507249F4F0C8ED67A45758AAA350AEC51C978"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/REFERENCE_REVISION_NOTE.md",
+    "bytes": 752,
+    "sha256": "93957656ED614B7584F8AC9C445BEB9C0F85C88A025298DB207C6331F3536587"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/RENDER_CHECK.json",
+    "bytes": 2807,
+    "sha256": "403E885E485C9FBE65918CE83A0111D31E6D47ACB20027FC779065D8E664271A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/return_1080.png",
+    "bytes": 361629,
+    "sha256": "43D0B29AF872AC0D1CD1335176EA008143EBFB746D79D810A9485F55F1CDC112"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/return_720.png",
+    "bytes": 254425,
+    "sha256": "210F6A81A65D51D4C3EF253717FAC09A9F005E2ACCDEA845DACA75219C1FD59E"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/return_900.png",
+    "bytes": 279857,
+    "sha256": "BDE203A96BC412B02EAAB1B27290CE904194D2E88427B273C21FD2CC34B98BD0"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/title_1080.png",
+    "bytes": 1432104,
+    "sha256": "51F6EC130284DCD5490D90072B638141FCF6C1971CC2A638A11E1A244800D930"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/title_720.png",
+    "bytes": 751517,
+    "sha256": "A8BBC70E77959DD543C069D98CDE96A149E5DA71FCF310E4743E5019AC83940A"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/title_900.png",
+    "bytes": 1085275,
+    "sha256": "9859313D3D0739175CCD4E6991A729B320A95F19C2D058A2BA1B593224C3EEFB"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_07_TitleMenu_Concept_V4/unavailable_900.png",
+    "bytes": 1063796,
+    "sha256": "22782D4FB708B8124BAA527FAB2FAD984DF556DF39A37A7997724BD36DC072AC"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_720_Audio.png",
+    "bytes": 487832,
+    "sha256": "2CD8B8A080FD7D7713FE91AD410483D9A12658DB72DF156C046308A9A9519A33"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_720_Controls.png",
+    "bytes": 501088,
+    "sha256": "F906D947328EEFD45C73CC2577A57BB1A03385A71063F7070A8368551DD11DC3"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_720_Display.png",
+    "bytes": 554543,
+    "sha256": "A1F2C086CA1B4EF3003F47400FBB92FDC5E5BACAEA6549B578CD3BAEA9F6AB82"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_720_Gameplay.png",
+    "bytes": 536911,
+    "sha256": "D697DDFBBC4DE2E15AE5CA32520AD0560A7E521D2CBE045C7B24E265118DF196"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_720_Shortcuts.png",
+    "bytes": 493908,
+    "sha256": "345FDEB680B09E683D0957D3D9B295300A3FC9E144EE1329C16C566CFA4422F7"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_720_Text.png",
+    "bytes": 485069,
+    "sha256": "EDC429B42C3A12F40BFB477F7A7DA760D91D33ADA5050E22A988871550BDBB06"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_Audio.png",
+    "bytes": 742123,
+    "sha256": "3F15B61D3790E138BE888F4B448415292FB833569D9E208EB117DA5A397EF15D"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_Controls.png",
+    "bytes": 725892,
+    "sha256": "B7F5023F346415880BBAF6E8C7C82D882791E341B846E81337916F3992EED122"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_Display.png",
+    "bytes": 817461,
+    "sha256": "6F60DFB423D2B407EA84CFD1513D07294D8309C9E769F3887AABF4B9FBEB3744"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_Gameplay.png",
+    "bytes": 794478,
+    "sha256": "7915362127E54EA147CB9A3555FB8541AB0C71679D67781AB220F7214301ACB4"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_Shortcuts.png",
+    "bytes": 742155,
+    "sha256": "4675B0B873E102A6A5548E9348D021225C6FF1D5E1B3487CD00C32ECA56D981C"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Design_Text.png",
+    "bytes": 721517,
+    "sha256": "2C7C27EA36C2C93F4A2CC5EC306A635FB2E9F10A84CB2B141558FD8CCEFB20BC"
+  },
+  {
+    "location": "original-checkout/Docs/DesignReferences",
+    "path": "M13_Settings_Concept/M13_Settings_Design_Concept_Package/M13_Settings_Redesign_Concept.html",
+    "bytes": 25880,
+    "sha256": "9E25C34C6B15E97F214F6830A017C7127ADBF357F7F0D51A083A8B036B00BAE7"
+  },
+  {
+    "location": "Downloads",
+    "path": "M13_05_Records_Design_Concept_Package.zip",
+    "bytes": 14578213,
+    "sha256": "996E5BBA1DF2405B637C580C9A30E1B461E7B3D67B514E8E8FCC15C9CC5F1F3F"
+  },
+  {
+    "location": "Downloads",
+    "path": "M13_07_Cinematic_Title_Concept.html",
+    "bytes": 364110,
+    "sha256": "435B7A15EDE2039AB43501E24FFF6FFAC2E16C2C6893C5F38B5634E8AA45B2B6"
+  },
+  {
+    "location": "Downloads",
+    "path": "M13_07_Echoes_of_Time_Approved_Reference_V4.zip",
+    "bytes": 14317639,
+    "sha256": "31474C489A75B617E55717971B25D3AB62693A6C1BE946F2929EEF61905134FB"
+  },
+  {
+    "location": "Downloads",
+    "path": "M13_07_Echoes_of_Time_Concept.html",
+    "bytes": 199006,
+    "sha256": "010CC449EDB049832CB2C2AFF0A93FC17383A0DA8158E8B51F3F9A08C886083D"
+  },
+  {
+    "location": "Downloads",
+    "path": "M13_07_Luminous_Chronicle_Concept.html",
+    "bytes": 369984,
+    "sha256": "655F6F2121E6623C195AE27F7D11258D080EA7CA788020CDEF8168626E101BB9"
+  }
+]
