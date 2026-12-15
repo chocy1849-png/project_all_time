@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory)][ValidateSet('Build','EditorWrite','EditorRead','PlayerWrite','PlayerRead','Discover')]
+    [Parameter(Mandatory)][ValidateSet('Build','EditorWrite','EditorRead','PlayerWrite','PlayerRead','Discover','EditMode')]
     [string]$Action,
     [Parameter(Mandatory)][string]$RunDirectory,
     [string]$UnityExe = 'C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Unity.exe',
@@ -68,24 +68,26 @@ if ((Test-OverlappingPath $run $localLow) -or (Test-OverlappingPath $run $projec
     throw 'Place the run in a separate evidence directory outside the project and LocalLow.'
 }
 Assert-NoReparsePoint $run
-if ($Action -eq 'Build' -or $Action -eq 'EditorWrite') {
+if ($Action -in 'Build','EditorWrite','Discover','EditMode') {
     if (Test-Path -LiteralPath $run) { throw "Use a new QA run directory: $run" }
     $product = 'QA_' + [guid]::NewGuid().ToString('N')
     New-Item -Path $run -ItemType Directory | Out-Null
     [IO.File]::WriteAllText((Join-Path $run '.m1308'), $product, $utf8)
-} elseif ($Action -ne 'Discover') {
+} else {
     $product = [IO.File]::ReadAllText((Join-Path $run '.m1308'))
 }
-if ($Action -ne 'Discover' -and $product -cnotmatch '^QA_[0-9a-f]{32}$') { throw 'Invalid QA run marker.' }
-if ($Action -eq 'Discover') { $product = 'discovery'; New-Item -Path $run -ItemType Directory -Force | Out-Null }
+if ($product -cnotmatch '^QA_[0-9a-f]{32}$') { throw 'Invalid QA run marker.' }
 
-$localLow = Join-Path ([Environment]::GetFolderPath('LocalApplicationData') | Split-Path) 'LocalLow'
 $persistent = Join-Path (Join-Path $localLow $company) $product
 Assert-NoReparsePoint $persistent
 $log = Join-Path $run "$Action.log"
 if (Test-Path -LiteralPath $log) { throw "Existing attempt log. Preserve the attempt and create a new run: $log" }
 $playerAction = $Action -in 'PlayerWrite','PlayerRead'
 $editorPlay = $Action -in 'EditorWrite','EditorRead'
+$editorQaIdentity = $editorPlay -or $Action -in 'Discover','EditMode'
+if (!$playerAction -and (Test-Path -LiteralPath (Join-Path $project 'Temp/UnityLockfile'))) {
+    throw 'The project has a Unity lockfile. Close its Editor before running QA.'
+}
 $root = if ($editorPlay) { Join-Path $run 'storage' } else { $persistent }
 Assert-NoReparsePoint $root
 if ($Action -in 'PlayerWrite','EditorWrite') {
@@ -143,7 +145,7 @@ try {
         $settingsBytes = [IO.File]::ReadAllBytes($settingsPath)
         $beforeHash = (Get-FileHash -LiteralPath $settingsPath).Hash
         try {
-            if ($editorPlay) {
+            if ($editorQaIdentity) {
                 $yaml = [IO.File]::ReadAllText($settingsPath)
                 if ($yaml -cnotmatch '(?m)^  companyName: DefaultCompany\r?$' -or $yaml -cnotmatch '(?m)^  productName: My project\r?$') {
                     throw 'Unexpected Editor production identity.'
@@ -151,7 +153,13 @@ try {
                 $yaml = $yaml.Replace('  companyName: DefaultCompany', "  companyName: $company").Replace('  productName: My project', "  productName: $product")
                 [IO.File]::WriteAllText($settingsPath, $yaml, $utf8)
             }
-            Start-CheckedProcess $UnityExe "-batchmode -projectPath `"$project`" -buildTarget Win64 $quit -executeMethod ProjectAllTime.QA.M1308Editor.$method -logFile `"$log`"" $log 0
+            $arguments = if ($Action -eq 'EditMode') {
+                $xml = Join-Path $run 'editmode.xml'
+                "-runTests -testPlatform EditMode -testResults `"$xml`""
+            } else {
+                "$quit -executeMethod ProjectAllTime.QA.M1308Editor.$method"
+            }
+            Start-CheckedProcess $UnityExe "-batchmode -projectPath `"$project`" -buildTarget Win64 $arguments -logFile `"$log`"" $log 0
         } finally {
             if ((Get-FileHash -LiteralPath $settingsPath).Hash -ne $beforeHash) {
                 [IO.File]::WriteAllBytes($settingsPath, $settingsBytes)
