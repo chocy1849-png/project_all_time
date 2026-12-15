@@ -1,0 +1,268 @@
+{
+  "branch": "feat/m13-08-integration-qa",
+  "sourceSha": "f7d62f1343fc16e819cd54d9ef67d6929ebd4bb0",
+  "unityVersion": "6000.3.21f1",
+  "unityRevision": "c02631ffc030",
+  "os": "Windows 11 Pro 10.0.26100 x64",
+  "versions": {
+    "git": "2.53.0.windows.2",
+    "powerShell": "7.6.9",
+    "unityCli": "1.0.0-beta.17"
+  },
+  "resolvedPackages": {
+    "com.unity.2d.animation": "10.1.4",
+    "com.unity.2d.aseprite": "1.2.1",
+    "com.unity.2d.common": "12.0.3",
+    "com.unity.2d.psdimporter": "10.0.0",
+    "com.unity.2d.sprite": "1.0.0",
+    "com.unity.2d.spriteshape": "10.0.7",
+    "com.unity.2d.tilemap": "1.0.0",
+    "com.unity.2d.tilemap.extras": "4.2.1",
+    "com.unity.2d.tooling": "1.0.0",
+    "com.unity.ai.assistant": "2.17.0-pre.1",
+    "com.unity.ai.inference": "2.6.1",
+    "com.unity.burst": "1.8.30",
+    "com.unity.collections": "2.6.8",
+    "com.unity.dt.app-ui": "2.1.1",
+    "com.unity.ext.nunit": "2.0.5",
+    "com.unity.ide.rider": "3.0.34",
+    "com.unity.ide.visualstudio": "2.0.22",
+    "com.unity.inputsystem": "1.20.0",
+    "com.unity.mathematics": "1.3.3",
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.director": "1.0.0",
+    "com.unity.modules.hierarchycore": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.physics2d": "1.0.0",
+    "com.unity.modules.screencapture": "1.0.0",
+    "com.unity.modules.terrain": "1.0.0",
+    "com.unity.modules.tilemap": "1.0.0",
+    "com.unity.modules.ui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.nuget.mono-cecil": "1.11.6",
+    "com.unity.nuget.newtonsoft-json": "3.2.2",
+    "com.unity.pipeline": "0.7.0-exp.1",
+    "com.unity.render-pipelines.core": "17.3.0",
+    "com.unity.render-pipelines.universal": "17.3.0",
+    "com.unity.render-pipelines.universal-config": "17.0.3",
+    "com.unity.searcher": "4.9.4",
+    "com.unity.shadergraph": "17.3.0",
+    "com.unity.test-framework": "1.6.0",
+    "com.unity.test-framework.performance": "3.5.0",
+    "com.unity.timeline": "1.8.7",
+    "com.unity.ugui": "2.0.0",
+    "com.unity.visualscripting": "1.9.5",
+    "dev.yarnspinner.unity": "3.2.7"
+  },
+  "sourceFileSha256": {
+    "Assets/_Project/Scenes/VN_Main.unity": "2e8add240809c0dae78bef9c5a2f11e8ee3318c676fa39b833b76eb17a523108",
+    "Packages/manifest.json": "e9fe731e18f20e90461a4568083c4c68e187d178dbe3828b2f78e84cb14cf819",
+    "Packages/packages-lock.json": "c06cb741bbb6126c2a44076c12609676732834be5487a4451caa0ff9e693dcbb",
+    "ProjectSettings/ProjectSettings.asset": "0445cb149a4dbacdc686eb1e142be9b23d5a0450571481061af886fee5dfaaef",
+    "ProjectSettings/EditorBuildSettings.asset": "c588e4c13adca448fd5be71f4304c99081d5064957d223b2a7797e9cf3d0b81d"
+  },
+  "enabledScenes": [
+    "Assets/_Project/Scenes/VN_Main.unity"
+  ],
+  "productionPlayerSettings": {
+    "company": "DefaultCompany",
+    "product": "My project",
+    "identifier": "com.DefaultCompany.2D-URP",
+    "backend": "Mono2x"
+  },
+  "historical": {
+    "reference": "M13-07 focus correction",
+    "passed": 618,
+    "failed": 0,
+    "skipped": 0,
+    "buildWarnings": 488,
+    "initialExportedDetails": 355,
+    "initialBuildWarnings": 487
+  },
+  "baseline": {
+    "attributes": {
+      "id": "2",
+      "testcasecount": "618",
+      "result": "Passed",
+      "total": "618",
+      "passed": "618",
+      "failed": "0",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-12-15 01:16:08Z",
+      "end-time": "2026-12-15 01:16:31Z",
+      "duration": "23.1372695"
+    },
+    "resultCounts": {
+      "Passed": 618
+    },
+    "cases": 618,
+    "sameFullNamesAsHistorical": true,
+    "added": [],
+    "removed": [],
+    "redactions": 2,
+    "sourceSha": "f7d62f1343fc16e819cd54d9ef67d6929ebd4bb0",
+    "nativeRunnerExit": 0,
+    "editorPid": 32116,
+    "xml": "baseline-editmode.xml"
+  },
+  "postChange": {
+    "attributes": {
+      "id": "2",
+      "testcasecount": "618",
+      "result": "Passed",
+      "total": "618",
+      "passed": "618",
+      "failed": "0",
+      "inconclusive": "0",
+      "skipped": "0",
+      "asserts": "0",
+      "engine-version": "3.5.0.0",
+      "clr-version": "4.0.30319.42000",
+      "start-time": "2026-12-15 01:25:29Z",
+      "end-time": "2026-12-15 01:25:52Z",
+      "duration": "22.8962366"
+    },
+    "resultCounts": {
+      "Passed": 618
+    },
+    "cases": 618,
+    "sameFullNamesAsHistorical": true,
+    "added": [],
+    "removed": [],
+    "redactions": 2,
+    "sourceSha": "90c38eca13adbd23e28ca212fc8bbe7b9d57d249",
+    "nativeRunnerExit": 0,
+    "editorPid": 14632,
+    "xml": "post-editmode.xml"
+  },
+  "caseComparison": {
+    "sameNamesAndNUnitIds": true,
+    "unexpectedSkips": 0,
+    "unexpectedInconclusive": 0
+  },
+  "playModeDiscovery": {
+    "discovered": 0,
+    "editorPid": 38860,
+    "exit": 0,
+    "method": "TestRunnerApi.RetrieveTestList"
+  },
+  "build": {
+    "sourceSha": "c66018cd10db295c1f2b311e876cc6db7bc52c9e",
+    "buildType": "Windows x64 Development QA only",
+    "backend": "Mono2x",
+    "guid": "06f8b99c075f419794089e533927428a",
+    "errors": 0,
+    "warnings": 486,
+    "manifest": "qa_build_manifest.json",
+    "verifiedFiles": 340,
+    "buildReport": "[M13-08A] BuildReport Succeeded; errors=0; warnings=486; started=2026-12-15T01:18:02.5779111; ended=2026-12-15T01:20:32.6868683; target=StandaloneWindows64; options=ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development; backend=Mono2x; guid=06f8b99c075f419794089e533927428a; company=ProjectAllTime_M13_08A_QA; product=QA_4e04356acb2b4ba2a0636439840bbbb9; bytes=447714720",
+    "observedSettingsSha256": "2daf758005e6d3fd5909ffb7567d80fdd867873d0acda73370cdc9820afc4e27",
+    "observedSettingsDiff": "build-player-settings.diff",
+    "observedSettingsDiffLFHash": "5212e988a8ec7629d112c52f5590a3f93d9b607c81c4e4a48ad9d62883265b21",
+    "packageLocalRelative": "evidence-local/windows-qa/M13_08A_QA_Baseline"
+  },
+  "captures": [
+    {
+      "file": "title_1280.png",
+      "state": "title",
+      "width": 1280,
+      "height": 720,
+      "frames": [
+        1,
+        3
+      ],
+      "colorCount": 9356,
+      "sha256": "09e2ace523ab21a0cdbc322d4f74df312f59ed831de3ddc8f0271a78f076a2a5",
+      "runtime": "[M13-08A] capture title 1280x720; scene=VN_Main; frames=1->3; focused=True; background=True"
+    },
+    {
+      "file": "settings_1280.png",
+      "state": "settings",
+      "width": 1280,
+      "height": 720,
+      "frames": [
+        3,
+        5
+      ],
+      "colorCount": 716,
+      "sha256": "7ade62f1e72defeaaa145e52d43032dd1f9bdde9b6f47e68c727ed80774e0e49",
+      "runtime": "[M13-08A] capture settings 1280x720; scene=VN_Main; frames=3->5; focused=True; background=True"
+    },
+    {
+      "file": "title_1600.png",
+      "state": "title",
+      "width": 1600,
+      "height": 900,
+      "frames": [
+        6,
+        8
+      ],
+      "colorCount": 9300,
+      "sha256": "bc365a0d3cea3968ff25543976c1558bfcaf9975bfeae87eeb94bd80aee6178b",
+      "runtime": "[M13-08A] capture title 1600x900; scene=VN_Main; frames=6->8; focused=True; background=True"
+    },
+    {
+      "file": "settings_1600.png",
+      "state": "settings",
+      "width": 1600,
+      "height": 900,
+      "frames": [
+        8,
+        10
+      ],
+      "colorCount": 702,
+      "sha256": "524122d14944255bf45421e39de9b230a1279c71024e2b237b83776d45747613",
+      "runtime": "[M13-08A] capture settings 1600x900; scene=VN_Main; frames=8->10; focused=True; background=True"
+    },
+    {
+      "file": "title_1920.png",
+      "state": "title",
+      "width": 1920,
+      "height": 1080,
+      "frames": [
+        11,
+        13
+      ],
+      "colorCount": 9241,
+      "sha256": "9cf48a6b6907c8c027ef49e9b24a0d9308875174e66461225b19685e9bcf602b",
+      "runtime": "[M13-08A] capture title 1920x1080; scene=VN_Main; frames=11->13; focused=True; background=True"
+    },
+    {
+      "file": "settings_1920.png",
+      "state": "settings",
+      "width": 1920,
+      "height": 1080,
+      "frames": [
+        13,
+        15
+      ],
+      "colorCount": 686,
+      "sha256": "e7bd83c66ebadc72bef7b25eacac5a7e87121a7ffb689ed477bd62a8ba363813",
+      "runtime": "[M13-08A] capture settings 1920x1080; scene=VN_Main; frames=13->15; focused=True; background=True"
+    }
+  ],
+  "isolation": {
+    "path": "isolation.json",
+    "editor": "PASS",
+    "windowsPlayer": "PASS",
+    "productionUnchangedAcrossGuardedValidation": true
+  },
+  "gates": {
+    "A1": "PASS",
+    "A2": "PASS",
+    "A3": "PASS",
+    "A4": "PASS",
+    "A5": "PASS"
+  }
+}
