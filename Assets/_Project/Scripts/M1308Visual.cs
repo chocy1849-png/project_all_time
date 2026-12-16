@@ -27,8 +27,6 @@ namespace ProjectAllTime.QA
             var audit = new Audit(output);
             foreach (var width in new[] { 1280, 1600, 1920 })
             {
-                Screen.SetResolution(width, width * 9 / 16, FullScreenMode.Windowed);
-                yield return WaitFor(() => Screen.width == width && Screen.height == width * 9 / 16, "render dimensions");
                 if (width != 1280) yield return SceneManager.LoadSceneAsync(ScenePath);
                 yield return CaptureRoutes(audit, width);
             }
@@ -47,7 +45,8 @@ namespace ProjectAllTime.QA
             var session = Find<VNDialogueSessionState>();
             yield return WaitFor(() => newGame.interactable && settings.IsInitialized, "Title and Settings ready");
 
-            yield return audit.Capture(continueGame.interactable ? "title-continue" : "title", width);
+            yield return SetResolution(width);
+            yield return audit.Capture("title", width, () => !continueGame.interactable);
             var settingsButton = Field<Button>(flow, "settingsButton");
             ExecuteEvents.Execute(settingsButton.gameObject, new PointerEventData(EventSystem.current), ExecuteEvents.pointerEnterHandler);
             yield return audit.Capture("title-hover", width);
@@ -123,7 +122,66 @@ namespace ProjectAllTime.QA
             save.SetCategory(VNSaveLoadCategory.Quick);
             yield return audit.Capture("save-quick", width);
             save.Close();
+
+            var convenience = Find<VNConvenienceController>();
+            if (convenience.TryHideUi())
+            {
+                yield return audit.Capture("gameplay-hidden", width);
+                convenience.ToggleUiVisibility();
+            }
+            Call(flow, "HandleCancel");
+            yield return audit.Capture("gameplay-menu", width, () => Field<Button>(flow, "resumeButton").gameObject.activeInHierarchy);
+            Field<Button>(flow, "titleButton").onClick.Invoke();
+            yield return audit.Capture("gameplay-return", width, () => Field<Button>(flow, "cancelButton").gameObject.activeInHierarchy);
+            Field<Button>(flow, "cancelButton").onClick.Invoke();
+            Field<Button>(flow, "resumeButton").onClick.Invoke();
+
+            var backlog = Find<VNBacklogModal>();
+            session.Backlog.ClearSession();
+            Check(modals.TryOpenBacklog(), "Open empty Backlog");
+            yield return audit.Capture("backlog-empty", width, () => backlog.IsOpen);
+            Check(modals.CloseActiveModal(), "Close empty Backlog");
+            for (var index = 1; index <= 400; index++)
+            {
+                var text = index % 3 == 0
+                    ? $"QA {index:000} — 오래된 기록을 다시 읽는 긴 문장입니다. Ctrl / Right Control · 1920 × 1080\n두 번째 줄의 문장과 날짜 2026-12-16."
+                    : $"QA {index:000} — 우리가 만났던 모든 시대.";
+                session.Backlog.Append(new VNBacklogEntry($"qa:{index}", index % 2 == 0 ? "지우" : "", text));
+            }
+            Check(modals.TryOpenBacklog(), "Open 400-entry Backlog");
+            Field<Button>(backlog, "firstButton").onClick.Invoke();
+            yield return audit.Capture("backlog-first", width);
+            Field<ScrollRect>(backlog, "scrollRect").verticalNormalizedPosition = .5f;
+            yield return audit.Capture("backlog-middle", width);
+            Field<Button>(backlog, "latestButton").onClick.Invoke();
+            yield return audit.Capture("backlog-last", width);
+            Check(modals.CloseActiveModal() && modals.TryOpenBacklog(), "Reopen Backlog");
+            yield return audit.Capture("backlog-reopen", width);
+            Check(modals.CloseActiveModal(), "Close Backlog fixture");
+
+            yield return SceneManager.LoadSceneAsync(ScenePath);
+            flow = Find<VNTitleFlowController>();
+            save = Find<VNSaveLoadController>();
+            yield return WaitFor(() => Field<Button>(flow, "continueGame").interactable, "Title Continue after QuickSave");
+            yield return SetResolution(width);
+            yield return audit.Capture("title-continue", width);
+            Field<Button>(flow, "loadGame").onClick.Invoke();
+            save.SetCategory(VNSaveLoadCategory.Quick);
+            yield return audit.Capture("load-quick-populated", width, () => save.IsModalOpen);
+            save.Close();
+            var quick = new VNSaveSlotKey(VNSaveSlotType.Quick, 0);
+            Check(save.Repository.Delete(quick).Succeeded, "Clear synthetic QuickSave between resolutions");
         }
+
+        private static IEnumerator SetResolution(int width)
+        {
+            Screen.SetResolution(width, width * 9 / 16, FullScreenMode.Windowed);
+            yield return null;
+            yield return WaitFor(() => Screen.width == width && Screen.height == width * 9 / 16, "render dimensions");
+        }
+
+        private static object Call(object owner, string name) =>
+            owner.GetType().GetMethod(name, BindingFlags.Instance | BindingFlags.NonPublic).Invoke(owner, null);
 
         private static T Find<T>() where T : Object => Object.FindFirstObjectByType<T>(FindObjectsInactive.Include);
         private static T Field<T>(object owner, string name) =>
@@ -189,7 +247,7 @@ namespace ProjectAllTime.QA
                     stableGeometry = previous.Select(e => (e.path, e.bounds)).SequenceEqual(current.Select(e => (e.path, e.bounds)))
                 };
                 Check(frame.scene == ScenePath && frame.width == width && frame.height == width * 9 / 16 &&
-                    frame.after > first && (expected == null || expected()), "Wrong render or state for " + id);
+                    frame.after > first && (expected == null || expected()), $"Wrong render or state for {id}: {frame.width}x{frame.height}, {frame.scene}, frames {first}->{frame.after}");
                 var prefix = Path.Combine(output, $"{id}_{width}");
                 var screenshot = ScreenCapture.CaptureScreenshotAsTexture();
                 try
