@@ -110,7 +110,8 @@ namespace ProjectAllTime.QA
                 if (current is IEnumerator nested) stack.Push(nested);
                 else yield return current;
             }
-            Application.runInBackground = oldBackground;
+            yield return null;
+            if (mode != "visual") Application.runInBackground = oldBackground;
             File.WriteAllText(Path.Combine(output, mode + ".pass"), "M13-08A");
             Finish(0);
         }

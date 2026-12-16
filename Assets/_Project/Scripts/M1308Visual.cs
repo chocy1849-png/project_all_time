@@ -108,15 +108,24 @@ namespace ProjectAllTime.QA
                         }
                     }
                 }
-                var control = settings.GetComponentsInChildren<Slider>().FirstOrDefault(s => s.IsInteractable());
-                if (control != null && (category == VNSettingsCategory.Text || category == VNSettingsCategory.Audio))
+                var sliders = settings.GetComponentsInChildren<Slider>().Where(s => s.IsInteractable()).ToArray();
+                if (sliders.Length != 0 && (category == VNSettingsCategory.Text || category == VNSettingsCategory.Audio))
                 {
-                    var original = control.value;
-                    control.value = control.minValue;
+                    var original = sliders.Select(slider => slider.value).ToArray();
+                    foreach (var slider in sliders) slider.value = (slider.minValue + slider.maxValue) / 2f;
+                    yield return audit.Capture(key + "-mid", width);
+                    foreach (var slider in sliders) slider.value = slider.minValue;
                     yield return audit.Capture(key + "-min", width);
-                    control.value = control.maxValue;
+                    foreach (var slider in sliders) slider.value = slider.maxValue;
                     yield return audit.Capture(key + "-max", width);
-                    control.value = original;
+                    for (var i = 0; i < sliders.Length; i++) sliders[i].value = original[i];
+                }
+                if (category == VNSettingsCategory.Gameplay)
+                {
+                    var switches = settings.GetComponentsInChildren<Toggle>().Where(t => t.IsInteractable()).ToArray();
+                    foreach (var toggle in switches) toggle.isOn = !toggle.isOn;
+                    yield return audit.Capture("settings-gameplay-reversed", width);
+                    foreach (var toggle in switches) toggle.isOn = !toggle.isOn;
                 }
                 if (category == VNSettingsCategory.Display)
                 {
@@ -263,6 +272,9 @@ namespace ProjectAllTime.QA
             save.CancelManualOverwrite();
             var corrupt = new VNSaveSlotKey(VNSaveSlotType.Manual, 1);
             var longTitle = new VNSaveSlotKey(VNSaveSlotType.Manual, 2);
+            var unsupported = new VNSaveSlotKey(VNSaveSlotType.Manual, 3);
+            Check(save.Repository.TryGetSlotPath(unsupported, out var unsupportedPath), "Synthetic future slot path");
+            File.WriteAllText(unsupportedPath, "{\"schemaVersion\":999}");
             Check(save.Repository.TryGetSlotPath(corrupt, out var corruptPath), "Synthetic malformed slot path");
             File.WriteAllText(corruptPath, "{ QA malformed JSON");
             var fixture = save.Repository.Read(manual).SaveData;
@@ -277,6 +289,12 @@ namespace ProjectAllTime.QA
                 .Select(item => Field<Button>(item, "rootButton")).FirstOrDefault(button => button.IsInteractable());
             if (focusSlot != null) focusSlot.Select();
             yield return audit.Capture("save-invalid", width, () => save.IsModalOpen && save.CurrentMode == VNSaveLoadMode.Load);
+            var actualSlots = Find<VNSaveLoadModal>().GetComponentsInChildren<VNSaveSlotItem>()
+                .Where(item => item.gameObject.activeInHierarchy).ToArray();
+            var longCard = Field<Button>(actualSlots[2], "rootButton");
+            longCard.Select();
+            longCard.onClick.Invoke();
+            yield return audit.Capture("save-long-selected", width);
             save.Close();
             save.OpenSave();
             save.SetCategory(VNSaveLoadCategory.Auto);
@@ -302,6 +320,7 @@ namespace ProjectAllTime.QA
             var resume = Field<Button>(flow, "resumeButton");
             var pointer = new PointerEventData(EventSystem.current) { button = PointerEventData.InputButton.Left };
             ExecuteEvents.Execute(resume.gameObject, pointer, ExecuteEvents.pointerEnterHandler);
+            yield return audit.Capture("gameplay-menu-hover", width);
             ExecuteEvents.Execute(resume.gameObject, pointer, ExecuteEvents.pointerDownHandler);
             yield return audit.Capture("common-pressed", width);
             ExecuteEvents.Execute(resume.gameObject, pointer, ExecuteEvents.pointerUpHandler);
@@ -350,7 +369,29 @@ namespace ProjectAllTime.QA
             var quick = new VNSaveSlotKey(VNSaveSlotType.Quick, 0);
             Check(save.Repository.Delete(quick).Succeeded, "Clear synthetic QuickSave between resolutions");
             Check(save.Repository.Delete(manual).Succeeded && save.Repository.Delete(corrupt).Succeeded &&
-                save.Repository.Delete(longTitle).Succeeded, "Clear synthetic manual saves between resolutions");
+                save.Repository.Delete(longTitle).Succeeded && save.Repository.Delete(unsupported).Succeeded,
+                "Clear synthetic manual saves between resolutions");
+            yield return CaptureReadOnly(audit, width);
+        }
+
+        private static IEnumerator CaptureReadOnly(Audit audit, int width)
+        {
+            var settingsPath = new VNSettingsRepository().CanonicalFilePath;
+            var original = File.ReadAllBytes(settingsPath);
+            try
+            {
+                File.WriteAllText(settingsPath, "{\"schemaVersion\":999,\"futureField\":\"qa fixture\"}");
+                yield return SceneManager.LoadSceneAsync(ScenePath);
+                var flow = Find<VNTitleFlowController>();
+                var button = Field<Button>(flow, "settingsButton");
+                yield return WaitFor(() => button.interactable, "read-only Settings ready");
+                yield return SetResolution(width);
+                button.onClick.Invoke();
+                Find<VNSettingsPanel>().ShowCategory(VNSettingsCategory.Controls);
+                var settings = Find<VNSettingsRuntimeBootstrap>().SettingsService;
+                yield return audit.Capture("settings-readonly", width, () => !settings.CanWrite && Find<VNSettingsModal>().IsOpen);
+            }
+            finally { File.WriteAllBytes(settingsPath, original); }
         }
 
         private static IEnumerator AdvanceTo(VNLineAdvancerInputBridge advancer, VNDialogueSessionState session, string lineId)
@@ -440,7 +481,7 @@ namespace ProjectAllTime.QA
                 Debug.Log("[M13-08B] begin " + id + " " + width);
                 if (expected != null) yield return WaitFor(expected, id);
                 var first = Time.frameCount;
-                yield return null;
+                yield return new WaitForSecondsRealtime(.14f);
                 Canvas.ForceUpdateCanvases();
                 yield return new WaitForEndOfFrame();
                 var previous = ReadElements();

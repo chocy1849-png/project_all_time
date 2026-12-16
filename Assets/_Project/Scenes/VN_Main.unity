@@ -22605,8 +22605,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 6, y: 6}
+  m_AnchoredPosition: {x: 20.4, y: 0}
+  m_SizeDelta: {x: -45.6, y: -4.8}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &555237883
 MonoBehaviour:
@@ -72825,6 +72825,7 @@ GameObject:
   - component: {fileID: 1688723956}
   - component: {fileID: 1688723955}
   - component: {fileID: 1688723954}
+  - component: {fileID: 98417250257413305}
   m_Layer: 0
   m_Name: TimelineEntryItemTemplate
   m_TagString: Untagged
@@ -72849,9 +72850,9 @@ RectTransform:
   - {fileID: 1571532711}
   - {fileID: 364216335}
   - {fileID: 456329617}
-  - {fileID: 555237882}
   - {fileID: 576169854}
   - {fileID: 555029812}
+  - {fileID: 555237882}
   m_Father: {fileID: 583607744}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -91083,3 +91084,15 @@ SceneRoots:
   - {fileID: 1715486991}
   - {fileID: 1615106017}
   - {fileID: 1444090795}
+--- !u!114 &98417250257413305
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1688723949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2502a1e064bf47a4ac3393b08cb2ea05, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectAllTime.VN.Records.UI.RecordsRailFocus

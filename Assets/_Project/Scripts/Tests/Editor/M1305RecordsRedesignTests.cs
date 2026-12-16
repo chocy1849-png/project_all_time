@@ -188,6 +188,7 @@ namespace ProjectAllTime.Tests.Editor
         }
 
         [TestCase("TimelineRoot/Templates/TimelineChapterItemTemplate")]
+        [TestCase("TimelineRoot/Templates/TimelineEntryItemTemplate")]
         [TestCase("ArchiveRoot/Templates/ArchiveCategoryItemTemplate")]
         [TestCase("ArchiveRoot/Templates/ArchiveEntryItemTemplate")]
         public void ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(string path)

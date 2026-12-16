@@ -386,6 +386,7 @@ public static class M1305RecordsSceneBuilder
         gutterSize.minWidth = gutterSize.preferredWidth = Units(34);
         Stretch((RectTransform)entryTemplate.Find("M13_SelectedSurface"), Vector2.zero, Vector2.one,
             new Vector2(Units(34), 0), Vector2.zero);
+        ConfigureRailFocus(entryTemplate, leftInset: 36);
         var node = gutter.Find("Marker").GetComponent<TMP_Text>();
         Role(node, 15, "SemiBold", Gold);
         node.alignment = TextAlignmentOptions.Center;
@@ -821,10 +822,10 @@ public static class M1305RecordsSceneBuilder
         Insets(selection.transform, 0, 0, 0, 0);
     }
 
-    private static void ConfigureRailFocus(Transform row)
+    private static void ConfigureRailFocus(Transform row, float leftInset = 2)
     {
         var focus = row.Find("M13_Focus");
-        Insets(focus, 2, 2, 2, 2);
+        Insets(focus, leftInset, 2, 2, 2);
         focus.SetAsLastSibling();
         if (row.GetComponent<RecordsRailFocus>() == null)
             row.gameObject.AddComponent<RecordsRailFocus>();
