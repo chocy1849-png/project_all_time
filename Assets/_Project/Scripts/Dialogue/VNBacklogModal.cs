@@ -149,6 +149,12 @@ namespace ProjectAllTime.VN.Dialogue
 
         private void UpdateCountDisplay(int count)
         {
+            if (emptyState != null) emptyState.SetActive(count == 0);
+            if (emptyStateText != null)
+            {
+                emptyStateText.gameObject.SetActive(count == 0);
+            }
+
             if (countText == null) return;
             countText.text = $"{count}개";
             if (countCaption == null) return;
@@ -161,11 +167,6 @@ namespace ProjectAllTime.VN.Dialogue
             position.x = countRect.anchoredPosition.x + countRect.rect.xMax -
                 Mathf.Ceil(countText.GetPreferredValues(countText.text).x) - gap - captionRect.rect.xMax;
             captionRect.anchoredPosition = position;
-            if (emptyState != null) emptyState.SetActive(count == 0);
-            if (emptyStateText != null)
-            {
-                emptyStateText.gameObject.SetActive(count == 0);
-            }
         }
 
         private void EnsurePool(int required)
