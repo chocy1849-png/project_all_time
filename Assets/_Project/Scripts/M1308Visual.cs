@@ -286,9 +286,11 @@ namespace ProjectAllTime.QA
             save.Close();
 
             var convenience = Find<VNConvenienceController>();
-            var presentation = Find<VNPresentationController>();
+            var presentation = Object.FindObjectsByType<VNPresentationController>(FindObjectsSortMode.None)
+                .Single(p => p.BackgroundImage != null && p.BackgroundImage.gameObject.activeInHierarchy);
             yield return AdvanceTo(advancer, session, "line:prologue_s001_003");
-            Check(presentation.CurrentBackgroundId == "bg_family_kitchen_morning", "Expected real opening kitchen background");
+            Check(presentation.CurrentBackgroundId == "bg_family_kitchen_morning",
+                $"Expected live kitchen, found {presentation.CurrentBackgroundId ?? "<none>"} on {presentation.name}");
             yield return audit.Capture("gameplay-bright", width);
             if (convenience.TryHideUi())
             {
