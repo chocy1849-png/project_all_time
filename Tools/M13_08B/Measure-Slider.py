@@ -24,6 +24,8 @@ def measurement(role, foreground, background, criterion):
 
 def scan(run):
     for png in sorted(run.glob("settings-audio-min_*.png")):
+        if png.name.endswith(".background.png"):
+            continue
         frame = json.loads(png.with_suffix(".json").read_text(encoding="utf-8"))
         with Image.open(png) as source:
             image = source.convert("RGB")
@@ -44,7 +46,7 @@ def scan(run):
         handle_x = round(handle["x"] + handle["width"] / 2)
         handle_y = round(image.height - handle["y"] - handle["height"] / 2)
         roi = [handle_x - 2, handle_y - 12, handle_x + 3, handle_y - 5]
-        color, count = Counter(image.crop(roi).getdata()).most_common(1)[0]
+        color, count = Counter(image.crop(roi).get_flattened_data()).most_common(1)[0]
         thumb = dict(rgb=color, roi=roi, matches=count, samples=35)
         yield dict(file=png.name, width=image.width, method="sRGB screenshot. Track ROI is 40% of rail width. Compare modal group surface, interior rail and brightest continuous rail-boundary row. Thumb uses a solid interior ROI.",
                    measures=[measurement("track boundary on group surface", stripe, background, 3),

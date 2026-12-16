@@ -1,0 +1,2585 @@
+[
+  {
+    "id": "backlog-empty",
+    "width": 1280,
+    "stable": true,
+    "graphics": 87,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-empty",
+    "width": 1600,
+    "stable": true,
+    "graphics": 87,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-empty",
+    "width": 1920,
+    "stable": true,
+    "graphics": 87,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-first",
+    "width": 1280,
+    "stable": true,
+    "graphics": 108,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 273.5999755859375,
+          "y": 108.26795959472656,
+          "width": 839.2000732421875,
+          "height": 52.66667175292969
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 108.7999267578125,
+          "y": 121.60000610351562,
+          "width": 1028.800048828125,
+          "height": 396.8000183105469
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-first",
+    "width": 1600,
+    "stable": true,
+    "graphics": 108,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 341.9999694824219,
+          "y": 135.33334350585938,
+          "width": 1049.0,
+          "height": 65.83332824707031
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 136.0,
+          "y": 152.0,
+          "width": 1286.0,
+          "height": 496.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-first",
+    "width": 1920,
+    "stable": true,
+    "graphics": 108,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 410.39996337890625,
+          "y": 162.40194702148438,
+          "width": 1258.800048828125,
+          "height": 79.0
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 163.199951171875,
+          "y": 182.39996337890625,
+          "width": 1543.2000732421875,
+          "height": 595.2000122070312
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-last",
+    "width": 1280,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-last",
+    "width": 1600,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-last",
+    "width": 1920,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-middle",
+    "width": 1280,
+    "stable": true,
+    "graphics": 112,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 273.5999755859375,
+          "y": 491.9833679199219,
+          "width": 839.2000732421875,
+          "height": 52.666656494140625
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 108.7999267578125,
+          "y": 121.60000610351562,
+          "width": 1028.800048828125,
+          "height": 396.8000183105469
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-middle",
+    "width": 1600,
+    "stable": true,
+    "graphics": 112,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 341.9999694824219,
+          "y": 614.9791870117188,
+          "width": 1049.0,
+          "height": 65.83331298828125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 136.0,
+          "y": 152.0,
+          "width": 1286.0,
+          "height": 496.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-middle",
+    "width": 1920,
+    "stable": true,
+    "graphics": 112,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 410.39996337890625,
+          "y": 737.9769287109375,
+          "width": 1258.800048828125,
+          "height": 79.0
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 163.199951171875,
+          "y": 182.39996337890625,
+          "width": 1543.2000732421875,
+          "height": 595.2000122070312
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-reopen",
+    "width": 1280,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-reopen",
+    "width": 1600,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-reopen",
+    "width": 1920,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-scrollbar-hover",
+    "width": 1280,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-scrollbar-hover",
+    "width": 1600,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-scrollbar-hover",
+    "width": 1920,
+    "stable": true,
+    "graphics": 111,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-short",
+    "width": 1280,
+    "stable": true,
+    "graphics": 85,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-short",
+    "width": 1600,
+    "stable": true,
+    "graphics": 85,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "backlog-short",
+    "width": 1920,
+    "stable": true,
+    "graphics": 85,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "common-pressed",
+    "width": 1280,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "common-pressed",
+    "width": 1600,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "common-pressed",
+    "width": 1920,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-bright",
+    "width": 1280,
+    "stable": true,
+    "graphics": 27,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-bright",
+    "width": 1600,
+    "stable": true,
+    "graphics": 27,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-bright",
+    "width": 1920,
+    "stable": true,
+    "graphics": 27,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-hidden",
+    "width": 1280,
+    "stable": true,
+    "graphics": 1,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-hidden",
+    "width": 1600,
+    "stable": true,
+    "graphics": 1,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-hidden",
+    "width": 1920,
+    "stable": true,
+    "graphics": 1,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu-dark",
+    "width": 1280,
+    "stable": true,
+    "graphics": 43,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu-dark",
+    "width": 1600,
+    "stable": true,
+    "graphics": 43,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu-dark",
+    "width": 1920,
+    "stable": true,
+    "graphics": 43,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu-hover",
+    "width": 1280,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu-hover",
+    "width": 1600,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu-hover",
+    "width": 1920,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu",
+    "width": 1280,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu",
+    "width": 1600,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-menu",
+    "width": 1920,
+    "stable": true,
+    "graphics": 44,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-narration",
+    "width": 1280,
+    "stable": true,
+    "graphics": 24,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-narration",
+    "width": 1600,
+    "stable": true,
+    "graphics": 24,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-narration",
+    "width": 1920,
+    "stable": true,
+    "graphics": 24,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-return",
+    "width": 1280,
+    "stable": true,
+    "graphics": 54,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-return",
+    "width": 1600,
+    "stable": true,
+    "graphics": 54,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay-return",
+    "width": 1920,
+    "stable": true,
+    "graphics": 54,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay",
+    "width": 1280,
+    "stable": true,
+    "graphics": 26,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay",
+    "width": 1600,
+    "stable": true,
+    "graphics": 26,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "gameplay",
+    "width": 1920,
+    "stable": true,
+    "graphics": 26,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-auto",
+    "width": 1280,
+    "stable": true,
+    "graphics": 57,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-auto",
+    "width": 1600,
+    "stable": true,
+    "graphics": 57,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-auto",
+    "width": 1920,
+    "stable": true,
+    "graphics": 57,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-manual-first",
+    "width": 1280,
+    "stable": true,
+    "graphics": 62,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-manual-first",
+    "width": 1600,
+    "stable": true,
+    "graphics": 62,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-manual-first",
+    "width": 1920,
+    "stable": true,
+    "graphics": 62,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-manual-last",
+    "width": 1280,
+    "stable": true,
+    "graphics": 62,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-manual-last",
+    "width": 1600,
+    "stable": true,
+    "graphics": 62,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-manual-last",
+    "width": 1920,
+    "stable": true,
+    "graphics": 62,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-quick-populated",
+    "width": 1280,
+    "stable": true,
+    "graphics": 40,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-quick-populated",
+    "width": 1600,
+    "stable": true,
+    "graphics": 40,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-quick-populated",
+    "width": 1920,
+    "stable": true,
+    "graphics": 40,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-quick",
+    "width": 1280,
+    "stable": true,
+    "graphics": 37,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-quick",
+    "width": 1600,
+    "stable": true,
+    "graphics": 37,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "load-quick",
+    "width": 1920,
+    "stable": true,
+    "graphics": 37,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements-earned",
+    "width": 1280,
+    "stable": true,
+    "graphics": 74,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements-earned",
+    "width": 1600,
+    "stable": true,
+    "graphics": 74,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements-earned",
+    "width": 1920,
+    "stable": true,
+    "graphics": 74,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements-hidden-focus",
+    "width": 1280,
+    "stable": true,
+    "graphics": 73,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements-hidden-focus",
+    "width": 1600,
+    "stable": true,
+    "graphics": 73,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements-hidden-focus",
+    "width": 1920,
+    "stable": true,
+    "graphics": 73,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements",
+    "width": 1280,
+    "stable": true,
+    "graphics": 75,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements",
+    "width": 1600,
+    "stable": true,
+    "graphics": 75,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-achievements",
+    "width": 1920,
+    "stable": true,
+    "graphics": 75,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-category-focus",
+    "width": 1280,
+    "stable": true,
+    "graphics": 67,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-category-focus",
+    "width": 1600,
+    "stable": true,
+    "graphics": 67,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-category-focus",
+    "width": 1920,
+    "stable": true,
+    "graphics": 67,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-detail",
+    "width": 1280,
+    "stable": true,
+    "graphics": 67,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-detail",
+    "width": 1600,
+    "stable": true,
+    "graphics": 67,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-detail",
+    "width": 1920,
+    "stable": true,
+    "graphics": 67,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-long-end",
+    "width": 1280,
+    "stable": true,
+    "graphics": 69,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 607.2001342773438,
+          "y": 100.00004577636719,
+          "width": 559.9999389648438,
+          "height": 983.6533813476562
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 607.2001342773438,
+          "y": 99.9999771118164,
+          "width": 559.9999389648438,
+          "height": 334.4000244140625
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long-end",
+    "width": 1600,
+    "stable": true,
+    "graphics": 69,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 759.0000610351562,
+          "y": 124.99995422363281,
+          "width": 699.9999389648438,
+          "height": 1229.5665283203125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 759.0000610351562,
+          "y": 125.0,
+          "width": 699.9999389648438,
+          "height": 418.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long-end",
+    "width": 1920,
+    "stable": true,
+    "graphics": 69,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 910.8001098632812,
+          "y": 149.99993896484375,
+          "width": 839.9999389648438,
+          "height": 1475.47998046875
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 910.8001098632812,
+          "y": 149.99998474121094,
+          "width": 839.9999389648438,
+          "height": 501.5999755859375
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long",
+    "width": 1280,
+    "stable": true,
+    "graphics": 69,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 607.2001342773438,
+          "y": -667.2667236328125,
+          "width": 559.9999389648438,
+          "height": 983.6533203125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 607.2001342773438,
+          "y": 99.9999771118164,
+          "width": 559.9999389648438,
+          "height": 334.4000244140625
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long",
+    "width": 1600,
+    "stable": true,
+    "graphics": 69,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 759.0000610351562,
+          "y": -834.0833129882812,
+          "width": 699.9999389648438,
+          "height": 1229.566650390625
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 759.0000610351562,
+          "y": 125.0,
+          "width": 699.9999389648438,
+          "height": 418.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long",
+    "width": 1920,
+    "stable": true,
+    "graphics": 69,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "type": "TextMeshProUGUI",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 910.8001098632812,
+          "y": -1000.9000244140625,
+          "width": 839.9999389648438,
+          "height": 1475.47998046875
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 910.8001098632812,
+          "y": 149.99998474121094,
+          "width": 839.9999389648438,
+          "height": 501.5999755859375
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-switch",
+    "width": 1280,
+    "stable": true,
+    "graphics": 66,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-switch",
+    "width": 1600,
+    "stable": true,
+    "graphics": 66,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive-switch",
+    "width": 1920,
+    "stable": true,
+    "graphics": 66,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive",
+    "width": 1280,
+    "stable": true,
+    "graphics": 53,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive",
+    "width": 1600,
+    "stable": true,
+    "graphics": 53,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-archive",
+    "width": 1920,
+    "stable": true,
+    "graphics": 53,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-gallery-locked",
+    "width": 1280,
+    "stable": true,
+    "graphics": 72,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-gallery-locked",
+    "width": 1600,
+    "stable": true,
+    "graphics": 72,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-gallery-locked",
+    "width": 1920,
+    "stable": true,
+    "graphics": 72,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-gallery-unlocked",
+    "width": 1280,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/GalleryRoot/ContentState/GalleryScroll/Viewport/Content/GalleryItemTemplate(Clone)/UnlockedRoot/Thumbnail",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 95.19998931884766,
+          "y": 265.3482971191406,
+          "width": 345.60003662109375,
+          "height": 194.50335693359375
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 95.19998931884766,
+          "y": 299.5999755859375,
+          "width": 345.60003662109375,
+          "height": 126.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-gallery-unlocked",
+    "width": 1600,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/GalleryRoot/ContentState/GalleryScroll/Viewport/Content/GalleryItemTemplate(Clone)/UnlockedRoot/Thumbnail",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 118.99999237060547,
+          "y": 331.68536376953125,
+          "width": 432.0,
+          "height": 243.12921142578125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 118.99999237060547,
+          "y": 374.4999694824219,
+          "width": 432.0,
+          "height": 157.49996948242188
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-gallery-unlocked",
+    "width": 1920,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/GalleryRoot/ContentState/GalleryScroll/Viewport/Content/GalleryItemTemplate(Clone)/UnlockedRoot/Thumbnail",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 142.79998779296875,
+          "y": 398.0224609375,
+          "width": 518.4000244140625,
+          "height": 291.7550048828125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 142.79998779296875,
+          "y": 449.39996337890625,
+          "width": 518.4000244140625,
+          "height": 189.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-gallery-viewer",
+    "width": 1280,
+    "stable": true,
+    "graphics": 54,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/GalleryRoot/ContentState/GalleryScroll/Viewport/Content/GalleryItemTemplate(Clone)/UnlockedRoot/Thumbnail",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 95.19998931884766,
+          "y": 265.3482971191406,
+          "width": 345.60003662109375,
+          "height": 194.50335693359375
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 95.19998931884766,
+          "y": 299.5999755859375,
+          "width": 345.60003662109375,
+          "height": 126.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-gallery-viewer",
+    "width": 1600,
+    "stable": true,
+    "graphics": 54,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/GalleryRoot/ContentState/GalleryScroll/Viewport/Content/GalleryItemTemplate(Clone)/UnlockedRoot/Thumbnail",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 118.99999237060547,
+          "y": 331.68536376953125,
+          "width": 432.0,
+          "height": 243.12921142578125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 118.99999237060547,
+          "y": 374.4999694824219,
+          "width": 432.0,
+          "height": 157.49996948242188
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-gallery-viewer",
+    "width": 1920,
+    "stable": true,
+    "graphics": 54,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/GalleryRoot/ContentState/GalleryScroll/Viewport/Content/GalleryItemTemplate(Clone)/UnlockedRoot/Thumbnail",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 142.79998779296875,
+          "y": 398.0224609375,
+          "width": 518.4000244140625,
+          "height": 291.7550048828125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 142.79998779296875,
+          "y": 449.39996337890625,
+          "width": 518.4000244140625,
+          "height": 189.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-gallery",
+    "width": 1280,
+    "stable": true,
+    "graphics": 72,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-gallery",
+    "width": 1600,
+    "stable": true,
+    "graphics": 72,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-gallery",
+    "width": 1920,
+    "stable": true,
+    "graphics": 72,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-timeline-focus",
+    "width": 1280,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Below",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 340.4000244140625,
+          "y": 93.1999740600586,
+          "width": 0.79998779296875,
+          "height": 24.400009155273438
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 327.20001220703125,
+          "y": 95.19998931884766,
+          "width": 432.0,
+          "height": 345.60003662109375
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline-focus",
+    "width": 1600,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Below",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 425.5000305175781,
+          "y": 116.49996948242188,
+          "width": 1.0,
+          "height": 30.5
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 409.00006103515625,
+          "y": 118.99996185302734,
+          "width": 540.0,
+          "height": 432.0000305175781
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline-focus",
+    "width": 1920,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Below",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 510.60003662109375,
+          "y": 139.79994201660156,
+          "width": 1.20001220703125,
+          "height": 36.600006103515625
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 490.800048828125,
+          "y": 142.79995727539062,
+          "width": 648.0,
+          "height": 518.4000244140625
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline-last",
+    "width": 1280,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Above",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 340.3999938964844,
+          "y": 418.39990234375,
+          "width": 0.79998779296875,
+          "height": 24.4000244140625
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 327.20001220703125,
+          "y": 95.19998931884766,
+          "width": 432.0,
+          "height": 345.60003662109375
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline-last",
+    "width": 1600,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Above",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 425.5000305175781,
+          "y": 522.9998779296875,
+          "width": 1.0,
+          "height": 30.5
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 409.00006103515625,
+          "y": 118.99996185302734,
+          "width": 540.0,
+          "height": 432.0000305175781
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline-last",
+    "width": 1920,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Above",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 510.60003662109375,
+          "y": 627.5997924804688,
+          "width": 1.20001220703125,
+          "height": 36.5999755859375
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 490.800048828125,
+          "y": 142.79995727539062,
+          "width": 648.0,
+          "height": 518.4000244140625
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline-replay",
+    "width": 1280,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Below",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 340.4000244140625,
+          "y": 93.1999740600586,
+          "width": 0.79998779296875,
+          "height": 24.400009155273438
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 327.20001220703125,
+          "y": 95.19998931884766,
+          "width": 432.0,
+          "height": 345.60003662109375
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline-replay",
+    "width": 1600,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Below",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 425.5000305175781,
+          "y": 116.49996948242188,
+          "width": 1.0,
+          "height": 30.5
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 409.00006103515625,
+          "y": 118.99996185302734,
+          "width": 540.0,
+          "height": 432.0000305175781
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline-replay",
+    "width": 1920,
+    "stable": true,
+    "graphics": 122,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_SequenceGutter/Below",
+        "type": "Image",
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 510.60003662109375,
+          "y": 139.79994201660156,
+          "width": 1.20001220703125,
+          "height": 36.600006103515625
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 490.800048828125,
+          "y": 142.79995727539062,
+          "width": 648.0,
+          "height": 518.4000244140625
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-timeline",
+    "width": 1280,
+    "stable": true,
+    "graphics": 48,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-timeline",
+    "width": 1600,
+    "stable": true,
+    "graphics": 64,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "records-timeline",
+    "width": 1920,
+    "stable": true,
+    "graphics": 64,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-auto",
+    "width": 1280,
+    "stable": true,
+    "graphics": 81,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-auto",
+    "width": 1600,
+    "stable": true,
+    "graphics": 81,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-auto",
+    "width": 1920,
+    "stable": true,
+    "graphics": 81,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-invalid",
+    "width": 1280,
+    "stable": true,
+    "graphics": 95,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-invalid",
+    "width": 1600,
+    "stable": true,
+    "graphics": 95,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-invalid",
+    "width": 1920,
+    "stable": true,
+    "graphics": 95,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-long-selected",
+    "width": 1280,
+    "stable": true,
+    "graphics": 97,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-long-selected",
+    "width": 1600,
+    "stable": true,
+    "graphics": 97,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-long-selected",
+    "width": 1920,
+    "stable": true,
+    "graphics": 97,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-manual-populated",
+    "width": 1280,
+    "stable": true,
+    "graphics": 88,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-manual-populated",
+    "width": 1600,
+    "stable": true,
+    "graphics": 88,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-manual-populated",
+    "width": 1920,
+    "stable": true,
+    "graphics": 88,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-manual",
+    "width": 1280,
+    "stable": true,
+    "graphics": 86,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-manual",
+    "width": 1600,
+    "stable": true,
+    "graphics": 86,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-manual",
+    "width": 1920,
+    "stable": true,
+    "graphics": 86,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-overwrite",
+    "width": 1280,
+    "stable": true,
+    "graphics": 96,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-overwrite",
+    "width": 1600,
+    "stable": true,
+    "graphics": 96,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-overwrite",
+    "width": 1920,
+    "stable": true,
+    "graphics": 96,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-quick",
+    "width": 1280,
+    "stable": true,
+    "graphics": 64,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-quick",
+    "width": 1600,
+    "stable": true,
+    "graphics": 64,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "save-quick",
+    "width": 1920,
+    "stable": true,
+    "graphics": 64,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-max",
+    "width": 1280,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-max",
+    "width": 1600,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-max",
+    "width": 1920,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-mid",
+    "width": 1280,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-mid",
+    "width": 1600,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-mid",
+    "width": 1920,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-min",
+    "width": 1280,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-min",
+    "width": 1600,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio-min",
+    "width": 1920,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio",
+    "width": 1280,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio",
+    "width": 1600,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-audio",
+    "width": 1920,
+    "stable": true,
+    "graphics": 65,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-conflict",
+    "width": 1280,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-conflict",
+    "width": 1600,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-conflict",
+    "width": 1920,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-controls",
+    "width": 1280,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-controls",
+    "width": 1600,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-controls",
+    "width": 1920,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-disabled",
+    "width": 1280,
+    "stable": true,
+    "graphics": 37,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-disabled",
+    "width": 1600,
+    "stable": true,
+    "graphics": 37,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-disabled",
+    "width": 1920,
+    "stable": true,
+    "graphics": 37,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-display",
+    "width": 1280,
+    "stable": true,
+    "graphics": 38,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-display",
+    "width": 1600,
+    "stable": true,
+    "graphics": 38,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-display",
+    "width": 1920,
+    "stable": true,
+    "graphics": 38,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-dropdown",
+    "width": 1280,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-dropdown",
+    "width": 1600,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-dropdown",
+    "width": 1920,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-gameplay-reversed",
+    "width": 1280,
+    "stable": true,
+    "graphics": 39,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-gameplay-reversed",
+    "width": 1600,
+    "stable": true,
+    "graphics": 39,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-gameplay-reversed",
+    "width": 1920,
+    "stable": true,
+    "graphics": 39,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-gameplay",
+    "width": 1280,
+    "stable": true,
+    "graphics": 39,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-gameplay",
+    "width": 1600,
+    "stable": true,
+    "graphics": 39,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-gameplay",
+    "width": 1920,
+    "stable": true,
+    "graphics": 39,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-guide",
+    "width": 1280,
+    "stable": true,
+    "graphics": 50,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-guide",
+    "width": 1600,
+    "stable": true,
+    "graphics": 50,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-guide",
+    "width": 1920,
+    "stable": true,
+    "graphics": 50,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-listening",
+    "width": 1280,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-listening",
+    "width": 1600,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-listening",
+    "width": 1920,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-readonly",
+    "width": 1280,
+    "stable": true,
+    "graphics": 83,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-readonly",
+    "width": 1600,
+    "stable": true,
+    "graphics": 83,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-readonly",
+    "width": 1920,
+    "stable": true,
+    "graphics": 83,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-rebind-cancel",
+    "width": 1280,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-rebind-cancel",
+    "width": 1600,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-rebind-cancel",
+    "width": 1920,
+    "stable": true,
+    "graphics": 82,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-max",
+    "width": 1280,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-max",
+    "width": 1600,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-max",
+    "width": 1920,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-mid",
+    "width": 1280,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-mid",
+    "width": 1600,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-mid",
+    "width": 1920,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-min",
+    "width": 1280,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-min",
+    "width": 1600,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text-min",
+    "width": 1920,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text",
+    "width": 1280,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text",
+    "width": 1600,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "settings-text",
+    "width": 1920,
+    "stable": true,
+    "graphics": 45,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-continue",
+    "width": 1280,
+    "stable": true,
+    "graphics": 36,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-continue",
+    "width": 1600,
+    "stable": true,
+    "graphics": 36,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-continue",
+    "width": 1920,
+    "stable": true,
+    "graphics": 36,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-hover",
+    "width": 1280,
+    "stable": true,
+    "graphics": 35,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-hover",
+    "width": 1600,
+    "stable": true,
+    "graphics": 35,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-hover",
+    "width": 1920,
+    "stable": true,
+    "graphics": 35,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-quit",
+    "width": 1280,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-quit",
+    "width": 1600,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-quit",
+    "width": 1920,
+    "stable": true,
+    "graphics": 46,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-unavailable-critical-service",
+    "width": 1280,
+    "stable": true,
+    "graphics": 35,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-unavailable-critical-service",
+    "width": 1600,
+    "stable": true,
+    "graphics": 35,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title-unavailable-critical-service",
+    "width": 1920,
+    "stable": true,
+    "graphics": 35,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title",
+    "width": 1280,
+    "stable": true,
+    "graphics": 36,
+    "canvasScales": [
+      0.6666666865348816
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title",
+    "width": 1600,
+    "stable": true,
+    "graphics": 36,
+    "canvasScales": [
+      0.8333333134651184
+    ],
+    "visibleMaskCrossings": []
+  },
+  {
+    "id": "title",
+    "width": 1920,
+    "stable": true,
+    "graphics": 36,
+    "canvasScales": [
+      1.0
+    ],
+    "visibleMaskCrossings": []
+  }
+]

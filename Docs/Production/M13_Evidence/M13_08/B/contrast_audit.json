@@ -1,0 +1,7219 @@
+{
+  "pairedLabelCounts": {
+    "PASS_SAMPLE": 4680,
+    "INACTIVE": 306,
+    "PASS_NOMINAL_THIN": 19,
+    "BRAND_MARK": 36
+  },
+  "focus": [
+    {
+      "capture": "common-pressed_1280.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1008,
+            236,
+            1163,
+            237
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 155
+        },
+        "background": {
+          "roi": [
+            1008,
+            243,
+            1163,
+            246
+          ],
+          "rgb": [
+            50,
+            77,
+            75
+          ],
+          "occurrences": 465
+        },
+        "ratio": 5.786366369500683,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1008,
+            226,
+            1163,
+            229
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 465
+        },
+        {
+          "roi": [
+            1008,
+            243,
+            1163,
+            246
+          ],
+          "rgb": [
+            50,
+            77,
+            75
+          ],
+          "occurrences": 465
+        }
+      ]
+    },
+    {
+      "capture": "common-pressed_1600.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1260,
+            295,
+            1454,
+            296
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 194
+        },
+        "background": {
+          "roi": [
+            1260,
+            302,
+            1454,
+            305
+          ],
+          "rgb": [
+            50,
+            77,
+            75
+          ],
+          "occurrences": 582
+        },
+        "ratio": 5.786366369500683,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1260,
+            285,
+            1454,
+            288
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 582
+        },
+        {
+          "roi": [
+            1260,
+            302,
+            1454,
+            305
+          ],
+          "rgb": [
+            50,
+            77,
+            75
+          ],
+          "occurrences": 582
+        }
+      ]
+    },
+    {
+      "capture": "common-pressed_1920.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1513,
+            354,
+            1744,
+            355
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 231
+        },
+        "background": {
+          "roi": [
+            1513,
+            361,
+            1744,
+            364
+          ],
+          "rgb": [
+            50,
+            77,
+            75
+          ],
+          "occurrences": 693
+        },
+        "ratio": 5.786366369500683,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1513,
+            344,
+            1744,
+            347
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 693
+        },
+        {
+          "roi": [
+            1513,
+            361,
+            1744,
+            364
+          ],
+          "rgb": [
+            50,
+            77,
+            75
+          ],
+          "occurrences": 693
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu-dark_1280.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1008,
+            236,
+            1163,
+            237
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 155
+        },
+        "background": {
+          "roi": [
+            1008,
+            243,
+            1163,
+            246
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 465
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1008,
+            226,
+            1163,
+            229
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 465
+        },
+        {
+          "roi": [
+            1008,
+            243,
+            1163,
+            246
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 465
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu-dark_1600.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1260,
+            295,
+            1454,
+            296
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 194
+        },
+        "background": {
+          "roi": [
+            1260,
+            302,
+            1454,
+            305
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 582
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1260,
+            285,
+            1454,
+            288
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 582
+        },
+        {
+          "roi": [
+            1260,
+            302,
+            1454,
+            305
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 582
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu-dark_1920.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1513,
+            354,
+            1744,
+            355
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 231
+        },
+        "background": {
+          "roi": [
+            1513,
+            361,
+            1744,
+            364
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 693
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1513,
+            344,
+            1744,
+            347
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 693
+        },
+        {
+          "roi": [
+            1513,
+            361,
+            1744,
+            364
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 693
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu-hover_1280.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1008,
+            236,
+            1163,
+            237
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 155
+        },
+        "background": {
+          "roi": [
+            1008,
+            243,
+            1163,
+            246
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 465
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1008,
+            226,
+            1163,
+            229
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 465
+        },
+        {
+          "roi": [
+            1008,
+            243,
+            1163,
+            246
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 465
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu-hover_1600.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1260,
+            295,
+            1454,
+            296
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 194
+        },
+        "background": {
+          "roi": [
+            1260,
+            302,
+            1454,
+            305
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 582
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1260,
+            285,
+            1454,
+            288
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 582
+        },
+        {
+          "roi": [
+            1260,
+            302,
+            1454,
+            305
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 582
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu-hover_1920.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1513,
+            354,
+            1744,
+            355
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 231
+        },
+        "background": {
+          "roi": [
+            1513,
+            361,
+            1744,
+            364
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 693
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1513,
+            344,
+            1744,
+            347
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 693
+        },
+        {
+          "roi": [
+            1513,
+            361,
+            1744,
+            364
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 693
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu_1280.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1008,
+            236,
+            1163,
+            237
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 155
+        },
+        "background": {
+          "roi": [
+            1008,
+            243,
+            1163,
+            246
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 465
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1008,
+            226,
+            1163,
+            229
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 465
+        },
+        {
+          "roi": [
+            1008,
+            243,
+            1163,
+            246
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 465
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu_1600.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1260,
+            295,
+            1454,
+            296
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 194
+        },
+        "background": {
+          "roi": [
+            1260,
+            302,
+            1454,
+            305
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 582
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1260,
+            285,
+            1454,
+            288
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 582
+        },
+        {
+          "roi": [
+            1260,
+            302,
+            1454,
+            305
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 582
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-menu_1920.png",
+      "path": "VNCanvas/VNTitleScreen/InGameMenu/Actions/ResumeButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1513,
+            354,
+            1744,
+            355
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 231
+        },
+        "background": {
+          "roi": [
+            1513,
+            361,
+            1744,
+            364
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 693
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1513,
+            344,
+            1744,
+            347
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 693
+        },
+        {
+          "roi": [
+            1513,
+            361,
+            1744,
+            364
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 693
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-return_1280.png",
+      "path": "VNCanvas/VNTitleScreen/ConfirmationLayer/Dialog/CancelButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            681,
+            415,
+            735,
+            416
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 54
+        },
+        "background": {
+          "roi": [
+            681,
+            423,
+            735,
+            426
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 157
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            681,
+            406,
+            735,
+            409
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 162
+        },
+        {
+          "roi": [
+            681,
+            423,
+            735,
+            426
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 157
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-return_1600.png",
+      "path": "VNCanvas/VNTitleScreen/ConfirmationLayer/Dialog/CancelButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            851,
+            519,
+            919,
+            520
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 68
+        },
+        "background": {
+          "roi": [
+            851,
+            526,
+            919,
+            529
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 204
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            851,
+            509,
+            919,
+            512
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 204
+        },
+        {
+          "roi": [
+            851,
+            526,
+            919,
+            529
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 204
+        }
+      ]
+    },
+    {
+      "capture": "gameplay-return_1920.png",
+      "path": "VNCanvas/VNTitleScreen/ConfirmationLayer/Dialog/CancelButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1021,
+            623,
+            1103,
+            624
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 82
+        },
+        "background": {
+          "roi": [
+            1021,
+            629,
+            1103,
+            632
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 246
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1021,
+            612,
+            1103,
+            615
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 246
+        },
+        {
+          "roi": [
+            1021,
+            629,
+            1103,
+            632
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 246
+        }
+      ]
+    },
+    {
+      "capture": "load-auto_1280.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1158,
+            70,
+            1184,
+            71
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 26
+        },
+        "background": {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1158,
+            60,
+            1184,
+            63
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 33
+        },
+        {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        }
+      ]
+    },
+    {
+      "capture": "load-auto_1600.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1448,
+            87,
+            1479,
+            88
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 31
+        },
+        "background": {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1448,
+            77,
+            1479,
+            80
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 41
+        },
+        {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        }
+      ]
+    },
+    {
+      "capture": "load-auto_1920.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1738,
+            105,
+            1776,
+            106
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 38
+        },
+        "background": {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1738,
+            94,
+            1776,
+            97
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 52
+        },
+        {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        }
+      ]
+    },
+    {
+      "capture": "load-manual-first_1280.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1158,
+            70,
+            1184,
+            71
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 26
+        },
+        "background": {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1158,
+            60,
+            1184,
+            63
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 33
+        },
+        {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        }
+      ]
+    },
+    {
+      "capture": "load-manual-first_1600.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1448,
+            87,
+            1479,
+            88
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 31
+        },
+        "background": {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1448,
+            77,
+            1479,
+            80
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 41
+        },
+        {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        }
+      ]
+    },
+    {
+      "capture": "load-manual-first_1920.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1738,
+            105,
+            1776,
+            106
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 38
+        },
+        "background": {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1738,
+            94,
+            1776,
+            97
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 52
+        },
+        {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        }
+      ]
+    },
+    {
+      "capture": "load-manual-last_1280.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1158,
+            70,
+            1184,
+            71
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 26
+        },
+        "background": {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1158,
+            60,
+            1184,
+            63
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 33
+        },
+        {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        }
+      ]
+    },
+    {
+      "capture": "load-manual-last_1600.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1448,
+            87,
+            1479,
+            88
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 31
+        },
+        "background": {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1448,
+            77,
+            1479,
+            80
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 41
+        },
+        {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        }
+      ]
+    },
+    {
+      "capture": "load-manual-last_1920.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1738,
+            105,
+            1776,
+            106
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 38
+        },
+        "background": {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1738,
+            94,
+            1776,
+            97
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 52
+        },
+        {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        }
+      ]
+    },
+    {
+      "capture": "load-quick-populated_1280.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1158,
+            70,
+            1184,
+            71
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 26
+        },
+        "background": {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1158,
+            60,
+            1184,
+            63
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 33
+        },
+        {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        }
+      ]
+    },
+    {
+      "capture": "load-quick-populated_1600.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1448,
+            87,
+            1479,
+            88
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 31
+        },
+        "background": {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1448,
+            77,
+            1479,
+            80
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 41
+        },
+        {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        }
+      ]
+    },
+    {
+      "capture": "load-quick-populated_1920.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1738,
+            105,
+            1776,
+            106
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 38
+        },
+        "background": {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1738,
+            94,
+            1776,
+            97
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 52
+        },
+        {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        }
+      ]
+    },
+    {
+      "capture": "load-quick_1280.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1158,
+            70,
+            1184,
+            71
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 26
+        },
+        "background": {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1158,
+            60,
+            1184,
+            63
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 33
+        },
+        {
+          "roi": [
+            1158,
+            77,
+            1184,
+            80
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 28
+        }
+      ]
+    },
+    {
+      "capture": "load-quick_1600.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1448,
+            87,
+            1479,
+            88
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 31
+        },
+        "background": {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1448,
+            77,
+            1479,
+            80
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 41
+        },
+        {
+          "roi": [
+            1448,
+            94,
+            1479,
+            97
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 27
+        }
+      ]
+    },
+    {
+      "capture": "load-quick_1920.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1738,
+            105,
+            1776,
+            106
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 38
+        },
+        "background": {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1738,
+            94,
+            1776,
+            97
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 52
+        },
+        {
+          "roi": [
+            1738,
+            111,
+            1776,
+            114
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 35
+        }
+      ]
+    },
+    {
+      "capture": "records-achievements_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1459,
+            65,
+            1481,
+            66
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 22
+        },
+        "background": {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1459,
+            54,
+            1481,
+            57
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 66
+        },
+        {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        }
+      ]
+    },
+    {
+      "capture": "records-achievements_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1751,
+            77,
+            1778,
+            78
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 27
+        },
+        "background": {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1751,
+            67,
+            1778,
+            70
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 81
+        },
+        {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-category-focus_1280.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/CategoryPane/CategoryScroll/Viewport/Content/ArchiveCategoryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            145,
+            337,
+            231,
+            338
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 86
+        },
+        "background": {
+          "roi": [
+            145,
+            344,
+            231,
+            347
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 258
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            145,
+            327,
+            231,
+            330
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 258
+        },
+        {
+          "roi": [
+            145,
+            344,
+            231,
+            347
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 258
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-category-focus_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/CategoryPane/CategoryScroll/Viewport/Content/ArchiveCategoryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            181,
+            421,
+            289,
+            422
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 108
+        },
+        "background": {
+          "roi": [
+            181,
+            428,
+            289,
+            431
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 324
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            181,
+            411,
+            289,
+            414
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 324
+        },
+        {
+          "roi": [
+            181,
+            428,
+            289,
+            431
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 324
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-category-focus_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/CategoryPane/CategoryScroll/Viewport/Content/ArchiveCategoryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            217,
+            505,
+            347,
+            506
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 130
+        },
+        "background": {
+          "roi": [
+            217,
+            512,
+            347,
+            515
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 390
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            217,
+            495,
+            347,
+            498
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 390
+        },
+        {
+          "roi": [
+            217,
+            512,
+            347,
+            515
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 390
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-detail_1280.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            374,
+            452,
+            497,
+            453
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 123
+        },
+        "background": {
+          "roi": [
+            374,
+            459,
+            497,
+            462
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 369
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            374,
+            442,
+            497,
+            445
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 369
+        },
+        {
+          "roi": [
+            374,
+            459,
+            497,
+            462
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 369
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-detail_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            468,
+            565,
+            620,
+            566
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 152
+        },
+        "background": {
+          "roi": [
+            468,
+            572,
+            620,
+            575
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 456
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            468,
+            555,
+            620,
+            558
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 456
+        },
+        {
+          "roi": [
+            468,
+            572,
+            620,
+            575
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 456
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-detail_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            561,
+            678,
+            744,
+            679
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 183
+        },
+        "background": {
+          "roi": [
+            561,
+            685,
+            744,
+            688
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 549
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            561,
+            668,
+            744,
+            671
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 549
+        },
+        {
+          "roi": [
+            561,
+            685,
+            744,
+            688
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 549
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-long-end_1280.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            374,
+            452,
+            497,
+            453
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 123
+        },
+        "background": {
+          "roi": [
+            374,
+            459,
+            497,
+            462
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 369
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            374,
+            442,
+            497,
+            445
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 369
+        },
+        {
+          "roi": [
+            374,
+            459,
+            497,
+            462
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 369
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-long-end_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            468,
+            565,
+            620,
+            566
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 152
+        },
+        "background": {
+          "roi": [
+            468,
+            572,
+            620,
+            575
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 456
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            468,
+            555,
+            620,
+            558
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 456
+        },
+        {
+          "roi": [
+            468,
+            572,
+            620,
+            575
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 456
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-long-end_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            561,
+            678,
+            744,
+            679
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 183
+        },
+        "background": {
+          "roi": [
+            561,
+            685,
+            744,
+            688
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 549
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            561,
+            668,
+            744,
+            671
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 549
+        },
+        {
+          "roi": [
+            561,
+            685,
+            744,
+            688
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 549
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-long_1280.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            374,
+            452,
+            497,
+            453
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 123
+        },
+        "background": {
+          "roi": [
+            374,
+            459,
+            497,
+            462
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 369
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            374,
+            442,
+            497,
+            445
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 369
+        },
+        {
+          "roi": [
+            374,
+            459,
+            497,
+            462
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 369
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-long_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            468,
+            565,
+            620,
+            566
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 152
+        },
+        "background": {
+          "roi": [
+            468,
+            572,
+            620,
+            575
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 456
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            468,
+            555,
+            620,
+            558
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 456
+        },
+        {
+          "roi": [
+            468,
+            572,
+            620,
+            575
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 456
+        }
+      ]
+    },
+    {
+      "capture": "records-archive-long_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            561,
+            678,
+            744,
+            679
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 183
+        },
+        "background": {
+          "roi": [
+            561,
+            685,
+            744,
+            688
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 549
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            561,
+            668,
+            744,
+            671
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 549
+        },
+        {
+          "roi": [
+            561,
+            685,
+            744,
+            688
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 549
+        }
+      ]
+    },
+    {
+      "capture": "records-archive_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1459,
+            65,
+            1481,
+            66
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 22
+        },
+        "background": {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1459,
+            54,
+            1481,
+            57
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 66
+        },
+        {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        }
+      ]
+    },
+    {
+      "capture": "records-archive_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1751,
+            77,
+            1778,
+            78
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 27
+        },
+        "background": {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1751,
+            67,
+            1778,
+            70
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 81
+        },
+        {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        }
+      ]
+    },
+    {
+      "capture": "records-gallery-locked_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1459,
+            65,
+            1481,
+            66
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 22
+        },
+        "background": {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1459,
+            54,
+            1481,
+            57
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 66
+        },
+        {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        }
+      ]
+    },
+    {
+      "capture": "records-gallery-locked_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1751,
+            77,
+            1778,
+            78
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 27
+        },
+        "background": {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1751,
+            67,
+            1778,
+            70
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 81
+        },
+        {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        }
+      ]
+    },
+    {
+      "capture": "records-gallery-viewer_1280.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/FullscreenViewer/M13_ViewerCard/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            934,
+            561,
+            962,
+            562
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 28
+        },
+        "background": {
+          "roi": [
+            934,
+            569,
+            962,
+            572
+          ],
+          "rgb": [
+            39,
+            51,
+            54
+          ],
+          "occurrences": 47
+        },
+        "ratio": 8.246124002475826,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            934,
+            552,
+            962,
+            555
+          ],
+          "rgb": [
+            38,
+            48,
+            52
+          ],
+          "occurrences": 28
+        },
+        {
+          "roi": [
+            934,
+            569,
+            962,
+            572
+          ],
+          "rgb": [
+            39,
+            51,
+            54
+          ],
+          "occurrences": 47
+        }
+      ]
+    },
+    {
+      "capture": "records-gallery-viewer_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/FullscreenViewer/M13_ViewerCard/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1168,
+            702,
+            1202,
+            703
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 34
+        },
+        "background": {
+          "roi": [
+            1168,
+            709,
+            1202,
+            712
+          ],
+          "rgb": [
+            39,
+            51,
+            54
+          ],
+          "occurrences": 102
+        },
+        "ratio": 8.246124002475826,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1168,
+            692,
+            1202,
+            695
+          ],
+          "rgb": [
+            38,
+            48,
+            52
+          ],
+          "occurrences": 102
+        },
+        {
+          "roi": [
+            1168,
+            709,
+            1202,
+            712
+          ],
+          "rgb": [
+            39,
+            51,
+            54
+          ],
+          "occurrences": 102
+        }
+      ]
+    },
+    {
+      "capture": "records-gallery-viewer_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/FullscreenViewer/M13_ViewerCard/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1402,
+            842,
+            1444,
+            843
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 42
+        },
+        "background": {
+          "roi": [
+            1402,
+            849,
+            1444,
+            852
+          ],
+          "rgb": [
+            39,
+            51,
+            54
+          ],
+          "occurrences": 126
+        },
+        "ratio": 8.246124002475826,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1402,
+            832,
+            1444,
+            835
+          ],
+          "rgb": [
+            38,
+            48,
+            52
+          ],
+          "occurrences": 126
+        },
+        {
+          "roi": [
+            1402,
+            849,
+            1444,
+            852
+          ],
+          "rgb": [
+            39,
+            51,
+            54
+          ],
+          "occurrences": 126
+        }
+      ]
+    },
+    {
+      "capture": "records-gallery_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1459,
+            65,
+            1481,
+            66
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 22
+        },
+        "background": {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1459,
+            54,
+            1481,
+            57
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 66
+        },
+        {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        }
+      ]
+    },
+    {
+      "capture": "records-gallery_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1751,
+            77,
+            1778,
+            78
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 27
+        },
+        "background": {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1751,
+            67,
+            1778,
+            70
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 81
+        },
+        {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-focus_1280.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            148,
+            291,
+            240,
+            292
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 92
+        },
+        "background": {
+          "roi": [
+            148,
+            299,
+            240,
+            302
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 276
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            148,
+            282,
+            240,
+            285
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 276
+        },
+        {
+          "roi": [
+            148,
+            299,
+            240,
+            302
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 276
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-focus_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            185,
+            364,
+            300,
+            365
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 115
+        },
+        "background": {
+          "roi": [
+            185,
+            371,
+            300,
+            374
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 345
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            185,
+            354,
+            300,
+            357
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 345
+        },
+        {
+          "roi": [
+            185,
+            371,
+            300,
+            374
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 345
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-focus_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            222,
+            437,
+            360,
+            438
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 138
+        },
+        "background": {
+          "roi": [
+            222,
+            443,
+            360,
+            446
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 414
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            222,
+            426,
+            360,
+            429
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 414
+        },
+        {
+          "roi": [
+            222,
+            443,
+            360,
+            446
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 414
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-last_1280.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            456,
+            575,
+            658,
+            576
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 202
+        },
+        "background": {
+          "roi": [
+            456,
+            583,
+            658,
+            586
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 582
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            456,
+            566,
+            658,
+            569
+          ],
+          "rgb": [
+            32,
+            43,
+            46
+          ],
+          "occurrences": 606
+        },
+        {
+          "roi": [
+            456,
+            583,
+            658,
+            586
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 582
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-last_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            570,
+            719,
+            822,
+            720
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 252
+        },
+        "background": {
+          "roi": [
+            570,
+            726,
+            822,
+            729
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 756
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            570,
+            709,
+            822,
+            712
+          ],
+          "rgb": [
+            32,
+            43,
+            46
+          ],
+          "occurrences": 756
+        },
+        {
+          "roi": [
+            570,
+            726,
+            822,
+            729
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 756
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-last_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            684,
+            863,
+            986,
+            864
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 302
+        },
+        "background": {
+          "roi": [
+            684,
+            869,
+            986,
+            872
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 906
+        },
+        "ratio": 6.116971517940051,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            684,
+            852,
+            986,
+            855
+          ],
+          "rgb": [
+            32,
+            43,
+            46
+          ],
+          "occurrences": 906
+        },
+        {
+          "roi": [
+            684,
+            869,
+            986,
+            872
+          ],
+          "rgb": [
+            53,
+            72,
+            73
+          ],
+          "occurrences": 906
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-replay_1280.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            148,
+            291,
+            240,
+            292
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 92
+        },
+        "background": {
+          "roi": [
+            148,
+            299,
+            240,
+            302
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 276
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            148,
+            282,
+            240,
+            285
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 276
+        },
+        {
+          "roi": [
+            148,
+            299,
+            240,
+            302
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 276
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-replay_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            185,
+            364,
+            300,
+            365
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 115
+        },
+        "background": {
+          "roi": [
+            185,
+            371,
+            300,
+            374
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 345
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            185,
+            354,
+            300,
+            357
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 345
+        },
+        {
+          "roi": [
+            185,
+            371,
+            300,
+            374
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 345
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline-replay_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            222,
+            437,
+            360,
+            438
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 138
+        },
+        "background": {
+          "roi": [
+            222,
+            443,
+            360,
+            446
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 414
+        },
+        "ratio": 4.966149497046803,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            222,
+            426,
+            360,
+            429
+          ],
+          "rgb": [
+            36,
+            47,
+            51
+          ],
+          "occurrences": 414
+        },
+        {
+          "roi": [
+            222,
+            443,
+            360,
+            446
+          ],
+          "rgb": [
+            53,
+            88,
+            85
+          ],
+          "occurrences": 414
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline_1600.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1459,
+            65,
+            1481,
+            66
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 22
+        },
+        "background": {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1459,
+            54,
+            1481,
+            57
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 66
+        },
+        {
+          "roi": [
+            1459,
+            71,
+            1481,
+            74
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 23
+        }
+      ]
+    },
+    {
+      "capture": "records-timeline_1920.png",
+      "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Header/CloseButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1751,
+            77,
+            1778,
+            78
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 27
+        },
+        "background": {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        },
+        "ratio": 6.0290996855881,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1751,
+            67,
+            1778,
+            70
+          ],
+          "rgb": [
+            41,
+            47,
+            50
+          ],
+          "occurrences": 81
+        },
+        {
+          "roi": [
+            1751,
+            84,
+            1778,
+            87
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 30
+        }
+      ]
+    },
+    {
+      "capture": "save-invalid_1280.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            230,
+            196,
+            500,
+            197
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 270
+        },
+        "background": {
+          "roi": [
+            230,
+            203,
+            500,
+            206
+          ],
+          "rgb": [
+            55,
+            61,
+            63
+          ],
+          "occurrences": 372
+        },
+        "ratio": 6.994484426124268,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            230,
+            186,
+            500,
+            189
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 643
+        },
+        {
+          "roi": [
+            230,
+            203,
+            500,
+            206
+          ],
+          "rgb": [
+            55,
+            61,
+            63
+          ],
+          "occurrences": 372
+        }
+      ]
+    },
+    {
+      "capture": "save-invalid_1600.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            287,
+            244,
+            625,
+            245
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 338
+        },
+        "background": {
+          "roi": [
+            287,
+            251,
+            625,
+            254
+          ],
+          "rgb": [
+            55,
+            61,
+            63
+          ],
+          "occurrences": 467
+        },
+        "ratio": 6.994484426124268,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            287,
+            234,
+            625,
+            237
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 791
+        },
+        {
+          "roi": [
+            287,
+            251,
+            625,
+            254
+          ],
+          "rgb": [
+            55,
+            61,
+            63
+          ],
+          "occurrences": 467
+        }
+      ]
+    },
+    {
+      "capture": "save-invalid_1920.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            345,
+            293,
+            750,
+            294
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 405
+        },
+        "background": {
+          "roi": [
+            345,
+            300,
+            750,
+            303
+          ],
+          "rgb": [
+            55,
+            61,
+            63
+          ],
+          "occurrences": 555
+        },
+        "ratio": 6.994484426124268,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            345,
+            283,
+            750,
+            286
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 965
+        },
+        {
+          "roi": [
+            345,
+            300,
+            750,
+            303
+          ],
+          "rgb": [
+            55,
+            61,
+            63
+          ],
+          "occurrences": 555
+        }
+      ]
+    },
+    {
+      "capture": "save-long-selected_1280.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            230,
+            331,
+            500,
+            332
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 270
+        },
+        "background": {
+          "roi": [
+            230,
+            338,
+            500,
+            341
+          ],
+          "rgb": [
+            70,
+            97,
+            91
+          ],
+          "occurrences": 316
+        },
+        "ratio": 4.2614541843568094,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            230,
+            321,
+            500,
+            324
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 800
+        },
+        {
+          "roi": [
+            230,
+            338,
+            500,
+            341
+          ],
+          "rgb": [
+            70,
+            97,
+            91
+          ],
+          "occurrences": 316
+        }
+      ]
+    },
+    {
+      "capture": "save-long-selected_1600.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            287,
+            414,
+            625,
+            415
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 338
+        },
+        "background": {
+          "roi": [
+            287,
+            420,
+            625,
+            423
+          ],
+          "rgb": [
+            71,
+            98,
+            92
+          ],
+          "occurrences": 402
+        },
+        "ratio": 4.196688210613508,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            287,
+            403,
+            625,
+            406
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 975
+        },
+        {
+          "roi": [
+            287,
+            420,
+            625,
+            423
+          ],
+          "rgb": [
+            71,
+            98,
+            92
+          ],
+          "occurrences": 402
+        }
+      ]
+    },
+    {
+      "capture": "save-long-selected_1920.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            345,
+            496,
+            750,
+            497
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 405
+        },
+        "background": {
+          "roi": [
+            345,
+            503,
+            750,
+            506
+          ],
+          "rgb": [
+            70,
+            97,
+            91
+          ],
+          "occurrences": 491
+        },
+        "ratio": 4.2614541843568094,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            345,
+            486,
+            750,
+            489
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 1118
+        },
+        {
+          "roi": [
+            345,
+            503,
+            750,
+            506
+          ],
+          "rgb": [
+            70,
+            97,
+            91
+          ],
+          "occurrences": 491
+        }
+      ]
+    },
+    {
+      "capture": "save-overwrite_1280.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/OverwriteConfirmPanel/ConfirmBox/CancelButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            468,
+            411,
+            577,
+            412
+          ],
+          "rgb": [
+            226,
+            199,
+            160
+          ],
+          "occurrences": 109
+        },
+        "background": {
+          "roi": [
+            468,
+            418,
+            577,
+            421
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 118
+        },
+        "ratio": 5.851960448846376,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            468,
+            401,
+            577,
+            404
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 175
+        },
+        {
+          "roi": [
+            468,
+            418,
+            577,
+            421
+          ],
+          "rgb": [
+            63,
+            71,
+            72
+          ],
+          "occurrences": 118
+        }
+      ]
+    },
+    {
+      "capture": "save-overwrite_1600.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/OverwriteConfirmPanel/ConfirmBox/CancelButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            586,
+            513,
+            721,
+            514
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 135
+        },
+        "background": {
+          "roi": [
+            586,
+            520,
+            721,
+            523
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 124
+        },
+        "ratio": 6.0469858825267355,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            586,
+            503,
+            721,
+            506
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 229
+        },
+        {
+          "roi": [
+            586,
+            520,
+            721,
+            523
+          ],
+          "rgb": [
+            62,
+            71,
+            72
+          ],
+          "occurrences": 124
+        }
+      ]
+    },
+    {
+      "capture": "save-overwrite_1920.png",
+      "path": "VNCanvas/ModalLayer/SaveLoadModal/OverwriteConfirmPanel/ConfirmBox/CancelButton/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            702,
+            615,
+            866,
+            616
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 164
+        },
+        "background": {
+          "roi": [
+            702,
+            622,
+            866,
+            625
+          ],
+          "rgb": [
+            63,
+            72,
+            73
+          ],
+          "occurrences": 118
+        },
+        "ratio": 5.952788213768275,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            702,
+            605,
+            866,
+            608
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 293
+        },
+        {
+          "roi": [
+            702,
+            622,
+            866,
+            625
+          ],
+          "rgb": [
+            63,
+            72,
+            73
+          ],
+          "occurrences": 118
+        }
+      ]
+    },
+    {
+      "capture": "settings-display_1280.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Header/Close/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1156,
+            70,
+            1182,
+            71
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 26
+        },
+        "background": {
+          "roi": [
+            1156,
+            77,
+            1182,
+            80
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 37
+        },
+        "ratio": 6.130752082695236,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1156,
+            60,
+            1182,
+            63
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 32
+        },
+        {
+          "roi": [
+            1156,
+            77,
+            1182,
+            80
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 37
+        }
+      ]
+    },
+    {
+      "capture": "settings-display_1600.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Header/Close/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1445,
+            87,
+            1478,
+            88
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 33
+        },
+        "background": {
+          "roi": [
+            1445,
+            94,
+            1478,
+            97
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 38
+        },
+        "ratio": 6.130752082695236,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1445,
+            77,
+            1478,
+            80
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 37
+        },
+        {
+          "roi": [
+            1445,
+            94,
+            1478,
+            97
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 38
+        }
+      ]
+    },
+    {
+      "capture": "settings-display_1920.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Header/Close/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1734,
+            104,
+            1774,
+            105
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 40
+        },
+        "background": {
+          "roi": [
+            1734,
+            111,
+            1774,
+            114
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 50
+        },
+        "ratio": 6.130752082695236,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1734,
+            94,
+            1774,
+            97
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 53
+        },
+        {
+          "roi": [
+            1734,
+            111,
+            1774,
+            114
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 50
+        }
+      ]
+    },
+    {
+      "capture": "settings-readonly_1280.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Header/Close/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1156,
+            70,
+            1182,
+            71
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 26
+        },
+        "background": {
+          "roi": [
+            1156,
+            77,
+            1182,
+            80
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 37
+        },
+        "ratio": 6.130752082695236,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1156,
+            60,
+            1182,
+            63
+          ],
+          "rgb": [
+            41,
+            45,
+            48
+          ],
+          "occurrences": 32
+        },
+        {
+          "roi": [
+            1156,
+            77,
+            1182,
+            80
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 37
+        }
+      ]
+    },
+    {
+      "capture": "settings-readonly_1600.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Header/Close/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1445,
+            87,
+            1478,
+            88
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 33
+        },
+        "background": {
+          "roi": [
+            1445,
+            94,
+            1478,
+            97
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 38
+        },
+        "ratio": 6.130752082695236,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1445,
+            77,
+            1478,
+            80
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 37
+        },
+        {
+          "roi": [
+            1445,
+            94,
+            1478,
+            97
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 38
+        }
+      ]
+    },
+    {
+      "capture": "settings-readonly_1920.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Header/Close/M13_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1734,
+            104,
+            1774,
+            105
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 40
+        },
+        "background": {
+          "roi": [
+            1734,
+            111,
+            1774,
+            114
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 50
+        },
+        "ratio": 6.130752082695236,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1734,
+            94,
+            1774,
+            97
+          ],
+          "rgb": [
+            42,
+            46,
+            49
+          ],
+          "occurrences": 53
+        },
+        {
+          "roi": [
+            1734,
+            111,
+            1774,
+            114
+          ],
+          "rgb": [
+            58,
+            71,
+            70
+          ],
+          "occurrences": 50
+        }
+      ]
+    },
+    {
+      "capture": "title-continue_1280.png",
+      "path": "VNCanvas/VNTitleScreen/TitleLayer/MainMenu/NewGameButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1026,
+            125,
+            1169,
+            126
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 143
+        },
+        "background": {
+          "roi": [
+            1026,
+            132,
+            1169,
+            135
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 429
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1026,
+            115,
+            1169,
+            118
+          ],
+          "rgb": [
+            41,
+            46,
+            49
+          ],
+          "occurrences": 429
+        },
+        {
+          "roi": [
+            1026,
+            132,
+            1169,
+            135
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 429
+        }
+      ]
+    },
+    {
+      "capture": "title-continue_1600.png",
+      "path": "VNCanvas/VNTitleScreen/TitleLayer/MainMenu/NewGameButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1283,
+            156,
+            1461,
+            157
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 178
+        },
+        "background": {
+          "roi": [
+            1283,
+            163,
+            1461,
+            166
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 534
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1283,
+            146,
+            1461,
+            149
+          ],
+          "rgb": [
+            41,
+            46,
+            49
+          ],
+          "occurrences": 534
+        },
+        {
+          "roi": [
+            1283,
+            163,
+            1461,
+            166
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 534
+        }
+      ]
+    },
+    {
+      "capture": "title-continue_1920.png",
+      "path": "VNCanvas/VNTitleScreen/TitleLayer/MainMenu/NewGameButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1540,
+            187,
+            1753,
+            188
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 213
+        },
+        "background": {
+          "roi": [
+            1540,
+            194,
+            1753,
+            197
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 639
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1540,
+            177,
+            1753,
+            180
+          ],
+          "rgb": [
+            41,
+            46,
+            49
+          ],
+          "occurrences": 639
+        },
+        {
+          "roi": [
+            1540,
+            194,
+            1753,
+            197
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 639
+        }
+      ]
+    },
+    {
+      "capture": "title-quit_1280.png",
+      "path": "VNCanvas/VNTitleScreen/ConfirmationLayer/Dialog/CancelButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            681,
+            415,
+            735,
+            416
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 54
+        },
+        "background": {
+          "roi": [
+            681,
+            423,
+            735,
+            426
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 157
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            681,
+            406,
+            735,
+            409
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 162
+        },
+        {
+          "roi": [
+            681,
+            423,
+            735,
+            426
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 157
+        }
+      ]
+    },
+    {
+      "capture": "title-quit_1600.png",
+      "path": "VNCanvas/VNTitleScreen/ConfirmationLayer/Dialog/CancelButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            851,
+            519,
+            919,
+            520
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 68
+        },
+        "background": {
+          "roi": [
+            851,
+            526,
+            919,
+            529
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 204
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            851,
+            509,
+            919,
+            512
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 204
+        },
+        {
+          "roi": [
+            851,
+            526,
+            919,
+            529
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 204
+        }
+      ]
+    },
+    {
+      "capture": "title-quit_1920.png",
+      "path": "VNCanvas/VNTitleScreen/ConfirmationLayer/Dialog/CancelButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1021,
+            623,
+            1103,
+            624
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 82
+        },
+        "background": {
+          "roi": [
+            1021,
+            629,
+            1103,
+            632
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 246
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1021,
+            612,
+            1103,
+            615
+          ],
+          "rgb": [
+            42,
+            46,
+            50
+          ],
+          "occurrences": 246
+        },
+        {
+          "roi": [
+            1021,
+            629,
+            1103,
+            632
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 246
+        }
+      ]
+    },
+    {
+      "capture": "title_1280.png",
+      "path": "VNCanvas/VNTitleScreen/TitleLayer/MainMenu/NewGameButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1026,
+            125,
+            1169,
+            126
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 143
+        },
+        "background": {
+          "roi": [
+            1026,
+            132,
+            1169,
+            135
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 429
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1026,
+            115,
+            1169,
+            118
+          ],
+          "rgb": [
+            41,
+            46,
+            49
+          ],
+          "occurrences": 429
+        },
+        {
+          "roi": [
+            1026,
+            132,
+            1169,
+            135
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 429
+        }
+      ]
+    },
+    {
+      "capture": "title_1600.png",
+      "path": "VNCanvas/VNTitleScreen/TitleLayer/MainMenu/NewGameButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1283,
+            156,
+            1461,
+            157
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 178
+        },
+        "background": {
+          "roi": [
+            1283,
+            163,
+            1461,
+            166
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 534
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1283,
+            146,
+            1461,
+            149
+          ],
+          "rgb": [
+            41,
+            46,
+            49
+          ],
+          "occurrences": 534
+        },
+        {
+          "roi": [
+            1283,
+            163,
+            1461,
+            166
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 534
+        }
+      ]
+    },
+    {
+      "capture": "title_1920.png",
+      "path": "VNCanvas/VNTitleScreen/TitleLayer/MainMenu/NewGameButton/M1307_Focus",
+      "renderedSource": "",
+      "status": "REVIEW_CANDIDATE",
+      "measurement": {
+        "role": "focus indicator",
+        "foreground": {
+          "roi": [
+            1540,
+            187,
+            1753,
+            188
+          ],
+          "rgb": [
+            229,
+            202,
+            162
+          ],
+          "occurrences": 213
+        },
+        "background": {
+          "roi": [
+            1540,
+            194,
+            1753,
+            197
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 639
+        },
+        "ratio": 5.693759943584242,
+        "criterion": 3,
+        "passed": true
+      },
+      "adjacent": [
+        {
+          "roi": [
+            1540,
+            177,
+            1753,
+            180
+          ],
+          "rgb": [
+            41,
+            46,
+            49
+          ],
+          "occurrences": 639
+        },
+        {
+          "roi": [
+            1540,
+            194,
+            1753,
+            197
+          ],
+          "rgb": [
+            46,
+            79,
+            75
+          ],
+          "occurrences": 639
+        }
+      ]
+    }
+  ],
+  "scroll": [
+    {
+      "capture": "backlog-last_1280.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            131,
+            183,
+            173
+          ],
+          "point": [
+            1162,
+            579
+          ]
+        },
+        "background": {
+          "rgb": [
+            64,
+            86,
+            83
+          ],
+          "point": [
+            1162,
+            217
+          ]
+        },
+        "ratio": 3.493571523597248,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "backlog-scrollbar-hover_1280.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            169,
+            207,
+            196
+          ],
+          "point": [
+            1162,
+            579
+          ]
+        },
+        "background": {
+          "rgb": [
+            64,
+            86,
+            83
+          ],
+          "point": [
+            1162,
+            217
+          ]
+        },
+        "ratio": 4.640667622117327,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "records-timeline-last_1280.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            140,
+            166,
+            155
+          ],
+          "point": [
+            765,
+            494
+          ]
+        },
+        "background": {
+          "rgb": [
+            31,
+            35,
+            35
+          ],
+          "point": [
+            765,
+            293
+          ]
+        },
+        "ratio": 6.07953911063077,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "records-archive-long-end_1280.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            140,
+            166,
+            154
+          ],
+          "point": [
+            1173,
+            566
+          ]
+        },
+        "background": {
+          "rgb": [
+            31,
+            34,
+            34
+          ],
+          "point": [
+            1173,
+            299
+          ]
+        },
+        "ratio": 6.133700534093756,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "backlog-last_1600.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            131,
+            183,
+            173
+          ],
+          "point": [
+            1452,
+            724
+          ]
+        },
+        "background": {
+          "rgb": [
+            64,
+            86,
+            83
+          ],
+          "point": [
+            1452,
+            272
+          ]
+        },
+        "ratio": 3.493571523597248,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "backlog-scrollbar-hover_1600.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            169,
+            207,
+            196
+          ],
+          "point": [
+            1452,
+            724
+          ]
+        },
+        "background": {
+          "rgb": [
+            64,
+            86,
+            83
+          ],
+          "point": [
+            1452,
+            272
+          ]
+        },
+        "ratio": 4.640667622117327,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "records-timeline-last_1600.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            140,
+            184,
+            175
+          ],
+          "point": [
+            956,
+            618
+          ]
+        },
+        "background": {
+          "rgb": [
+            31,
+            34,
+            34
+          ],
+          "point": [
+            956,
+            366
+          ]
+        },
+        "ratio": 7.319896115482105,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "records-archive-long-end_1600.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            140,
+            184,
+            175
+          ],
+          "point": [
+            1466,
+            707
+          ]
+        },
+        "background": {
+          "rgb": [
+            31,
+            34,
+            34
+          ],
+          "point": [
+            1466,
+            374
+          ]
+        },
+        "ratio": 7.319896115482105,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "backlog-last_1920.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            131,
+            183,
+            173
+          ],
+          "point": [
+            1742,
+            869
+          ]
+        },
+        "background": {
+          "rgb": [
+            64,
+            86,
+            83
+          ],
+          "point": [
+            1742,
+            326
+          ]
+        },
+        "ratio": 3.493571523597248,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "backlog-scrollbar-hover_1920.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            169,
+            207,
+            196
+          ],
+          "point": [
+            1742,
+            869
+          ]
+        },
+        "background": {
+          "rgb": [
+            64,
+            86,
+            83
+          ],
+          "point": [
+            1742,
+            326
+          ]
+        },
+        "ratio": 4.640667622117327,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "records-timeline-last_1920.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            140,
+            184,
+            175
+          ],
+          "point": [
+            1147,
+            741
+          ]
+        },
+        "background": {
+          "rgb": [
+            31,
+            34,
+            34
+          ],
+          "point": [
+            1147,
+            440
+          ]
+        },
+        "ratio": 7.319896115482105,
+        "criterion": 3,
+        "passed": true
+      }
+    },
+    {
+      "capture": "records-archive-long-end_1920.png",
+      "method": "Direct sRGB screenshot samples at thumb center and unoccupied top of track",
+      "measurement": {
+        "role": "scrollbar thumb against track",
+        "foreground": {
+          "rgb": [
+            140,
+            184,
+            175
+          ],
+          "point": [
+            1759,
+            848
+          ]
+        },
+        "background": {
+          "rgb": [
+            31,
+            34,
+            34
+          ],
+          "point": [
+            1759,
+            448
+          ]
+        },
+        "ratio": 7.319896115482105,
+        "criterion": 3,
+        "passed": true
+      }
+    }
+  ],
+  "slider": [
+    {
+      "file": "settings-audio-min_1280.png",
+      "width": 1280,
+      "method": "sRGB screenshot. Track ROI is 40% of rail width. Compare modal group surface, interior rail and brightest continuous rail-boundary row. Thumb uses a solid interior ROI.",
+      "measures": [
+        {
+          "role": "track boundary on group surface",
+          "foreground": {
+            "rgb": [
+              184,
+              176,
+              158
+            ],
+            "roi": [
+              899,
+              271,
+              999,
+              272
+            ],
+            "matches": 100,
+            "samples": 100
+          },
+          "background": {
+            "rgb": [
+              34,
+              46,
+              49
+            ],
+            "roi": [
+              899,
+              261,
+              999,
+              262
+            ],
+            "matches": 100,
+            "samples": 100
+          },
+          "ratio": 6.480945731318156,
+          "criterion": 3,
+          "passed": true
+        },
+        {
+          "role": "thumb on interior rail",
+          "foreground": {
+            "rgb": [
+              140,
+              184,
+              175
+            ],
+            "roi": [
+              823,
+              263,
+              828,
+              270
+            ],
+            "matches": 16,
+            "samples": 35
+          },
+          "background": {
+            "rgb": [
+              30,
+              33,
+              33
+            ],
+            "roi": [
+              899,
+              275,
+              999,
+              276
+            ],
+            "matches": 82,
+            "samples": 100
+          },
+          "ratio": 7.407321333738296,
+          "criterion": 3,
+          "passed": true
+        },
+        {
+          "role": "thumb on group surface",
+          "foreground": {
+            "rgb": [
+              140,
+              184,
+              175
+            ],
+            "roi": [
+              823,
+              263,
+              828,
+              270
+            ],
+            "matches": 16,
+            "samples": 35
+          },
+          "background": {
+            "rgb": [
+              34,
+              46,
+              49
+            ],
+            "roi": [
+              899,
+              261,
+              999,
+              262
+            ],
+            "matches": 100,
+            "samples": 100
+          },
+          "ratio": 6.38008339100024,
+          "criterion": 3,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "file": "settings-audio-min_1600.png",
+      "width": 1600,
+      "method": "sRGB screenshot. Track ROI is 40% of rail width. Compare modal group surface, interior rail and brightest continuous rail-boundary row. Thumb uses a solid interior ROI.",
+      "measures": [
+        {
+          "role": "track boundary on group surface",
+          "foreground": {
+            "rgb": [
+              184,
+              176,
+              158
+            ],
+            "roi": [
+              1124,
+              338,
+              1248,
+              339
+            ],
+            "matches": 124,
+            "samples": 124
+          },
+          "background": {
+            "rgb": [
+              34,
+              46,
+              49
+            ],
+            "roi": [
+              1124,
+              330,
+              1248,
+              331
+            ],
+            "matches": 124,
+            "samples": 124
+          },
+          "ratio": 6.480945731318156,
+          "criterion": 3,
+          "passed": true
+        },
+        {
+          "role": "thumb on interior rail",
+          "foreground": {
+            "rgb": [
+              140,
+              184,
+              175
+            ],
+            "roi": [
+              1029,
+              332,
+              1034,
+              339
+            ],
+            "matches": 15,
+            "samples": 35
+          },
+          "background": {
+            "rgb": [
+              30,
+              33,
+              33
+            ],
+            "roi": [
+              1124,
+              344,
+              1248,
+              345
+            ],
+            "matches": 106,
+            "samples": 124
+          },
+          "ratio": 7.407321333738296,
+          "criterion": 3,
+          "passed": true
+        },
+        {
+          "role": "thumb on group surface",
+          "foreground": {
+            "rgb": [
+              140,
+              184,
+              175
+            ],
+            "roi": [
+              1029,
+              332,
+              1034,
+              339
+            ],
+            "matches": 15,
+            "samples": 35
+          },
+          "background": {
+            "rgb": [
+              34,
+              46,
+              49
+            ],
+            "roi": [
+              1124,
+              330,
+              1248,
+              331
+            ],
+            "matches": 124,
+            "samples": 124
+          },
+          "ratio": 6.38008339100024,
+          "criterion": 3,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "file": "settings-audio-min_1920.png",
+      "width": 1920,
+      "method": "sRGB screenshot. Track ROI is 40% of rail width. Compare modal group surface, interior rail and brightest continuous rail-boundary row. Thumb uses a solid interior ROI.",
+      "measures": [
+        {
+          "role": "track boundary on group surface",
+          "foreground": {
+            "rgb": [
+              184,
+              176,
+              158
+            ],
+            "roi": [
+              1349,
+              405,
+              1497,
+              406
+            ],
+            "matches": 148,
+            "samples": 148
+          },
+          "background": {
+            "rgb": [
+              34,
+              46,
+              49
+            ],
+            "roi": [
+              1349,
+              398,
+              1497,
+              399
+            ],
+            "matches": 148,
+            "samples": 148
+          },
+          "ratio": 6.480945731318156,
+          "criterion": 3,
+          "passed": true
+        },
+        {
+          "role": "thumb on interior rail",
+          "foreground": {
+            "rgb": [
+              140,
+              184,
+              175
+            ],
+            "roi": [
+              1235,
+              400,
+              1240,
+              407
+            ],
+            "matches": 18,
+            "samples": 35
+          },
+          "background": {
+            "rgb": [
+              30,
+              33,
+              33
+            ],
+            "roi": [
+              1349,
+              412,
+              1497,
+              413
+            ],
+            "matches": 102,
+            "samples": 148
+          },
+          "ratio": 7.407321333738296,
+          "criterion": 3,
+          "passed": true
+        },
+        {
+          "role": "thumb on group surface",
+          "foreground": {
+            "rgb": [
+              140,
+              184,
+              175
+            ],
+            "roi": [
+              1235,
+              400,
+              1240,
+              407
+            ],
+            "matches": 18,
+            "samples": 35
+          },
+          "background": {
+            "rgb": [
+              34,
+              46,
+              49
+            ],
+            "roi": [
+              1349,
+              398,
+              1497,
+              399
+            ],
+            "matches": 148,
+            "samples": 148
+          },
+          "ratio": 6.38008339100024,
+          "criterion": 3,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "capture": "settings-gameplay_1280.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/ScreenShakeRow/ScreenShakeToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        220,
+        236,
+        229
+      ],
+      "trackRGB": [
+        66,
+        112,
+        104
+      ],
+      "thumbPoint": [
+        1122,
+        351
+      ],
+      "trackPoint": [
+        1087,
+        351
+      ],
+      "ratio": 4.58035746639291,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay_1280.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/SkipUnreadRow/SkipUnreadToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        135,
+        145,
+        141
+      ],
+      "trackRGB": [
+        28,
+        42,
+        42
+      ],
+      "thumbPoint": [
+        1087,
+        281
+      ],
+      "trackPoint": [
+        1121,
+        281
+      ],
+      "ratio": 4.57212281517046,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay-reversed_1280.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/ScreenShakeRow/ScreenShakeToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        135,
+        145,
+        141
+      ],
+      "trackRGB": [
+        28,
+        42,
+        42
+      ],
+      "thumbPoint": [
+        1087,
+        351
+      ],
+      "trackPoint": [
+        1121,
+        351
+      ],
+      "ratio": 4.57212281517046,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay-reversed_1280.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/SkipUnreadRow/SkipUnreadToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        220,
+        236,
+        229
+      ],
+      "trackRGB": [
+        66,
+        112,
+        104
+      ],
+      "thumbPoint": [
+        1122,
+        281
+      ],
+      "trackPoint": [
+        1087,
+        281
+      ],
+      "ratio": 4.58035746639291,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay_1600.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/ScreenShakeRow/ScreenShakeToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        220,
+        236,
+        229
+      ],
+      "trackRGB": [
+        66,
+        112,
+        104
+      ],
+      "thumbPoint": [
+        1402,
+        438
+      ],
+      "trackPoint": [
+        1359,
+        438
+      ],
+      "ratio": 4.58035746639291,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay_1600.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/SkipUnreadRow/SkipUnreadToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        135,
+        145,
+        141
+      ],
+      "trackRGB": [
+        28,
+        42,
+        42
+      ],
+      "thumbPoint": [
+        1359,
+        351
+      ],
+      "trackPoint": [
+        1402,
+        351
+      ],
+      "ratio": 4.57212281517046,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay-reversed_1600.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/ScreenShakeRow/ScreenShakeToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        135,
+        145,
+        141
+      ],
+      "trackRGB": [
+        28,
+        42,
+        42
+      ],
+      "thumbPoint": [
+        1359,
+        438
+      ],
+      "trackPoint": [
+        1402,
+        438
+      ],
+      "ratio": 4.57212281517046,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay-reversed_1600.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/SkipUnreadRow/SkipUnreadToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        220,
+        236,
+        229
+      ],
+      "trackRGB": [
+        66,
+        112,
+        104
+      ],
+      "thumbPoint": [
+        1402,
+        351
+      ],
+      "trackPoint": [
+        1359,
+        351
+      ],
+      "ratio": 4.58035746639291,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay_1920.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/ScreenShakeRow/ScreenShakeToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        220,
+        236,
+        229
+      ],
+      "trackRGB": [
+        66,
+        112,
+        104
+      ],
+      "thumbPoint": [
+        1682,
+        526
+      ],
+      "trackPoint": [
+        1631,
+        526
+      ],
+      "ratio": 4.58035746639291,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay_1920.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/SkipUnreadRow/SkipUnreadToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        135,
+        145,
+        141
+      ],
+      "trackRGB": [
+        28,
+        42,
+        42
+      ],
+      "thumbPoint": [
+        1630,
+        421
+      ],
+      "trackPoint": [
+        1682,
+        421
+      ],
+      "ratio": 4.57212281517046,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay-reversed_1920.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/ScreenShakeRow/ScreenShakeToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        135,
+        145,
+        141
+      ],
+      "trackRGB": [
+        28,
+        42,
+        42
+      ],
+      "thumbPoint": [
+        1630,
+        526
+      ],
+      "trackPoint": [
+        1682,
+        526
+      ],
+      "ratio": 4.57212281517046,
+      "criterion": 3,
+      "passed": true
+    },
+    {
+      "capture": "settings-gameplay-reversed_1920.png",
+      "path": "VNCanvas/ModalLayer/SettingsModal/Panel/Body/ContentArea/GameplayContent/SkipUnreadRow/SkipUnreadToggle/M13_SwitchTrack/Thumb",
+      "thumbRGB": [
+        220,
+        236,
+        229
+      ],
+      "trackRGB": [
+        66,
+        112,
+        104
+      ],
+      "thumbPoint": [
+        1682,
+        421
+      ],
+      "trackPoint": [
+        1631,
+        421
+      ],
+      "ratio": 4.58035746639291,
+      "criterion": 3,
+      "passed": true
+    }
+  ],
+  "pairedRoleSummary": {
+    "text": {
+      "count": 4436,
+      "minimum": 4.522601666641614
+    },
+    "icon": {
+      "count": 263,
+      "minimum": 3.0194533681196742
+    }
+  },
+  "review": [],
+  "rawTextSamples": "evidence-local/b-delivery/paired_text_contrast.json",
+  "rawTextSamplesSha256": "cfd4a1e61d0ebe5d695c1a04eb47746744bdf3ae482db5372109c3c121375d20",
+  "method": "IEC sRGB relative luminance. Use matched background pixel and worst detected source-colored interior. For thin text use sampled or nominal source against paired backdrop and visual inspection. Discrete review candidates require contextual adjudication."
+}

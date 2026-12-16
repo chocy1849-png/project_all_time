@@ -1,0 +1,117 @@
+[
+  {
+    "file": "settings-audio-min_1280.png",
+    "width": 1280,
+    "method": "sRGB screenshot. Track ROI is 40% of rail width. Compare modal group surface, interior rail and brightest continuous rail-boundary row. Thumb uses a solid interior ROI.",
+    "measures": [
+      {
+        "role": "track boundary on group surface",
+        "foreground": {
+          "rgb": [
+            102,
+            94,
+            83
+          ],
+          "roi": [
+            899,
+            272,
+            999,
+            273
+          ],
+          "matches": 91,
+          "samples": 100
+        },
+        "background": {
+          "rgb": [
+            34,
+            46,
+            49
+          ],
+          "roi": [
+            899,
+            261,
+            999,
+            262
+          ],
+          "matches": 100,
+          "samples": 100
+        },
+        "ratio": 2.1893440462025704,
+        "criterion": 3,
+        "passed": false
+      },
+      {
+        "role": "thumb on interior rail",
+        "foreground": {
+          "rgb": [
+            140,
+            184,
+            175
+          ],
+          "roi": [
+            823,
+            263,
+            828,
+            270
+          ],
+          "matches": 16,
+          "samples": 35
+        },
+        "background": {
+          "rgb": [
+            30,
+            33,
+            33
+          ],
+          "roi": [
+            899,
+            275,
+            999,
+            276
+          ],
+          "matches": 82,
+          "samples": 100
+        },
+        "ratio": 7.407321333738296,
+        "criterion": 3,
+        "passed": true
+      },
+      {
+        "role": "thumb on group surface",
+        "foreground": {
+          "rgb": [
+            140,
+            184,
+            175
+          ],
+          "roi": [
+            823,
+            263,
+            828,
+            270
+          ],
+          "matches": 16,
+          "samples": 35
+        },
+        "background": {
+          "rgb": [
+            34,
+            46,
+            49
+          ],
+          "roi": [
+            899,
+            261,
+            999,
+            262
+          ],
+          "matches": 100,
+          "samples": 100
+        },
+        "ratio": 6.38008339100024,
+        "criterion": 3,
+        "passed": true
+      }
+    ]
+  }
+]

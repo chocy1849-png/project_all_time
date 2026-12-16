@@ -1,0 +1,3995 @@
+[
+  {
+    "id": "backlog-empty",
+    "width": 1280,
+    "visibleLabelCount": 16,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-empty",
+    "width": 1600,
+    "visibleLabelCount": 16,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-empty",
+    "width": 1920,
+    "visibleLabelCount": 16,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-first",
+    "width": 1280,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "source": "QA 006 — 오래된 기록을 다시 읽는 긴 문장입니다. Ctrl / Right Control · 1920 × 1080\n두 번째 줄의 문장과 날짜 2026-12-16.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 273.74969482421875,
+          "y": 111.04071044921875,
+          "width": 668.5100708007812,
+          "height": 47.38130187988281
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 273.5999755859375,
+          "y": 108.26795959472656,
+          "width": 839.2000732421875,
+          "height": 52.66667175292969
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 108.7999267578125,
+          "y": 121.60000610351562,
+          "width": 1028.800048828125,
+          "height": 396.8000183105469
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-first",
+    "width": 1600,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "source": "QA 006 — 오래된 기록을 다시 읽는 긴 문장입니다. Ctrl / Right Control · 1920 × 1080\n두 번째 줄의 문장과 날짜 2026-12-16.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 342.1871643066406,
+          "y": 138.79925537109375,
+          "width": 835.6375732421875,
+          "height": 59.22663879394531
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 341.9999694824219,
+          "y": 135.33334350585938,
+          "width": 1049.0,
+          "height": 65.83332824707031
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 136.0,
+          "y": 152.0,
+          "width": 1286.0,
+          "height": 496.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-first",
+    "width": 1920,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "source": "QA 006 — 오래된 기록을 다시 읽는 긴 문장입니다. Ctrl / Right Control · 1920 × 1080\n두 번째 줄의 문장과 날짜 2026-12-16.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 410.62457275390625,
+          "y": 166.56106567382812,
+          "width": 1002.7650756835938,
+          "height": 71.07196044921875
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 410.39996337890625,
+          "y": 162.40194702148438,
+          "width": 1258.800048828125,
+          "height": 79.0
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 163.199951171875,
+          "y": 182.39996337890625,
+          "width": 1543.2000732421875,
+          "height": 595.2000122070312
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-last",
+    "width": 1280,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-last",
+    "width": 1600,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-last",
+    "width": 1920,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-middle",
+    "width": 1280,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "source": "QA 198 — 오래된 기록을 다시 읽는 긴 문장입니다. Ctrl / Right Control · 1920 × 1080\n두 번째 줄의 문장과 날짜 2026-12-16.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 273.74969482421875,
+          "y": 494.7554931640625,
+          "width": 665.8147583007812,
+          "height": 47.3814697265625
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 273.5999755859375,
+          "y": 491.9833679199219,
+          "width": 839.2000732421875,
+          "height": 52.666656494140625
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 108.7999267578125,
+          "y": 121.60000610351562,
+          "width": 1028.800048828125,
+          "height": 396.8000183105469
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-middle",
+    "width": 1600,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "source": "QA 198 — 오래된 기록을 다시 읽는 긴 문장입니다. Ctrl / Right Control · 1920 × 1080\n두 번째 줄의 문장과 날짜 2026-12-16.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 342.1871643066406,
+          "y": 618.4443359375,
+          "width": 832.2684326171875,
+          "height": 59.22686767578125
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 341.9999694824219,
+          "y": 614.9791870117188,
+          "width": 1049.0,
+          "height": 65.83331298828125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 136.0,
+          "y": 152.0,
+          "width": 1286.0,
+          "height": 496.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-middle",
+    "width": 1920,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/BacklogModal/Panel/Reader/ScrollView/Viewport/Content/BacklogItem(Clone)/DialogueText",
+        "source": "QA 198 — 오래된 기록을 다시 읽는 긴 문장입니다. Ctrl / Right Control · 1920 × 1080\n두 번째 줄의 문장과 날짜 2026-12-16.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 410.62457275390625,
+          "y": 742.1351318359375,
+          "width": 998.7221069335938,
+          "height": 71.072265625
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 410.39996337890625,
+          "y": 737.9769287109375,
+          "width": 1258.800048828125,
+          "height": 79.0
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 163.199951171875,
+          "y": 182.39996337890625,
+          "width": 1543.2000732421875,
+          "height": 595.2000122070312
+        }
+      }
+    ]
+  },
+  {
+    "id": "backlog-reopen",
+    "width": 1280,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-reopen",
+    "width": 1600,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-reopen",
+    "width": 1920,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-scrollbar-hover",
+    "width": 1280,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-scrollbar-hover",
+    "width": 1600,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-scrollbar-hover",
+    "width": 1920,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1,
+      "Pretendard-SemiBold SDF": 15,
+      "Pretendard-Regular SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 15,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-short",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-SemiBold SDF": 11,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 11,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-short",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-SemiBold SDF": 11,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 11,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "backlog-short",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-SemiBold SDF": 11,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 11,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "common-pressed",
+    "width": 1280,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "common-pressed",
+    "width": 1600,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "common-pressed",
+    "width": 1920,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-bright",
+    "width": 1280,
+    "visibleLabelCount": 2,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-bright",
+    "width": 1600,
+    "visibleLabelCount": 2,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-bright",
+    "width": 1920,
+    "visibleLabelCount": 2,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-hidden",
+    "width": 1280,
+    "visibleLabelCount": 0,
+    "observedFontSets": {},
+    "observedMaterialTextureSets": {},
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-hidden",
+    "width": 1600,
+    "visibleLabelCount": 0,
+    "observedFontSets": {},
+    "observedMaterialTextureSets": {},
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-hidden",
+    "width": 1920,
+    "visibleLabelCount": 0,
+    "observedFontSets": {},
+    "observedMaterialTextureSets": {},
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu-dark",
+    "width": 1280,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu-dark",
+    "width": 1600,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu-dark",
+    "width": 1920,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu-hover",
+    "width": 1280,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu-hover",
+    "width": 1600,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu-hover",
+    "width": 1920,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu",
+    "width": 1280,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu",
+    "width": 1600,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-menu",
+    "width": 1920,
+    "visibleLabelCount": 11,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-narration",
+    "width": 1280,
+    "visibleLabelCount": 1,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-narration",
+    "width": 1600,
+    "visibleLabelCount": 1,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-narration",
+    "width": 1920,
+    "visibleLabelCount": 1,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 1
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 1
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-return",
+    "width": 1280,
+    "visibleLabelCount": 16,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 6,
+      "Pretendard-Medium SDF": 8
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-return",
+    "width": 1600,
+    "visibleLabelCount": 16,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 6,
+      "Pretendard-Medium SDF": 8
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay-return",
+    "width": 1920,
+    "visibleLabelCount": 16,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "M12_Title_Korean_SDF": 6,
+      "Pretendard-Medium SDF": 8
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay",
+    "width": 1280,
+    "visibleLabelCount": 2,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay",
+    "width": 1600,
+    "visibleLabelCount": 2,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "gameplay",
+    "width": 1920,
+    "visibleLabelCount": 2,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-auto",
+    "width": 1280,
+    "visibleLabelCount": 30,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-auto",
+    "width": 1600,
+    "visibleLabelCount": 30,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-auto",
+    "width": 1920,
+    "visibleLabelCount": 30,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-manual-first",
+    "width": 1280,
+    "visibleLabelCount": 33,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-manual-first",
+    "width": 1600,
+    "visibleLabelCount": 33,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-manual-first",
+    "width": 1920,
+    "visibleLabelCount": 33,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-manual-last",
+    "width": 1280,
+    "visibleLabelCount": 33,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-manual-last",
+    "width": 1600,
+    "visibleLabelCount": 33,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-manual-last",
+    "width": 1920,
+    "visibleLabelCount": 33,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-quick-populated",
+    "width": 1280,
+    "visibleLabelCount": 21,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-quick-populated",
+    "width": 1600,
+    "visibleLabelCount": 21,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-quick-populated",
+    "width": 1920,
+    "visibleLabelCount": 21,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-quick",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-quick",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "load-quick",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements-earned",
+    "width": 1280,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements-earned",
+    "width": 1600,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements-earned",
+    "width": 1920,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements-hidden-focus",
+    "width": 1280,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 13,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 13,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements-hidden-focus",
+    "width": 1600,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 13,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 13,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements-hidden-focus",
+    "width": 1920,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 13,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 13,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements",
+    "width": 1280,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements",
+    "width": 1600,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-achievements",
+    "width": 1920,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 15,
+      "Pretendard-SemiBold SDF": 14,
+      "Pretendard-Medium SDF": 12
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 14,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-category-focus",
+    "width": 1280,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-category-focus",
+    "width": 1600,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-category-focus",
+    "width": 1920,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-detail",
+    "width": 1280,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-detail",
+    "width": 1600,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-detail",
+    "width": 1920,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-long-end",
+    "width": 1280,
+    "visibleLabelCount": 31,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "source": "QA 01 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 02 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 03 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 04 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 05 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 06 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 07 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 08 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 09 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 10 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 11 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 12 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 13 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 14 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 15 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 16 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 17 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 18 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 19 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 20 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 21 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 22 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 23 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 24 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 25 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 26 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 27 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 28 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 29 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 30 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 31 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 32 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 607.4969482421875,
+          "y": 100.0657958984375,
+          "width": 353.166015625,
+          "height": 982.042724609375
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 607.2001342773438,
+          "y": 100.00004577636719,
+          "width": 559.9999389648438,
+          "height": 983.6533813476562
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 607.2001342773438,
+          "y": 99.9999771118164,
+          "width": 559.9999389648438,
+          "height": 334.4000244140625
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long-end",
+    "width": 1600,
+    "visibleLabelCount": 31,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "source": "QA 01 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 02 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 03 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 04 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 05 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 06 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 07 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 08 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 09 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 10 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 11 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 12 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 13 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 14 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 15 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 16 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 17 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 18 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 19 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 20 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 21 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 22 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 23 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 24 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 25 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 26 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 27 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 28 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 29 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 30 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 31 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 32 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 759.3712158203125,
+          "y": 125.0821533203125,
+          "width": 441.45751953125,
+          "height": 1227.55322265625
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 759.0000610351562,
+          "y": 124.99995422363281,
+          "width": 699.9999389648438,
+          "height": 1229.5665283203125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 759.0000610351562,
+          "y": 125.0,
+          "width": 699.9999389648438,
+          "height": 418.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long-end",
+    "width": 1920,
+    "visibleLabelCount": 31,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "source": "QA 01 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 02 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 03 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 04 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 05 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 06 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 07 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 08 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 09 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 10 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 11 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 12 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 13 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 14 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 15 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 16 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 17 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 18 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 19 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 20 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 21 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 22 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 23 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 24 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 25 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 26 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 27 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 28 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 29 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 30 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 31 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 32 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 911.2454223632812,
+          "y": 150.09857177734375,
+          "width": 529.7489624023438,
+          "height": 1473.06396484375
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 910.8001098632812,
+          "y": 149.99993896484375,
+          "width": 839.9999389648438,
+          "height": 1475.47998046875
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 910.8001098632812,
+          "y": 149.99998474121094,
+          "width": 839.9999389648438,
+          "height": 501.5999755859375
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long",
+    "width": 1280,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "source": "QA 01 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 02 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 03 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 04 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 05 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 06 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 07 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 08 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 09 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 10 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 11 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 12 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 13 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 14 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 15 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 16 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 17 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 18 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 19 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 20 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 21 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 22 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 23 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 24 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 25 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 26 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 27 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 28 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 29 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 30 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 31 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 32 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 607.4969482421875,
+          "y": -667.200927734375,
+          "width": 353.166015625,
+          "height": 982.0426635742188
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 607.2001342773438,
+          "y": -667.2667236328125,
+          "width": 559.9999389648438,
+          "height": 983.6533203125
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 607.2001342773438,
+          "y": 99.9999771118164,
+          "width": 559.9999389648438,
+          "height": 334.4000244140625
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long",
+    "width": 1600,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "source": "QA 01 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 02 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 03 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 04 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 05 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 06 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 07 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 08 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 09 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 10 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 11 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 12 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 13 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 14 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 15 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 16 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 17 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 18 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 19 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 20 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 21 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 22 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 23 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 24 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 25 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 26 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 27 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 28 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 29 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 30 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 31 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 32 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 759.3712158203125,
+          "y": -834.0010986328125,
+          "width": 441.45751953125,
+          "height": 1227.55322265625
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 759.0000610351562,
+          "y": -834.0833129882812,
+          "width": 699.9999389648438,
+          "height": 1229.566650390625
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 759.0000610351562,
+          "y": 125.0,
+          "width": 699.9999389648438,
+          "height": 418.0
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-long",
+    "width": 1920,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": [
+      {
+        "path": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/DetailPane/ArchiveDetail/DetailRoot/UnlockedContent/M13_BodyScroll/Viewport/Content/Body",
+        "source": "QA 01 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 02 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 03 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 04 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 05 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 06 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 07 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 08 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 09 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 10 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 11 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 12 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 13 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 14 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 15 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 16 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 17 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 18 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 19 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 20 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 21 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 22 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 23 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 24 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 25 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 26 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 27 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 28 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 29 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 30 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 31 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.\n\nQA 32 — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control.",
+        "glyphBounds": {
+          "serializedVersion": "2",
+          "x": 911.2454223632812,
+          "y": -1000.8013916015625,
+          "width": 529.7489624023438,
+          "height": 1473.06396484375
+        },
+        "bounds": {
+          "serializedVersion": "2",
+          "x": 910.8001098632812,
+          "y": -1000.9000244140625,
+          "width": 839.9999389648438,
+          "height": 1475.47998046875
+        },
+        "mask": {
+          "serializedVersion": "2",
+          "x": 910.8001098632812,
+          "y": 149.99998474121094,
+          "width": 839.9999389648438,
+          "height": 501.5999755859375
+        }
+      }
+    ]
+  },
+  {
+    "id": "records-archive-switch",
+    "width": 1280,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-switch",
+    "width": 1600,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive-switch",
+    "width": 1920,
+    "visibleLabelCount": 34,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive",
+    "width": 1280,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 11,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 11,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive",
+    "width": 1600,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 11,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 11,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-archive",
+    "width": 1920,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 11,
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 11,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-locked",
+    "width": 1280,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 16,
+      "Pretendard-SemiBold SDF": 12,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 12,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-locked",
+    "width": 1600,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 16,
+      "Pretendard-SemiBold SDF": 12,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 12,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-locked",
+    "width": 1920,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 16,
+      "Pretendard-SemiBold SDF": 12,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 12,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-unlocked",
+    "width": 1280,
+    "visibleLabelCount": 22,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 11,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 11,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-unlocked",
+    "width": 1600,
+    "visibleLabelCount": 22,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 11,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 11,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-unlocked",
+    "width": 1920,
+    "visibleLabelCount": 22,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 11,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 11,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-viewer",
+    "width": 1280,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 5,
+      "Pretendard-Medium SDF": 12,
+      "Pretendard-SemiBold SDF": 8
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-viewer",
+    "width": 1600,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 5,
+      "Pretendard-Medium SDF": 12,
+      "Pretendard-SemiBold SDF": 8
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery-viewer",
+    "width": 1920,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 5,
+      "Pretendard-Medium SDF": 12,
+      "Pretendard-SemiBold SDF": 8
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery",
+    "width": 1280,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 16,
+      "Pretendard-SemiBold SDF": 12,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 12,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery",
+    "width": 1600,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 16,
+      "Pretendard-SemiBold SDF": 12,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 12,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-gallery",
+    "width": 1920,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 16,
+      "Pretendard-SemiBold SDF": 12,
+      "Pretendard-Regular SDF": 4
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 12,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 4
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-focus",
+    "width": 1280,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-focus",
+    "width": 1600,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-focus",
+    "width": 1920,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-last",
+    "width": 1280,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-last",
+    "width": 1600,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-last",
+    "width": 1920,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-replay",
+    "width": 1280,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-replay",
+    "width": 1600,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline-replay",
+    "width": 1920,
+    "visibleLabelCount": 53,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 22,
+      "Pretendard-SemiBold SDF": 23
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 22,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 23
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline",
+    "width": 1280,
+    "visibleLabelCount": 25,
+    "observedFontSets": {
+      "Pretendard-SemiBold SDF": 10,
+      "Pretendard-Regular SDF": 6,
+      "Pretendard-Medium SDF": 9
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 10,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 9
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline",
+    "width": 1600,
+    "visibleLabelCount": 33,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 12,
+      "Pretendard-SemiBold SDF": 13
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 13
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "records-timeline",
+    "width": 1920,
+    "visibleLabelCount": 33,
+    "observedFontSets": {
+      "Pretendard-Regular SDF": 8,
+      "Pretendard-Medium SDF": 12,
+      "Pretendard-SemiBold SDF": 13
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 8,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 12,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 13
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-auto",
+    "width": 1280,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-auto",
+    "width": 1600,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-auto",
+    "width": 1920,
+    "visibleLabelCount": 32,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 17,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 6
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 17,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 6
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-invalid",
+    "width": 1280,
+    "visibleLabelCount": 43,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 15
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [
+      {
+        "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/NormalMetadataRoot/SceneTitleText",
+        "source": "QA — 아주 긴 장면 제목 · M5 Technical Checkpoint A/B · 2026-12-16 · 우리가 만났던 모든 시대",
+        "resolved": "QA — 아주 긴 장면 제목 · M5 Technical Check",
+        "fonts": "Pretendard-Medium SDF"
+      }
+    ],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-invalid",
+    "width": 1600,
+    "visibleLabelCount": 43,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 15
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [
+      {
+        "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/NormalMetadataRoot/SceneTitleText",
+        "source": "QA — 아주 긴 장면 제목 · M5 Technical Checkpoint A/B · 2026-12-16 · 우리가 만났던 모든 시대",
+        "resolved": "QA — 아주 긴 장면 제목 · M5 Technical Check",
+        "fonts": "Pretendard-Medium SDF"
+      }
+    ],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-invalid",
+    "width": 1920,
+    "visibleLabelCount": 43,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 15
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [
+      {
+        "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/NormalMetadataRoot/SceneTitleText",
+        "source": "QA — 아주 긴 장면 제목 · M5 Technical Checkpoint A/B · 2026-12-16 · 우리가 만났던 모든 시대",
+        "resolved": "QA — 아주 긴 장면 제목 · M5 Technical Check",
+        "fonts": "Pretendard-Medium SDF"
+      }
+    ],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-long-selected",
+    "width": 1280,
+    "visibleLabelCount": 43,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 15
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [
+      {
+        "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/NormalMetadataRoot/SceneTitleText",
+        "source": "QA — 아주 긴 장면 제목 · M5 Technical Checkpoint A/B · 2026-12-16 · 우리가 만났던 모든 시대",
+        "resolved": "QA — 아주 긴 장면 제목 · M5 Technical Check",
+        "fonts": "Pretendard-Medium SDF"
+      }
+    ],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-long-selected",
+    "width": 1600,
+    "visibleLabelCount": 43,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 15
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [
+      {
+        "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/NormalMetadataRoot/SceneTitleText",
+        "source": "QA — 아주 긴 장면 제목 · M5 Technical Checkpoint A/B · 2026-12-16 · 우리가 만났던 모든 시대",
+        "resolved": "QA — 아주 긴 장면 제목 · M5 Technical Check",
+        "fonts": "Pretendard-Medium SDF"
+      }
+    ],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-long-selected",
+    "width": 1920,
+    "visibleLabelCount": 43,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 15
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 15
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [
+      {
+        "path": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/SlotContainer/VNSaveSlotItem(Clone)/NormalMetadataRoot/SceneTitleText",
+        "source": "QA — 아주 긴 장면 제목 · M5 Technical Checkpoint A/B · 2026-12-16 · 우리가 만났던 모든 시대",
+        "resolved": "QA — 아주 긴 장면 제목 · M5 Technical Check",
+        "fonts": "Pretendard-Medium SDF"
+      }
+    ],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-manual-populated",
+    "width": 1280,
+    "visibleLabelCount": 38,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-manual-populated",
+    "width": 1600,
+    "visibleLabelCount": 38,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-manual-populated",
+    "width": 1920,
+    "visibleLabelCount": 38,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-manual",
+    "width": 1280,
+    "visibleLabelCount": 35,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-manual",
+    "width": 1600,
+    "visibleLabelCount": 35,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-manual",
+    "width": 1920,
+    "visibleLabelCount": 35,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 18,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 18,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-overwrite",
+    "width": 1280,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 21,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 21,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-overwrite",
+    "width": 1600,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 21,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 21,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-overwrite",
+    "width": 1920,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 21,
+      "Pretendard-SemiBold SDF": 8,
+      "Pretendard-Regular SDF": 10
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 21,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 8,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 10
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-quick",
+    "width": 1280,
+    "visibleLabelCount": 23,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-quick",
+    "width": 1600,
+    "visibleLabelCount": 23,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "save-quick",
+    "width": 1920,
+    "visibleLabelCount": 23,
+    "observedFontSets": {
+      "M10_Prologue_Static_Korean": 2,
+      "Pretendard-Medium SDF": 13,
+      "Pretendard-SemiBold SDF": 3,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 2,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 3,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-max",
+    "width": 1280,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-max",
+    "width": 1600,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-max",
+    "width": 1920,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-mid",
+    "width": 1280,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-mid",
+    "width": 1600,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-mid",
+    "width": 1920,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-min",
+    "width": 1280,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-min",
+    "width": 1600,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio-min",
+    "width": 1920,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio",
+    "width": 1280,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio",
+    "width": 1600,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-audio",
+    "width": 1920,
+    "visibleLabelCount": 24,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 10,
+      "Pretendard-SemiBold SDF": 9,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 10,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 9,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-conflict",
+    "width": 1280,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-conflict",
+    "width": 1600,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-conflict",
+    "width": 1920,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-controls",
+    "width": 1280,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-controls",
+    "width": 1600,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-controls",
+    "width": 1920,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-disabled",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-disabled",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-disabled",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-display",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-display",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-display",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-dropdown",
+    "width": 1280,
+    "visibleLabelCount": 20,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-dropdown",
+    "width": 1600,
+    "visibleLabelCount": 20,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-dropdown",
+    "width": 1920,
+    "visibleLabelCount": 20,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-gameplay-reversed",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-gameplay-reversed",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-gameplay-reversed",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-gameplay",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-gameplay",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-gameplay",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 5
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 5
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-guide",
+    "width": 1280,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-guide",
+    "width": 1600,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-guide",
+    "width": 1920,
+    "visibleLabelCount": 26,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 7
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 7
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-listening",
+    "width": 1280,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-listening",
+    "width": 1600,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-listening",
+    "width": 1920,
+    "visibleLabelCount": 40,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 2
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 2
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-readonly",
+    "width": 1280,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-readonly",
+    "width": 1600,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-readonly",
+    "width": 1920,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-rebind-cancel",
+    "width": 1280,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-rebind-cancel",
+    "width": 1600,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-rebind-cancel",
+    "width": 1920,
+    "visibleLabelCount": 41,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 33,
+      "Pretendard-SemiBold SDF": 5,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 33,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 5,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-max",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-max",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-max",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-mid",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-mid",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-mid",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-min",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-min",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text-min",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text",
+    "width": 1280,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text",
+    "width": 1600,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "settings-text",
+    "width": 1920,
+    "visibleLabelCount": 18,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 8,
+      "Pretendard-SemiBold SDF": 7,
+      "Pretendard-Regular SDF": 3
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 8,
+      "Pretendard - SemiBold Material/Pretendard - SemiBold Atlas": 7,
+      "Pretendard - Regular Material/Pretendard - Regular Atlas": 3
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-continue",
+    "width": 1280,
+    "visibleLabelCount": 13,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-continue",
+    "width": 1600,
+    "visibleLabelCount": 13,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-continue",
+    "width": 1920,
+    "visibleLabelCount": 13,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 13
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 13
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-hover",
+    "width": 1280,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-hover",
+    "width": 1600,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-hover",
+    "width": 1920,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-quit",
+    "width": 1280,
+    "visibleLabelCount": 19,
+    "observedFontSets": {
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 16
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 3,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-quit",
+    "width": 1600,
+    "visibleLabelCount": 19,
+    "observedFontSets": {
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 16
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 3,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-quit",
+    "width": 1920,
+    "visibleLabelCount": 19,
+    "observedFontSets": {
+      "M12_Title_Korean_SDF": 3,
+      "Pretendard-Medium SDF": 16
+    },
+    "observedMaterialTextureSets": {
+      "Noto Sans CJK KR - Thin Material/Noto Sans CJK KR - Thin Atlas": 3,
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 16
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-unavailable-critical-service",
+    "width": 1280,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-unavailable-critical-service",
+    "width": 1600,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title-unavailable-critical-service",
+    "width": 1920,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title",
+    "width": 1280,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title",
+    "width": 1600,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  },
+  {
+    "id": "title",
+    "width": 1920,
+    "visibleLabelCount": 14,
+    "observedFontSets": {
+      "Pretendard-Medium SDF": 14
+    },
+    "observedMaterialTextureSets": {
+      "Pretendard - Medium Material/Pretendard - Medium Atlas": 14
+    },
+    "resolvedUnicodeMismatches": [],
+    "candidateSubstitutions": [],
+    "visibleMeshContainmentCandidates": []
+  }
+]

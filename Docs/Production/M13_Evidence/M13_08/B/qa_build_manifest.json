@@ -1,0 +1,1708 @@
+{
+  "company": "ProjectAllTime_M13_08A_QA",
+  "product": "QA_c7388df84fd84b2eb7a158b44a31a480",
+  "target": "StandaloneWindows64",
+  "buildReport": "[M13-08A] BuildReport Succeeded; errors=0; warnings=486; started=2026-12-16T06:19:30.1643688; ended=2026-12-16T06:19:49.1296727; target=StandaloneWindows64; options=ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development; backend=Mono2x; guid=fa1a0f4fa363470696a084c22fae0127; company=ProjectAllTime_M13_08A_QA; product=QA_c7388df84fd84b2eb7a158b44a31a480; bytes=447788719",
+  "files": [
+    {
+      "path": "D3D12/D3D12Core.dll",
+      "bytes": 4725304,
+      "sha256": "625BD40005B1C3708695D5256ECF230D278E6B8EDBA5A88AF70F3D91324F3052"
+    },
+    {
+      "path": "D3D12/d3d12SDKLayers.dll",
+      "bytes": 4930104,
+      "sha256": "C0730CC70D3250D3DE19C04C17845BA9E70EECAF502D684D1409195EBC5B5959"
+    },
+    {
+      "path": "DirectML.Debug.dll",
+      "bytes": 2148896,
+      "sha256": "2EAE69C472923D97413DF8B674A27F062BEB80E77EE0F5AB805DAE58D7C38E14"
+    },
+    {
+      "path": "DirectML.dll",
+      "bytes": 14021152,
+      "sha256": "5AB77CC5DB8E1544D386FD28586598317DA8DCBEF098FB86D8D8A60E739E0E5D"
+    },
+    {
+      "path": "M13_08A_QA_Data/app.info",
+      "bytes": 61,
+      "sha256": "39D11C3AD2AEEBB38E31EE378B0DCDC87225C682186E3AF39FC00D29DF2AFB88"
+    },
+    {
+      "path": "M13_08A_QA_Data/boot.config",
+      "bytes": 418,
+      "sha256": "54A1DD568D242A27D4D5F1E2A9BEBB52395735B29ADD6FFBDF0554712FA0774C"
+    },
+    {
+      "path": "M13_08A_QA_Data/globalgamemanagers",
+      "bytes": 271556,
+      "sha256": "D194B0B416B2FC554DF793BA2B9700A5B0EDA4612FABA3E75FE32D1FE705010C"
+    },
+    {
+      "path": "M13_08A_QA_Data/globalgamemanagers.assets",
+      "bytes": 1302356,
+      "sha256": "A8261ECFB9CC23EF3588D0E82E2E62329F6AB89EE2866438E669F8D2234BA898"
+    },
+    {
+      "path": "M13_08A_QA_Data/globalgamemanagers.assets.resS",
+      "bytes": 5718240,
+      "sha256": "9D5CD592A38D46BD823A36366B1F5B84CF0A2B3ACE58DEC6A6374CA0D50FE6EC"
+    },
+    {
+      "path": "M13_08A_QA_Data/level0",
+      "bytes": 646108,
+      "sha256": "1013FB05DC761A4C60A84BE9ED87CBADF01B6D214DD605F24E3A927A6665A413"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Assembly-CSharp.dll",
+      "bytes": 581120,
+      "sha256": "F1C489B8DDB65832362A97FC9C1188DE10413163068912D60E5EECFFE11E3F2F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Assembly-CSharp.pdb",
+      "bytes": 240896,
+      "sha256": "52E87DDDD693F0F9EAB5C341E3105389099A38EE83CF91E8D415D90B72B53C49"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Microsoft.CSharp.dll",
+      "bytes": 301568,
+      "sha256": "144A06F84D540075AFFFB3D5206864E2031531A787BE5F3B2A3C36F237ACB894"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Mono.Security.dll",
+      "bytes": 241152,
+      "sha256": "618009319DBF3AE374F9B5DC0D0522E1E1BDD172200C120A5471747B7991A584"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/mscorlib.dll",
+      "bytes": 4632064,
+      "sha256": "6C76E06E6D44CF0F39BF59E6A90770968B70093AD4C1572DFBC5E46E431C5FBF"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/netstandard.dll",
+      "bytes": 90112,
+      "sha256": "6AE62E082DC494A2433984177F60CA4DB5FAE69B1F360A8B33754172B310B8C5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Newtonsoft.Json.dll",
+      "bytes": 691712,
+      "sha256": "A56146202232958F46BD6A28B5A7DA166AEA123EE0D646735A46E5C341DFBF1F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Newtonsoft.Json.pdb",
+      "bytes": 2174464,
+      "sha256": "17CBAB4D4207187ED94173C0D59D7A39FABED7C9035B73634C1F02188DD60168"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Buffers.dll",
+      "bytes": 4608,
+      "sha256": "762F8FDBE975E05B76BE5FE996C53CE7C75E4A2830F2F50B02A5948EF6BA0AEB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.ComponentModel.Composition.dll",
+      "bytes": 257024,
+      "sha256": "0C3E81771A5FE9657BEA02887996DE72606C3CB247E4FBE413F743F40E2AF244"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Configuration.dll",
+      "bytes": 124928,
+      "sha256": "04907729E87A101E62D3A5C93CFA16688BEE745D05440D6DAA0C541964BE27AB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Core.dll",
+      "bytes": 1113088,
+      "sha256": "A5E7D47313DA0ECA0B92A901A30498F5E970916FAF63B70B74DD62B09760ED72"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Data.DataSetExtensions.dll",
+      "bytes": 29696,
+      "sha256": "498F14C37D83F946A47A79E01DE777E62F269EE9C3820F2026B59AB1C1B9222F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Data.dll",
+      "bytes": 2125312,
+      "sha256": "427478545CE66B632414CA838088EA073F250ED16B21C70005F48CB571350E47"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.dll",
+      "bytes": 2641920,
+      "sha256": "7019D6B6DBFA07CF30F62E7D3CCB969F70CBF001FD72112938FFB535C7F75D81"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Drawing.dll",
+      "bytes": 489984,
+      "sha256": "E182E688223ACEDB8135227E8FBFF17D5ED22F47F81141AA9CB96EF1AB9926FC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.EnterpriseServices.dll",
+      "bytes": 44544,
+      "sha256": "84AF394AD863E31407EB2B9555CA7E96A9F1966630F5D7F0EEC54F0011F6BABC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.IO.Compression.dll",
+      "bytes": 114688,
+      "sha256": "80421A67B4162A5F1B4AAD6A8327C6D1FB4B04DEDD39DAE14A770B812594FAE2"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.IO.Compression.FileSystem.dll",
+      "bytes": 18432,
+      "sha256": "2730D2A27F9362259A406EA14727E5F0A71BC21A6825BE94F8623A84BD9F9C79"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Memory.dll",
+      "bytes": 4608,
+      "sha256": "C4F030A2CBA7DA7CDCF493257C24560E203D355904AEE490D645A935842F834A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Net.Http.dll",
+      "bytes": 122880,
+      "sha256": "3CD3AC19050D5031C13644CD87958AD8029B79CE16C7747FAF3D0542E7FB45A3"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Numerics.dll",
+      "bytes": 119296,
+      "sha256": "AC9224B32355A09F09B706CAB568384F64CF8116825C5911CEF1E13221C61C38"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Runtime.dll",
+      "bytes": 12288,
+      "sha256": "E0A7334B7BA419AAAB6BD3BB6992D693E689341A9178172C9BF99C2AA6A085BD"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Runtime.Serialization.dll",
+      "bytes": 934400,
+      "sha256": "1152EF687DBE39E0CCB6B9A68F6501004415A729072DF29ABAB3BC7C66840217"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Security.dll",
+      "bytes": 320000,
+      "sha256": "2101A4DD4475285F96B1AC3BA1715A52AA8067690709E675CC49A9EB8ED901A4"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.ServiceModel.Internals.dll",
+      "bytes": 215040,
+      "sha256": "888EC94A59C127854871B76AFA49FDCEFDF723C0F0B6FD78E87F73A8495B63B5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Text.Encoding.CodePages.dll",
+      "bytes": 5120,
+      "sha256": "9EA0CBFB0CEE9227282ABB590AB9C83D2842484F3657821111C0FF302BE99047"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Threading.Tasks.Extensions.dll",
+      "bytes": 5120,
+      "sha256": "96150ABDCA5DF4446B376560E069D59B3550212DEDA8CBDD316272F6B834F597"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Transactions.dll",
+      "bytes": 35328,
+      "sha256": "F65DBC257D26A361DCC01EDD58BF3E542D186C8EE492A4F7A62B0DD7D59F7050"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Xml.dll",
+      "bytes": 3160064,
+      "sha256": "79194220ADFCF027A334C87B1ADCC6D07B9660A4061E04B3D9500C10D30F7D49"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/System.Xml.Linq.dll",
+      "bytes": 136704,
+      "sha256": "4F5D6BF313CBF091E7BFF83D07DD03ED93D0ECB3DDB025AE786AADD6B5F477FB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.Animation.Runtime.dll",
+      "bytes": 94720,
+      "sha256": "04AD2EA29D8ABF983A457A5234567FDBEFE501B62AEF9E699B366B7EE4CAB3A7"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.Animation.Runtime.pdb",
+      "bytes": 60104,
+      "sha256": "6B1E29D6883069B97537B4EED2D3A4075520FDD134C73A8C84613153D534E207"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.Common.Runtime.dll",
+      "bytes": 63488,
+      "sha256": "3BB20D4CB41F523203A9FF114E1844FDAFB566CB1F58658B4ABF1D3DFEB21FF2"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.Common.Runtime.pdb",
+      "bytes": 53872,
+      "sha256": "6BFC384EB566269B2B63F5DD3E2F6F3864C607540CB26A6D9EE8EAD176EA5B9B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.IK.Runtime.dll",
+      "bytes": 29184,
+      "sha256": "FDD51CF83285D6AEC97761C7FD47406D27ECC0BFC05A687AFB282A0139E76C88"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.IK.Runtime.pdb",
+      "bytes": 32300,
+      "sha256": "3232A51C2AA87A2664C74E2CF4D4D14731B3C8F0C63E24E7BC20E25CE2820841"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.SpriteShape.Runtime.dll",
+      "bytes": 125952,
+      "sha256": "3D8ACC8A559689B1BFDCF272D77A0FBB1237DE2A7B59E4BD6448B5C0DE2F8AC9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.SpriteShape.Runtime.pdb",
+      "bytes": 86484,
+      "sha256": "A3B8909A062FDFC6DB94B076D1A8CFF72A587E6E019E24D010CCC47A5FF38BB6"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.Tilemap.Extras.dll",
+      "bytes": 41984,
+      "sha256": "35BE32732ADC592A1E258771FC4BEA8A9A9BC45A591F3BC18D2B6ACCB7D11C46"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.2D.Tilemap.Extras.pdb",
+      "bytes": 33748,
+      "sha256": "99CEBF80531D0D91F03215B2817F5DB88598E8D07EB2B79B34A22C5A6D33845B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.AI.MCP.Runtime.dll",
+      "bytes": 11776,
+      "sha256": "3418FE6A1B7DD14738711320454110611B6DA905D989829C79A60868A110D31C"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.AI.MCP.Runtime.pdb",
+      "bytes": 19460,
+      "sha256": "A14E514555209D40C423A282CCEDE4988E04D603A4B01B7D801DC703FEB85B1B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.AI.Tracing.dll",
+      "bytes": 32256,
+      "sha256": "49816794C414854281AA166B7B849C5C6E9C74176C81619C9E46572B9E14FE27"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.AI.Tracing.pdb",
+      "bytes": 25880,
+      "sha256": "F57C6C9A006F04282FEB8C7DB631E0799BE190F51F4D7E27446651140D04B0A9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Burst.dll",
+      "bytes": 335360,
+      "sha256": "06AB1BEFCB420AD0D2F663835FBD231F97F6CA511D0D67E276511C5891F8BD14"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Burst.pdb",
+      "bytes": 220780,
+      "sha256": "F539825F0C27EB2CEE061FF072B26A0F94A25E6155DB4CAB0A6CDDDFC2108219"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Burst.Unsafe.dll",
+      "bytes": 5632,
+      "sha256": "9D9C1FF52411DECBEE5D9F0D1CD61EBEAA222077AA77A52101EA3DEBAFAE98E2"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Collections.dll",
+      "bytes": 500224,
+      "sha256": "5427E1FA22716FAF84E7C567CEFE2FB6FA6D3C4722A9B1FD9E548BF6EF092304"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll",
+      "bytes": 5120,
+      "sha256": "FF50383F807F9692E4913B97E47D86FEFCB8FAA33D6D48CD3E3FD6FC7FFB448D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Collections.pdb",
+      "bytes": 315360,
+      "sha256": "B35926E7D2985017902500748B84DD5997A6E9CE438C14702095170397D634A0"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InferenceEngine.dll",
+      "bytes": 1462272,
+      "sha256": "3E356C437DD0653D1EFA208DC3F91303CE8B9D1659B770F1A909500322E6D038"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InferenceEngine.pdb",
+      "bytes": 846752,
+      "sha256": "896A64C9A359FE63E22D9D565FC204EC63B8B49ADA779B1292EE74BE2C1E8A6B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InferenceEngine.Tokenization.dll",
+      "bytes": 209408,
+      "sha256": "5E3346F5EE8867281A2AA7F433258E0D47A771A77BAD92988B90C66E144F9F2A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InferenceEngine.Tokenization.pdb",
+      "bytes": 121916,
+      "sha256": "8D3ACB403629FFCBAE8B96BE013477153EB1FEECA8A489DCC0681849EEAD23CA"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InputSystem.dll",
+      "bytes": 1277440,
+      "sha256": "5FB06387B71E00BF8047C19CD7A7811CE01803067FE3D90797001953277ED31A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InputSystem.ForUI.dll",
+      "bytes": 17408,
+      "sha256": "CA1D93CEA00EA935AB62DCA73603842F3BB51004892AFD7195A0701DE1E0E6AB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InputSystem.ForUI.pdb",
+      "bytes": 21932,
+      "sha256": "7A6EA986770A91493FDF0E4BCFC8C87C338C4CFC554E3ED174C2DF9F180785E6"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InputSystem.pdb",
+      "bytes": 584672,
+      "sha256": "C11B7F8892C2EEF5A93A48864DD5986C7297BD7B8EF78C583BEAB69C8555E97E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InternalAPIEngineBridge.001.dll",
+      "bytes": 7168,
+      "sha256": "6873C467FE84A1C4A1849595444DA6DDD10D5B63EF116AEA86CD4407AD227031"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InternalAPIEngineBridge.001.pdb",
+      "bytes": 18048,
+      "sha256": "B627AE8F7B903948CCADBA3605FEE563235B0F5417306B43064BBC602EB21F0F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InternalAPIEngineBridge.004.dll",
+      "bytes": 4608,
+      "sha256": "C82FE8E2D49A69933CBFAA77CB992A98FBAACE73DEA0E43AC4365109B0C4E4E0"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.InternalAPIEngineBridge.004.pdb",
+      "bytes": 17124,
+      "sha256": "C267BE7065B513B8572A671A3F22AD1E29074958B014BA300568E5F75F599371"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Mathematics.dll",
+      "bytes": 886784,
+      "sha256": "6A025BEBBC8C886092131A7FA5E27D47A5549224BD31AE2E8CFE89A5A263F176"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Mathematics.pdb",
+      "bytes": 516468,
+      "sha256": "80E6742D6E49C8C4BE7657624711E632D7C7D89BE475D031E41151F3637C90EE"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Pipeline.Attributes.dll",
+      "bytes": 6144,
+      "sha256": "1782ACD3F0B4110EC79B306AB444E8E36B2355A5C3072F135E011AE8123A3249"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Pipeline.Attributes.pdb",
+      "bytes": 17436,
+      "sha256": "4CAF01EA89C80DD87ED9342DCE2DD6D3435B37E97983EFC63628A7B95EED8EE4"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Pipeline.dll",
+      "bytes": 361984,
+      "sha256": "B758486E0FB0A3D048B669C35CDACB68EB707BE664F26DB581C86BEDC458307F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Pipeline.IlInterpreter.dll",
+      "bytes": 369664,
+      "sha256": "A757309AF7026528C8D2CF84DF65955C8EEA37035DA652380B3608778304B5E7"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Pipeline.IlInterpreter.pdb",
+      "bytes": 193748,
+      "sha256": "164E87E0155E6C5B3E7368834BD488CB7D3D5767A29B17C25D03CC81F41D6D70"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Pipeline.pdb",
+      "bytes": 142596,
+      "sha256": "B7CCEF2935A109442A63063206C01615C0CFFBCB6E9377871F63C9A532700721"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+      "bytes": 9216,
+      "sha256": "E697DBB7EB95508C0BA35190BBBC1A01AB40C1F708BC364F1F7890E7E2E027AD"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.pdb",
+      "bytes": 17532,
+      "sha256": "0025AC438102E7A124E4FBAC5B5E00BF1AC230BEA5ACDD3B1D874203FD1B3E7F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll",
+      "bytes": 1285632,
+      "sha256": "E0CE67183740480F7A90195CC415FD7F2E2BAEF8F009CB709BB3D804550B055A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Core.Runtime.pdb",
+      "bytes": 478008,
+      "sha256": "EDEC87620B678E8ECC45FF0218AAD90B5172FC4251E9EC261A20EBE578C3AE5D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll",
+      "bytes": 5632,
+      "sha256": "14498DAF30477A9B2B87CFDCED176991268765A440CC5C23BCB6B39E18ABB94C"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.pdb",
+      "bytes": 17300,
+      "sha256": "7EA994D0E4992C021B1C3DC2EC427BEB95B04E36F8E294A9B7DBE72759BE34EC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll",
+      "bytes": 4608,
+      "sha256": "C22F829BDAF50F2CF618D69F615665D43B951BB6A3EC41927DCC3343D5E606EA"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.pdb",
+      "bytes": 17036,
+      "sha256": "CBA15F6F33EC056AF196EB574BAF2206DACAE700AAD3464BA1495144EC2023F9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll",
+      "bytes": 259072,
+      "sha256": "BD984A4E0E8F9004AF4D7871C3CE382DB289617FF6126C350371C5638144EBE8"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.pdb",
+      "bytes": 130324,
+      "sha256": "98CEC40E44B1AD838C25B4B27B6ADC5B176EE45AA64FA5EE4B0F7054844A26B8"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll",
+      "bytes": 4608,
+      "sha256": "28FC7888158AA4811E7663EC6683EE49CC0A25584D6EEC40FF8192ABBDB6CD27"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb",
+      "bytes": 17020,
+      "sha256": "53283221588B357DC2CC633DD95EB8F09479ACCCE428387C6DA49A2D9509F2A6"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.dll",
+      "bytes": 258560,
+      "sha256": "A80054872DA46CCA4FCCD7D9B18673E2AF0C8A786D4314809AE413B659298CDD"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Universal.2D.Runtime.pdb",
+      "bytes": 159032,
+      "sha256": "FF69B7D7027A46520FD2CD7874202694E44677E442C4869E06737981C3C2788B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll",
+      "bytes": 5632,
+      "sha256": "17AFC641B36C9D5B9707B5EC90785AEE70E977793344C329055DCC2BAA6B2412"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.pdb",
+      "bytes": 17196,
+      "sha256": "0935752C1B3F372463469B3049150B5FA2F3BD0C8C0821C18F49A1D68E32C9CF"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll",
+      "bytes": 784896,
+      "sha256": "443BC0886166850913B0183333978372ED031E5E484EEA666C3203D49C70D688"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Universal.Runtime.pdb",
+      "bytes": 318596,
+      "sha256": "DBE798DA160D2FF19068247791E22C12E928323D110DF51A19EC4ACF4C23B49E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll",
+      "bytes": 4608,
+      "sha256": "C6D2EE5A04C2CF405DF9664318CA433BF529FA028A8C1FEA159B8ED4D20DE540"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.RenderPipelines.Universal.Shaders.pdb",
+      "bytes": 17032,
+      "sha256": "21F49E07A83A70A14322C82A91112AD425199EDB2A663C8CA5D26D6DDECAE13A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.TextMeshPro.dll",
+      "bytes": 506880,
+      "sha256": "3226831BF563A2FFA9C6D5480ECF0823D91AA7F32F4D954ECD05F40A30CB69B6"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.TextMeshPro.pdb",
+      "bytes": 257816,
+      "sha256": "0F8A432C37F4B3FC89BCFAF551D4274B2B3C5504200B801101663B1EAA6EA648"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Timeline.dll",
+      "bytes": 142336,
+      "sha256": "C5297E892CF3165D99A8EB2AF242FFB57327491356D6E18827FC45A01C578D36"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.Timeline.pdb",
+      "bytes": 87960,
+      "sha256": "EA82317568053343C8EF64834BCFE2135A519D61C05C13CB72F83E0524AA75E0"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.UnifiedRayTracing.Runtime.dll",
+      "bytes": 108544,
+      "sha256": "F90CB5DF05B4A1E8E90B8946C87069044DFD30701B6A90B020308B9787279991"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.UnifiedRayTracing.Runtime.pdb",
+      "bytes": 59936,
+      "sha256": "2054DA65B3179FAB87742A9C5A778C5835BBF1C74E89D206D1C59AB0A09CBED5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll",
+      "bytes": 86016,
+      "sha256": "ED7CE205F66EAFE39BBB5D084D42E7FE11CB4B386FF208E5D5110891BE0B7B37"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.VisualScripting.Core.dll",
+      "bytes": 673280,
+      "sha256": "7C33449D97E08A082D075FCE4E383D2186A9128AA83934D3B6C1CD78BB05DD10"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.VisualScripting.Core.pdb",
+      "bytes": 336588,
+      "sha256": "E1639E984BC620FFFBDDB5E5D8CA04E47D4B810AD0B1E1C95FD2AF6DEE4CDB70"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.VisualScripting.Flow.dll",
+      "bytes": 432128,
+      "sha256": "B5CD249FB0CE530630724D22CA0080A94FB673C5EE7C0D9ED02A04C1607537F5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.VisualScripting.Flow.pdb",
+      "bytes": 221272,
+      "sha256": "298B28C06EFFBDE65446EF468DAC35B56A92A0AD2D42E4077AE2BE0D0C5DA91B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.VisualScripting.State.dll",
+      "bytes": 33792,
+      "sha256": "6266DCAB9CB5C65A802CE560EBB509817B94AD6B34941808BA576D556B1478B8"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Unity.VisualScripting.State.pdb",
+      "bytes": 30132,
+      "sha256": "95E004A7AE5431ECE123525E503285094FC944D95174D30D5CC35C024A283BD1"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AccessibilityModule.dll",
+      "bytes": 51120,
+      "sha256": "B938CB9A95F53D398F884C9E64F0CCA94DADB1E46161A9703C4E8D626049F73A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AccessibilityModule.pdb",
+      "bytes": 23080,
+      "sha256": "2497E99744A0B91CA91A6AABE08296F4B72AA99D39484599A52A3B69BDCDB1CB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
+      "bytes": 124840,
+      "sha256": "9BF45A2FC40D8223E3AD9E066B614E982D9E4CBA3C4C54A7BA2904090885F794"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AdaptivePerformanceModule.pdb",
+      "bytes": 53260,
+      "sha256": "8A7208AB7D952247A191E8A583A0AF10587B80F78F589A27C96AA7AFC97BD204"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AIModule.dll",
+      "bytes": 77224,
+      "sha256": "6C7175DA9F74B999BB21308729972C626DA8E0AA4FE885F8F94BBB968F98DDC7"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AIModule.pdb",
+      "bytes": 20664,
+      "sha256": "157A2FC3C73F00FD762A57222928FE37520B589BD26D15B991D6F9D373A8958E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AMDModule.dll",
+      "bytes": 21928,
+      "sha256": "81CAE0A385AB12B78F1D1C5B32463A7D74BE5E12213518BEA2328F87CBF3267A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AMDModule.pdb",
+      "bytes": 12032,
+      "sha256": "DC8F0EFE496DFF602FCE7F492D0764E5CE73AFC58B3F944583BE1458D4626B45"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+      "bytes": 121776,
+      "sha256": "775359CBAA592BCE728B36BFD150C11C457D95C771E8669ADABFE193E3EDCE13"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AndroidJNIModule.pdb",
+      "bytes": 50232,
+      "sha256": "69F24C3A01DA14CCE07CE7CCFEF6725CB91A07BD6AB03571925F05FE5CE858CC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AnimationModule.dll",
+      "bytes": 225200,
+      "sha256": "D35BC846AFBDF0D404B743296FC26303DB8F9EED5DCA2D0172078F62652B5659"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AnimationModule.pdb",
+      "bytes": 60776,
+      "sha256": "E6FD6F6910DB249DA157781A03606EEA585D21F9324B38AEB261174A8993E6FC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ARModule.dll",
+      "bytes": 25520,
+      "sha256": "04057A2C10D7B3775F469C23C732DA29B64C7642378607FADF35BB9FC651363B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ARModule.pdb",
+      "bytes": 10012,
+      "sha256": "8600D3EDBB4C6E7B5D556210723BB6F7F4B7880C2A5AA44F83D14784DC484084"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AssetBundleModule.dll",
+      "bytes": 41904,
+      "sha256": "7E3CE4D7C118BF933FD36DA08DDBCE84F9CFA2063D81D51FABD9D557EC19DF42"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AssetBundleModule.pdb",
+      "bytes": 14152,
+      "sha256": "561F7CA084862D7E3ACC3FC8423108611B558763CE28664118ABC6FEFC974B28"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AudioModule.dll",
+      "bytes": 142768,
+      "sha256": "C6E1F30F2F481773971371B0EA65383EC80BCA8574F7D7DB3385AE07655DB93D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.AudioModule.pdb",
+      "bytes": 35200,
+      "sha256": "0AB22E715937669A14D882DAB23E62A0AC482D8F949A40A2CC2444B9434BF810"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ClothModule.dll",
+      "bytes": 36272,
+      "sha256": "5D1E50260BB45EE6CBF7B3905356E48DFCA89F840D51FBC1FA79666B91F6A805"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ClothModule.pdb",
+      "bytes": 10580,
+      "sha256": "64DBFDFBBDDB69183B3B15AC12342CDE8D28EF789CCC0BBEFA007EB8C28CC54A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ClusterInputModule.dll",
+      "bytes": 28080,
+      "sha256": "2D319B6D5E9195F26D85E31AC93A1EA6A8DE869DACDB0163D06A0AD2743DBCAC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ClusterInputModule.pdb",
+      "bytes": 9396,
+      "sha256": "2D1B9D741CC3FF8EFEE913D35526AC121CC190A75C5391EFEA12A69DFB46244D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+      "bytes": 26536,
+      "sha256": "978343F296BF550D8BBEB11A159AEAE93DD739919355ED02ACDA86C9E00BF8E9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ClusterRendererModule.pdb",
+      "bytes": 10004,
+      "sha256": "CAEEB0878E5F59951A5E70013BB2E86FCA5A14CC8D3177E5809EC44F0D5016A0"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ContentLoadModule.dll",
+      "bytes": 32680,
+      "sha256": "BC86A7A83EF517632B8D616B6505567B9362B4B1CE648E17E2D68D4C1C968A82"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ContentLoadModule.pdb",
+      "bytes": 11176,
+      "sha256": "8281C92EF99205FCE90FA0E894918CFEC763D003A00B0A683A62AAC2AC8C42C0"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.CoreModule.dll",
+      "bytes": 1984432,
+      "sha256": "9D7C73852C89503F348B05A8337F280FA813CF8E885D52C86A8C9580E68EC76B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.CoreModule.pdb",
+      "bytes": 572856,
+      "sha256": "C9DAA909004E72AAB5C2920A9DFC8167FDB745E0428BF195CFBFFCF24E04DF8D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.CrashReportingModule.dll",
+      "bytes": 26544,
+      "sha256": "15FB1DE26E84C876CA51AF99D5445C0634ED3F4FFE8FF8DD4FC0FB4EE1EB36D2"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.CrashReportingModule.pdb",
+      "bytes": 10008,
+      "sha256": "EA1BCCF55D10E5B251ED5FF1CC32FC7387787D1B5F33675618779CAF47B86F44"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.DirectorModule.dll",
+      "bytes": 41904,
+      "sha256": "1415C13A6951425EB83B281CE2C22985AC1B671D052760BD56B46652D4B125AF"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.DirectorModule.pdb",
+      "bytes": 13920,
+      "sha256": "EF33A9A346EA0978AC247D7875AB68185001E62E768EF8BC29AEAE3B763E7308"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.dll",
+      "bytes": 197544,
+      "sha256": "1908E048275864AF9CD99FD78E7C9D0F9EBD08C271830B575DA213951B3393E9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.DSPGraphModule.dll",
+      "bytes": 31664,
+      "sha256": "1860E8E8258763C550713A192592A6518AD36EA21B217DA074C4766E4AF7FB02"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.DSPGraphModule.pdb",
+      "bytes": 9604,
+      "sha256": "6BD48A053F52A6B66FD08120CDB4E3570AABDB6A5D7B3AD256D48C51EEE6678A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.GameCenterModule.dll",
+      "bytes": 46000,
+      "sha256": "7104F4A9250469FD511F7C66731A6CBCAF9E9305507D65D10E41B214CD8A4573"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.GameCenterModule.pdb",
+      "bytes": 17488,
+      "sha256": "F39D6A8004E70E88B18C5D0DD8C04A51A7169DE49732748C8EE20124B2C9CF7F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.GIModule.dll",
+      "bytes": 24488,
+      "sha256": "AF152BC998967D23C2C208BFE18AC32844DAB6F8B19E16B21537191547BE4383"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.GIModule.pdb",
+      "bytes": 9276,
+      "sha256": "7D8E4A28CF5DEBF05153010F4B4F9DE4DC8226FE0DDE0C0E10351894679814B7"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+      "bytes": 14256,
+      "sha256": "FAC5A539925FBFD71648412DA7A63DEA6DC07D336FF9818FA515AAD4DCEE1124"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.pdb",
+      "bytes": 9304,
+      "sha256": "17EA4766012541F662656ADE5D1F78F0F7D1D6B5A81B38DCBAA676865B732D5B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.GridModule.dll",
+      "bytes": 30640,
+      "sha256": "F300E06A4431B535BF9EBFEA4292F96C6F46C7D36FECCDD5144224C38D2DC8D5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.GridModule.pdb",
+      "bytes": 10132,
+      "sha256": "7C517CEF6BC022CCAD55155B13FB700E77F3407E32C0CC8A5D639D2FEE1723EC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
+      "bytes": 109488,
+      "sha256": "BF0DC55D5287447F2DB62F2C8830B4A18AB7C992090A97D6416184B7F76294B9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.HierarchyCoreModule.pdb",
+      "bytes": 36440,
+      "sha256": "647C87F85F4DB621DB92C2B7BFF2BB5C02037B2AD98727DAD358220E1454197D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.HierarchyModule.dll",
+      "bytes": 102312,
+      "sha256": "DEC942F79F73CD4C422839D8FCA4DFD0CCA3A2883D772A06DD4565A0C54D8D26"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.HierarchyModule.pdb",
+      "bytes": 47660,
+      "sha256": "8AB5D0AA67DD17CEC4ED61E90C88CF922A1B1D3C8FB3DD3B1DFAABD2D8DFB420"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.HotReloadModule.dll",
+      "bytes": 24496,
+      "sha256": "B23DA30D411AA5FCD1446B346EEC73AEA5CB723C5DD547855A0ECACAEAFC8B94"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.HotReloadModule.pdb",
+      "bytes": 9276,
+      "sha256": "63BA142ABED013492D508BAB6EBDDCCF38065724B66253784AE4E9BDDF064C87"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.IdentifiersModule.dll",
+      "bytes": 16808,
+      "sha256": "0358CD6CD686C340797700E6E11321B7D9E2E03196DCAB4164831336960CDC09"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.IdentifiersModule.pdb",
+      "bytes": 9760,
+      "sha256": "9237399A539FE33216EC3B8D82389ABD00F5E385BF036CD2FA5F051B113A077B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ImageConversionModule.dll",
+      "bytes": 31152,
+      "sha256": "DCCC9CCFB963999D0F56E75E7F03B139DFB4360765CB9821D68905D8E3BB983D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ImageConversionModule.pdb",
+      "bytes": 10616,
+      "sha256": "F739AAB79ECE5DD839D1A914EB1A2E2F7CE4839C4CBFA4767C47385460CF1FE5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.IMGUIModule.dll",
+      "bytes": 214440,
+      "sha256": "4CAC987739607C9AC2F4DD00A83C083FAF43A4FD331312895A5C833D1E3CF4DA"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.IMGUIModule.pdb",
+      "bytes": 90484,
+      "sha256": "73CFEB0E447B1672E90CA56E111CCBEBF666F6EF9DF22BE779E517B1281BA6E9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.InputForUIModule.dll",
+      "bytes": 57768,
+      "sha256": "05A7B03438B888CA8354125AB69139A8FDC41380B251887086593F4F41193909"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.InputForUIModule.pdb",
+      "bytes": 26108,
+      "sha256": "2BE4BB563F899698FA56999616B6A744CF453BEFF84F62684290A1ADDDD9BD35"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.InputLegacyModule.dll",
+      "bytes": 45488,
+      "sha256": "2606EF2449DCC94220A349FA13C8A46AB337C8E68175C19A0CFA1EFE16D8ADCE"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.InputLegacyModule.pdb",
+      "bytes": 15384,
+      "sha256": "93C5B30D4CEB3416183F925B5CD284B35BFE5E24E4F6314626B9FFBEDCDA5A4B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.InputModule.dll",
+      "bytes": 28584,
+      "sha256": "2D7B2CF3ECB9F2815835BDC8F3919A79ADA4829E4EC1CFD513A069C8EAE95220"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.InputModule.pdb",
+      "bytes": 10644,
+      "sha256": "D459B4B5EB92FEAB7446ADCF6A01F39B74036A5890F5CB1FF8929DB0AE9ECEA3"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.InsightsModule.dll",
+      "bytes": 14256,
+      "sha256": "2F112D7CB9A57199E805EAC1C8657AFED4BD006E3AAE62C117958938F5D7133B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.InsightsModule.pdb",
+      "bytes": 9600,
+      "sha256": "D77AAD72DC7E5E1AA42497900A8504B27E58F0C92B1179BDF5C83EA40B4EE4A3"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+      "bytes": 27056,
+      "sha256": "B5A4D55026FB3A339B8036FA0A71C7056D8C1F22BC92A64D2C7B50BD16FE0FF1"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.JSONSerializeModule.pdb",
+      "bytes": 9900,
+      "sha256": "F6E01EF84815BE44DEE82168771153D840F5EE823ECF743BAC216006A674B317"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.LocalizationModule.dll",
+      "bytes": 27056,
+      "sha256": "984EC80263A72D8EC1357F71B91F9BB4EDB7AA8FE3FBE3F9963777F20223AA36"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.LocalizationModule.pdb",
+      "bytes": 9696,
+      "sha256": "E1232F1AF075EEFE7BA36C090DDA8971C3D82D291FBF917D6363CB0D13130E54"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.MarshallingModule.dll",
+      "bytes": 83880,
+      "sha256": "A7927AC8A453BEF37AD7A8E399F90160A5F2EB4C21C0CA51E9548576025CA3C6"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.MarshallingModule.pdb",
+      "bytes": 14288,
+      "sha256": "927B5896FB7D06531CA85B9D8ECD91EA4EF7A6D9A9DDE425EE65B6134DCDDB54"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.MultiplayerModule.dll",
+      "bytes": 17832,
+      "sha256": "ACF1C328505C1C72557B2E40636BC13A67CA8DF53478CC8867EEE9956035584A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.MultiplayerModule.pdb",
+      "bytes": 10368,
+      "sha256": "17ED86B8AD169F9F9A79F523404B9EA311C25AEC86C33F3E31605C5F58A52604"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.NVIDIAModule.dll",
+      "bytes": 40880,
+      "sha256": "08B0ECF62A12B3948DC85F37E8452C363BCB718828BFCB6DC55061F48BC33EAF"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.NVIDIAModule.pdb",
+      "bytes": 16444,
+      "sha256": "6B82B7C16810ADD03C40B7348B312F43BACA3EE15BAF509B0E6FE6D1BCBAC226"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+      "bytes": 171952,
+      "sha256": "50531FD98B502BB1E34A93709F1E1DE588C69D12D6DDD8AB6D7528B5FC76E3F9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ParticleSystemModule.pdb",
+      "bytes": 40464,
+      "sha256": "192CBD07E4ED2BCBAE440640A73F388169B8855F3E8B9D20542AA2F96B7E8E1E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.pdb",
+      "bytes": 12676,
+      "sha256": "1F07367036B797DE0AE5877B8B893F002A4E877BCE8A8C0B0093549A49E4DB6F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+      "bytes": 25008,
+      "sha256": "776DA621A59C52F1BF1411590569D0FB6E700D0C297FD9F3F390F1C2C044DCF5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.PerformanceReportingModule.pdb",
+      "bytes": 9480,
+      "sha256": "0DBC0F54FA9BD62C53F0E221D9598D0F358C2F04DB44F55113B5FF11C7056E29"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.Physics2DModule.dll",
+      "bytes": 586664,
+      "sha256": "2D8146FAEF524030F9CED62547CF065F353AF34B7AAAE483290AA503AB3B2E63"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.Physics2DModule.pdb",
+      "bytes": 135156,
+      "sha256": "81418779EA5DE9E762FE753083D353059402706FC3FCB3ABB1B9657E7CCEA3F5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
+      "bytes": 14256,
+      "sha256": "5667D6732F1680A1EECD6263C3A00D11656D9FDB67BE86463777805BDCF31C3E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.pdb",
+      "bytes": 9296,
+      "sha256": "354E9155A17EA1CC7A5A48AC0D0548E2F713F4828251038CDAEAD5ECBA48975D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.PhysicsModule.dll",
+      "bytes": 183720,
+      "sha256": "111DBF28BC7F52939BA3263AA097C34C824F6392F4534330A6729E04F056F085"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.PhysicsModule.pdb",
+      "bytes": 46224,
+      "sha256": "01A42E4CD4B67BF7D3FFA2690A2F6C58DE6129446285DA2FECDF32220641D565"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.PropertiesModule.dll",
+      "bytes": 134064,
+      "sha256": "67C369BE2BE35FDE1B3AB82672E141142D593030F5F59F075A41322FEFB08AC6"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.PropertiesModule.pdb",
+      "bytes": 62772,
+      "sha256": "2679A61AACAD606559E3BF45A378633710A68F9800AC7BA0F08992A01358F407"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.RenderAs2DModule.dll",
+      "bytes": 25512,
+      "sha256": "75260CF6E28B4D0722619B702576E99C0DC745D8051B67D0B28609F61BF1FF82"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.RenderAs2DModule.pdb",
+      "bytes": 9324,
+      "sha256": "969FF1EA34DD1BA604362A8CF9ADB91FEA99DA3D05414A49AC52036DD2BEE72F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+      "bytes": 24488,
+      "sha256": "92DA1547AB20FE2C5DDF24154E8C2B9410DECD2DD5D2E861CC7AB850F156DBCB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.pdb",
+      "bytes": 9336,
+      "sha256": "4493B17C024DC561F4CCB909A035EB3626CDFB24B0CBBA2CA4F6803B120D819E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+      "bytes": 26544,
+      "sha256": "9719A51D44409A5FE1A0D8A09941370F6917098223EB4E0C5A91A2CB14C9D870"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ScreenCaptureModule.pdb",
+      "bytes": 9880,
+      "sha256": "53F58E77B0862E3F49071FC2E59D0B51DC47D9337E650C4AF55E854E8FFB899F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ShaderRuntimeModule.dll",
+      "bytes": 25512,
+      "sha256": "75D3475FB66E7683CB6B899C794EE6DC74496193DC86BDA5BD351F2F94E9E34F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ShaderRuntimeModule.pdb",
+      "bytes": 9316,
+      "sha256": "FC43D284CED7B076ADB51D8FD2C1D3D0C53A2B2D60F49BF0CD05A0E2039CF91D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
+      "bytes": 24496,
+      "sha256": "58905BB22AA76CF176E0D26CB5BC59A5678F4EA4E040E67BEF8064C151697E35"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.pdb",
+      "bytes": 9400,
+      "sha256": "D5A63C00DE329EB115B93431E4DAEC8308FC54FB29D9C680D9F32A9F6D524D55"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+      "bytes": 38320,
+      "sha256": "58899AA9AA119B2ECAFB1A41167D967167D9542DBE8F2F1882A62A96C6151391"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SharedInternalsModule.pdb",
+      "bytes": 14288,
+      "sha256": "CC2F373B2A0B9B9C40D2FD1A75F24F1211D0DBF02D8A0FD65CDF7B847FE95DD8"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+      "bytes": 28592,
+      "sha256": "D28C6AC9D8BAB5B79D0887599CBC8EC21C6069EB0019EFB1D2ABFD258D02156F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SpriteMaskModule.pdb",
+      "bytes": 9608,
+      "sha256": "5EE593EF7C675BBF049533F05A0528AB4A9B78A30F8759B642B3F0E9895D6FD2"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+      "bytes": 32688,
+      "sha256": "C41F362C94817BB38FB2136FF82B7BF0EBFAE5F8FA53276DF547E09667B28EC1"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SpriteShapeModule.pdb",
+      "bytes": 10932,
+      "sha256": "9EF6DAEED9AD6BC115895708F48F4C6471CA5B649A099FFF0CC41A3DED50F31D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.StreamingModule.dll",
+      "bytes": 26024,
+      "sha256": "6B953A6877294447752889F8FC77424B632422E3B0E83814857FB8AF15756517"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.StreamingModule.pdb",
+      "bytes": 9352,
+      "sha256": "A7ABF014F7FF59D172DD44765D8FB4EA4BDC529FA6F5BBD13D91BEADE5860608"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SubstanceModule.dll",
+      "bytes": 29104,
+      "sha256": "6F2D6FC5F08357405375C797652F35EB6F8A62AB35858DC4F2DE7B3FF429B290"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SubstanceModule.pdb",
+      "bytes": 11480,
+      "sha256": "384FEFD47893C76C8909076D8066CA3CBA55313F59AAE28432FF07967C8A383E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SubsystemsModule.dll",
+      "bytes": 41904,
+      "sha256": "926FF6D3495D8722AF436153063A22EF62AE39F4E3F3A2D657939555FCB935AB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.SubsystemsModule.pdb",
+      "bytes": 16020,
+      "sha256": "56EC4AB8F604B373B2AAD970E669290B7ED574CE898E854D3F5D25BDAACD2FCB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TerrainModule.dll",
+      "bytes": 134056,
+      "sha256": "77CB4042C3FDC4EEBE2CCB006DC171477EEB2B3628973735FBE6DB24B601071D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TerrainModule.pdb",
+      "bytes": 33988,
+      "sha256": "D1AD88D93B5632D4FC654E4B3A1C1F4801B16A6EC16414A2C4A7EB3B21007DEB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+      "bytes": 25512,
+      "sha256": "9023C9FB3EFDFE49D49348C09A9B1E59EED40A8B04D57E592FF0392BA5F52D6C"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TerrainPhysicsModule.pdb",
+      "bytes": 9740,
+      "sha256": "FDB521679B41B798668084072FF607C23B8D834D3FD4DC09FB20AA34CFA3185B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+      "bytes": 81832,
+      "sha256": "BD8D2DB5008A6B200275938B76249254CDEA2A3854E04DCC9EE36246EB5B1798"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TextCoreFontEngineModule.pdb",
+      "bytes": 29312,
+      "sha256": "48552446D475F6EAF4B6985611EA13B800876003EBFF6CBEAD770BA3A0F677C5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+      "bytes": 334256,
+      "sha256": "E259924A4588F7A2C09D68342E6FADC6A44E1471D020632600D89EDC44F06BD9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TextCoreTextEngineModule.pdb",
+      "bytes": 153784,
+      "sha256": "96C1F55E823C6B4AC48D9FEAAADEAB39B21224F0AC705825C4FF0CA1F9401E69"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TextRenderingModule.dll",
+      "bytes": 39344,
+      "sha256": "1807C017E2D32A6143423AEEC12AF3A8A354174CE9CB97B853D8C49BCE9661C3"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TextRenderingModule.pdb",
+      "bytes": 15380,
+      "sha256": "60412A8A5146A97CF863766C0F6DA5F6B6E3E9CDCC87DF93C8ABE5252E809C1E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TilemapModule.dll",
+      "bytes": 58800,
+      "sha256": "231B46BCEDD2C267490AE0D376FC444C64EA69F63B281A536D45E9557C75994F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TilemapModule.pdb",
+      "bytes": 19112,
+      "sha256": "FF5FD81478E966C75C3A2A2B1013F94DECA37479A9EB5657CE2208FDEE7556AD"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TLSModule.dll",
+      "bytes": 32168,
+      "sha256": "B84E55ABCEFA836699F9226ACD38CEEBBC7F6028462D149530C6D1F04BCAC67F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.TLSModule.pdb",
+      "bytes": 9296,
+      "sha256": "6932EE4E61253DCD837B5203E4ECA1F211943DD733944920BB0D03124CFE3FCD"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UI.dll",
+      "bytes": 309760,
+      "sha256": "2113A2DCFCF893F4FDD8C63BBB5F3228E836627060259EFC2E65AF5AA7475559"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UI.pdb",
+      "bytes": 188324,
+      "sha256": "C171980CF59707FF89BDA1D77058334944DDB8D0E3424DE08E5D712BA8290F0C"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UIElementsModule.dll",
+      "bytes": 2452392,
+      "sha256": "43AC212BA5B7E4388BC78AAA7319B30697FF65D660D9927753B920F6EBB1E874"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UIElementsModule.pdb",
+      "bytes": 1099688,
+      "sha256": "580F8EB2CD58A149F59BB0670F642AF17EBB5260FC97D9D778CE06B7B3A929CD"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UIModule.dll",
+      "bytes": 49576,
+      "sha256": "A5BD71B67273EE23CF66DBBB368CAED7BAA178FEA8E5C83D3918C73E45650282"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UIModule.pdb",
+      "bytes": 13868,
+      "sha256": "327551A66661A6DDE177D112AB9EAB25DE84A6FDC49E997BFBBAFEF181CB2C86"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UmbraModule.dll",
+      "bytes": 24496,
+      "sha256": "340B29E1A683604597D56742D285751E29A32F39E95FABB5D25F23B87D51733C"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UmbraModule.pdb",
+      "bytes": 9276,
+      "sha256": "0C974E69CA6421736CBCC23DDA09E056F2542EDEF89F4FC0970BBA699D1F58FB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+      "bytes": 35760,
+      "sha256": "9801408F619FCF7593762965B3C0ED19764F14A8F5EA7BFFA5DFDF50B92C403F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.pdb",
+      "bytes": 13756,
+      "sha256": "EC965A0C4332491CC9C09D8740CF8EF484712DC369253FF1322A9991AE2A401A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+      "bytes": 60848,
+      "sha256": "B63E23118CE510D66DDD550EC9C975067EC572620DBE9290080F11FF262A5E3A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityAnalyticsModule.pdb",
+      "bytes": 18000,
+      "sha256": "2BC34A70D45B70230737A5466BD9D5537C89408C9BE6138B9EF7028B712E726D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityConnectModule.dll",
+      "bytes": 27568,
+      "sha256": "19F83B05AA0E9017B2D4A1618418324C7F4B06364E8363317761A45C84E62858"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityConnectModule.pdb",
+      "bytes": 9872,
+      "sha256": "05CFA2B00020EFEBA3FD5288592E5D8A063B10EFA372F99289CEDFACBAA3D2A4"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityConsentModule.dll",
+      "bytes": 16296,
+      "sha256": "51D01896A417916DECC234362880DF087C585D2835BEFE4BEE8F67D0338692B8"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityConsentModule.pdb",
+      "bytes": 9904,
+      "sha256": "1EBC3B8A53F580A43572ECEF6F9D96C524793EE1377DE1E9297F40ABACAA680D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityCurlModule.dll",
+      "bytes": 26024,
+      "sha256": "17A917401C997837E04CB041530DFFD70F11DB910592B6BCC26D6D9B7C48D439"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityCurlModule.pdb",
+      "bytes": 9668,
+      "sha256": "B142C978D60080A98491F772BF7C533AD546CEEB7D0B8FAFBD029E3AF56AAB29"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "bytes": 28592,
+      "sha256": "8456F735B1E579BC4EBDC792181C60B567A34A850FEF0AF5C667124F73E0EF25"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.pdb",
+      "bytes": 10848,
+      "sha256": "C34B9793C9337D78ABD620E03914AB8B409D065F1FB2CE6FAE324171C7A5E21A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+      "bytes": 28592,
+      "sha256": "5AF0CEBC11EFF4B1F3EB1A972981F7043FFCE2D5DD21EF8B121D5D14A710CFA9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestAudioModule.pdb",
+      "bytes": 10648,
+      "sha256": "A7024C016DDC344DC31A21352F1CF59290D0FFC746AE989769579E883A55591F"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+      "bytes": 70056,
+      "sha256": "4D6488302D28B9AF1DBC344F44930EBDB43BE2CA253E2FD9EC6D67D97B7F7974"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestModule.pdb",
+      "bytes": 28484,
+      "sha256": "BBC59E6D07E608C7A7461B7CF44CA04528B391A13A8C447903C68C4ED1135F6B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+      "bytes": 27568,
+      "sha256": "1657AECD9A482B0ED7644D5D51972BC51A771391FF78C9DD562599FE93733381"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestTextureModule.pdb",
+      "bytes": 10816,
+      "sha256": "84D84821C25DE3A3B83A812E26C5BD897A4E5E67C8C77D76BC7AA0A889F8AD88"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+      "bytes": 36776,
+      "sha256": "DE4F56C0285F4ADE09F9EB5BC46255777E3F8DAEEAD712577226BED150A62931"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.UnityWebRequestWWWModule.pdb",
+      "bytes": 13716,
+      "sha256": "15FBD71EEBC2BA84B8AE4158FA602199BCAAAD9401B1719D4F1AA39A53EE37F8"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
+      "bytes": 252840,
+      "sha256": "CE967BC80735F45F183F0AE1395A67067C0A9841B7C2CD83D7EA0C622405C4DC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VectorGraphicsModule.pdb",
+      "bytes": 143320,
+      "sha256": "C2EDDE53BB99B833A1361F2F4D5827192843CD2E0F82837FF39506FE842BD883"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VehiclesModule.dll",
+      "bytes": 31656,
+      "sha256": "FCD9D44B967BA40C0D0EAC7BE8E90FD0C6B1B9A2BB5F13496A18804A9E0CBE28"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VehiclesModule.pdb",
+      "bytes": 10516,
+      "sha256": "226A6D1A17DFE379274588B17014708B688B8B7C3C33BAEDD72A261657425053"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VFXModule.dll",
+      "bytes": 78248,
+      "sha256": "524D2CD3CAA42F9B338B0E4547C3B69ECFAC143B28EAF5C72B3173B4DCDD3B96"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VFXModule.pdb",
+      "bytes": 18784,
+      "sha256": "765EF6C8571D2286AF5EF13CDE924F78A1B15AE5CC8E52D3D2BF20321F86EEEB"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VideoModule.dll",
+      "bytes": 49064,
+      "sha256": "9F5F6E01ED017DC64A8380F04EA7F0B3FF529DDC7C7AFA4DC8E78BC397716C89"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VideoModule.pdb",
+      "bytes": 14164,
+      "sha256": "8F85C517E33CA329875EE5C44CED5A6FDEB425816EB67D97F9D8DE7C39273999"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+      "bytes": 42920,
+      "sha256": "3E5C37ED06A3CC12CC41D1C1A491C95F844D292741A4AEA9AEB7E28A7D9AFB71"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VirtualTexturingModule.pdb",
+      "bytes": 13524,
+      "sha256": "950A602C8FB2C2B6B5D9532AC6F47C75438E6F1BD0126A20CCF53373350710C9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VRModule.dll",
+      "bytes": 31656,
+      "sha256": "8C3D91A08F37F87019D58F079B6B9B03F10907BDE5DA8C2C0209841B179A4C43"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.VRModule.pdb",
+      "bytes": 10404,
+      "sha256": "3FC2761C5A64E4A5151E77FB3195DE05B4DD7C45B65B93E8D1A998717C172AE6"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.WindModule.dll",
+      "bytes": 26536,
+      "sha256": "59A021DCD451443B866A407EEAD2D6647C793ABFEAD8676290F413DB80F5D6EA"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.WindModule.pdb",
+      "bytes": 9412,
+      "sha256": "12ABAB5AE4BE6E31F1625BEF9707D78A3E0AD1DB2F900F4E1A13AB4476230942"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.XRModule.dll",
+      "bytes": 88488,
+      "sha256": "108E2C56E20E34B14BF1B3527C99E5AA0B985DF2080ADDB202B5A3AD98E0F7E4"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityEngine.XRModule.pdb",
+      "bytes": 24288,
+      "sha256": "C69138CE8C2FFAB522F3794858E36512EE2B1992573DCC56F5EA7D3CC776A94A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityPipeline.Microsoft.CodeAnalysis.CSharp.dll",
+      "bytes": 5758464,
+      "sha256": "6CA7115FB0256A4D415A73FE7E264D23C89D6D4019AC463FE519BC9097FBDF9B"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityPipeline.Microsoft.CodeAnalysis.dll",
+      "bytes": 2589696,
+      "sha256": "83836ADDF8D51DF5D6D8CFF3C43C1663655BDD85EB539B44A56DCD96FF2297A0"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityPipeline.System.Collections.Immutable.dll",
+      "bytes": 243712,
+      "sha256": "FB05543596E537D7A4383C7330B181CF31151E985578C57A8B5EEF00C6C8A460"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityPipeline.System.Reflection.Metadata.dll",
+      "bytes": 517120,
+      "sha256": "3DE473FBC3E3E01EEF020CB82CB6A3EB288959E24E65175182A818C9D09DBE01"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/UnityPipeline.System.Runtime.CompilerServices.Unsafe.dll",
+      "bytes": 6656,
+      "sha256": "6F2BECAFBD15867D52BFAD08F77A23D26C818E55473D6347AEF41130572F14F7"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.Antlr4.Runtime.Standard.dll",
+      "bytes": 190976,
+      "sha256": "0665F957F8D249EC2CC7E2DA7ABDBE833A32324ABA851D50A8D0D67E78FB4A35"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.CsvHelper.dll",
+      "bytes": 146432,
+      "sha256": "6579323F95990735CD07BD74DB09A6337C4FEFD6585B082EECA7E1D2F906DB58"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.Google.Protobuf.dll",
+      "bytes": 458752,
+      "sha256": "973D35695C54714C1E9A2C9AF4C884C8C60A0B635397D12817E6B2AF4788CB82"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.Microsoft.Bcl.AsyncInterfaces.dll",
+      "bytes": 16384,
+      "sha256": "B174401BFA695E949B27D9A3E9A46B381E373A998F11151F16CB20AB45C8CCD9"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.Microsoft.Extensions.FileSystemGlobbing.dll",
+      "bytes": 38400,
+      "sha256": "F9AD1C617131C3886F480F21EB6C37FF0BA8E7198710B5D0CF7B0A9539838D64"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.System.Buffers.dll",
+      "bytes": 11776,
+      "sha256": "6B4064EEF806F54AED809183A7F65493DA79422964218B8BC4E46B652B88B979"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.System.Memory.dll",
+      "bytes": 132096,
+      "sha256": "AFCFC7C38741680B51A0A938269B668FDDC6ED1883C4122B58D42C8F62EC5BE4"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.System.Numerics.Vectors.dll",
+      "bytes": 147456,
+      "sha256": "932C997A473B34A4ACB0F342A0439EA267943C832DC9ABF7453CC53E699A1D5D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.System.Reflection.TypeExtensions.dll",
+      "bytes": 13824,
+      "sha256": "F61C84D46BBD4A93C278AB9520D6AD1DA54061B9B9265D3CB459C40682809BD8"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.System.Runtime.CompilerServices.Unsafe.dll",
+      "bytes": 8704,
+      "sha256": "1BA002A8E07F1DFF56D6F08DC1E39EE68B76AEC2D5C4E29B95C6805DF487B65D"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.System.Text.Encodings.Web.dll",
+      "bytes": 68608,
+      "sha256": "C81F52ABE1C38BEFCDDC402B7B0E5130E6B1FAEB95DFA2C6C6CE3789F7484DDC"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.System.Text.Json.dll",
+      "bytes": 595456,
+      "sha256": "A9F7F8163A598001D3B3A28F93B126F95C2F9F6FCD07F157101E909019D7803E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/Yarn.System.Threading.Tasks.Extensions.dll",
+      "bytes": 16896,
+      "sha256": "60F6C20A3AEC455E3E1AA6DFB133B8C5E85F7ACB8BA3D9A34041451EC3BE38B3"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/YarnSpinner.Compiler.dll",
+      "bytes": 392192,
+      "sha256": "D9EB6B6B3A3EBF209535082D1F04010B835F6B129533E661434AB79F3D28F37A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/YarnSpinner.dll",
+      "bytes": 189952,
+      "sha256": "C92E008FC9CAE114EC78B282EF9ED252033B77DA11C75B4226BF95F143C3415A"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/YarnSpinner.Unity.dll",
+      "bytes": 182784,
+      "sha256": "D4618202943491FC68C7C4B67D0F2FE21041DFB3BAAC0DAA017FC60EAA3BECC1"
+    },
+    {
+      "path": "M13_08A_QA_Data/Managed/YarnSpinner.Unity.pdb",
+      "bytes": 80596,
+      "sha256": "D2ACC91907F79D159894CAAB9DAF3BA0FF312E581C84362BAA0559B8700B359E"
+    },
+    {
+      "path": "M13_08A_QA_Data/Plugins/ARM64/AppUINativePlugin.dll",
+      "bytes": 53680,
+      "sha256": "AA5481F1838E3392757A8661927FD61A90417491F17A9A24D753BE0DFD62C9AD"
+    },
+    {
+      "path": "M13_08A_QA_Data/Plugins/x86_64/AppUINativePlugin.dll",
+      "bytes": 52144,
+      "sha256": "F2227AF57D2C01CAE8A2EC2D14BC5B32C4C2FF163B4BE22DB26E2397E22EBBF5"
+    },
+    {
+      "path": "M13_08A_QA_Data/Plugins/x86_64/lib_burst_generated.dll",
+      "bytes": 1422848,
+      "sha256": "6005C4AAD0F43FB59EBAEDF04886D66226F9CB395388319B63FAB155ACDC1D22"
+    },
+    {
+      "path": "M13_08A_QA_Data/Plugins/x86_64/lib_burst_generated.pdb",
+      "bytes": 7299072,
+      "sha256": "F50EBC7CC86AEA5AB0DBA808B4474C84FEB611C5BB998A073F7F5A76A173F548"
+    },
+    {
+      "path": "M13_08A_QA_Data/Resources/unity default resources",
+      "bytes": 5883716,
+      "sha256": "32B58BDB9CF090212B46A8CA7436DCDAE89E4EF43E9D55A835233C21D1347734"
+    },
+    {
+      "path": "M13_08A_QA_Data/Resources/unity_builtin_extra",
+      "bytes": 397816,
+      "sha256": "5CCC950176FF3741016B5DBD4492C5E99A0F54E5D4E6645CE5C4572D49AC1A9D"
+    },
+    {
+      "path": "M13_08A_QA_Data/resources.assets",
+      "bytes": 13370216,
+      "sha256": "F8FA8C84CD1417570DEAB3005D6CDA0E03CA695172D3F1DD8FC1E1BCAAB5BED6"
+    },
+    {
+      "path": "M13_08A_QA_Data/resources.assets.resS",
+      "bytes": 351312,
+      "sha256": "74BAAFADB9385A6CEBE4B71132ACDA3D236F5CE2B578D146747D0F56FB3C7A19"
+    },
+    {
+      "path": "M13_08A_QA_Data/RuntimeInitializeOnLoads.json",
+      "bytes": 5662,
+      "sha256": "A99AC44D5AF193EBB21C108BE6C27492EDF62C9E7E481828C2933410A83D6BA3"
+    },
+    {
+      "path": "M13_08A_QA_Data/ScriptingAssemblies.json",
+      "bytes": 5512,
+      "sha256": "36DB9A13D789AC33378BCBC0B7A8CE536B833F6D0CF9623C3A193303D6508FE2"
+    },
+    {
+      "path": "M13_08A_QA_Data/sharedassets0.assets",
+      "bytes": 51269736,
+      "sha256": "476C156D61F71D96509D5D936FADFE0F32D4B73B6C96644D9F3F714D5889CB7E"
+    },
+    {
+      "path": "M13_08A_QA_Data/sharedassets0.assets.resS",
+      "bytes": 162610864,
+      "sha256": "AEB7960900FCB4282960E40B5133056B8523D45F35E7CE586A1D32D8DDC053D9"
+    },
+    {
+      "path": "M13_08A_QA_Data/sharedassets0.resource",
+      "bytes": 12813600,
+      "sha256": "BCBD92A1126E93F103724D680AAA29441D43F2F843707F9110D1EB7022A359CF"
+    },
+    {
+      "path": "M13_08A_QA.exe",
+      "bytes": 667136,
+      "sha256": "C8B0D73DC40E4F2CDDBF656CFB7257FCB8273DA22E44E12A8694CD8E275C6FB2"
+    },
+    {
+      "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+      "bytes": 7828904,
+      "sha256": "502373378B4728A9AFAFAA114DAB89FE1F9828FACF3BFB39359F76290A80EED2"
+    },
+    {
+      "path": "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+      "bytes": 611240,
+      "sha256": "8D1A418F62FF213BB56F84B128CC6DCB54156EF40B2C79AE278BD1FDB1EFF8BC"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8A1082057AC5681DCD4E9C227ED7FB8EB42AC1618963B5DE3B65739DD77E2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040B69EA63A3827507B7C8DA9C7F549DC181C1C8AF4B7CA78CC97D710A"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/machine.config",
+      "bytes": 29066,
+      "sha256": "E91782A27FA39FC6C1D6EE8B08529F5D35052310D0006034B878EB04B8F2AF30"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/settings.map",
+      "bytes": 2622,
+      "sha256": "49C6160F9D54AF4270A3B4E997FC4A8301F79B9E2070118FA46DDBCBBC44F9A2"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/2.0/web.config",
+      "bytes": 11635,
+      "sha256": "CF2B54339E069B9E42F7D6795EECBF562C50C1011F4CA8F65F578FE52D97FF92"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8A1082057AC5681DCD4E9C227ED7FB8EB42AC1618963B5DE3B65739DD77E2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040B69EA63A3827507B7C8DA9C7F549DC181C1C8AF4B7CA78CC97D710A"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/machine.config",
+      "bytes": 33598,
+      "sha256": "E60AEC2C5115D65B3ACB3C55EA21576DBD770F579166C017125571E46AE560ED"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/settings.map",
+      "bytes": 2622,
+      "sha256": "CE1DB1AD8A9512073164E3ECCDC193F7EDA036E1A9733CAEC4635DE21B2865C8"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.0/web.config",
+      "bytes": 18802,
+      "sha256": "E38BB8CC68FE5B4EDECDFD288D094B9E8CED7629039B2A347682ABA0D8BD7492"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+      "bytes": 1605,
+      "sha256": "8A1082057AC5681DCD4E9C227ED7FB8EB42AC1618963B5DE3B65739DD77E2741"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+      "bytes": 60575,
+      "sha256": "751861040B69EA63A3827507B7C8DA9C7F549DC181C1C8AF4B7CA78CC97D710A"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/machine.config",
+      "bytes": 34056,
+      "sha256": "EE950004B576FB28DC85F4B0435ED04BF96612DE2E8B53BE84D07AFE85A0DE6C"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/settings.map",
+      "bytes": 2622,
+      "sha256": "CE1DB1AD8A9512073164E3ECCDC193F7EDA036E1A9733CAEC4635DE21B2865C8"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/4.5/web.config",
+      "bytes": 18811,
+      "sha256": "C4CBDDD4FD9347B58CC5A72B36DC4BA1AD2BB699E65869D05CD3FB9865F0D824"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/browscap.ini",
+      "bytes": 311984,
+      "sha256": "4DDD50F31FB968F30BEDEFC253A46DC3F2890192D05CDAA9E0A64A056EEE807E"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/config",
+      "bytes": 3815,
+      "sha256": "5776169973A26A387B8B3E5C0F2301A7AB9A6DD7C7D3EFA22A96ABC47FBF8662"
+    },
+    {
+      "path": "MonoBleedingEdge/etc/mono/mconfig/config.xml",
+      "bytes": 25817,
+      "sha256": "0C56E34C69124510FA8C19E7B4C2CA6C1C4FF460AE19F798DD0CA035809E396D"
+    },
+    {
+      "path": "QA_c7388df84fd84b2eb7a158b44a31a480_BurstDebugInformation_DoNotShip/Data/Plugins/x86_64/lib_burst_generated.txt",
+      "bytes": 620082,
+      "sha256": "1B584E7BFE1A1CF39A478B95EF57674CA414415CC6F6BFF8FD278E2328E9B3F1"
+    },
+    {
+      "path": "UnityCrashHandler64.exe",
+      "bytes": 1728936,
+      "sha256": "AA0245676628954CA40F362B3F81956E0FB71D5FFC3F9B4EAD53928245B9CEA0"
+    },
+    {
+      "path": "UnityPlayer.dll",
+      "bytes": 84319144,
+      "sha256": "5E58A1B00F43C2085DF78CC4C46EF06AF762EF08CAEC3092A4D68AA00922C24C"
+    },
+    {
+      "path": "WinPixEventRuntime.dll",
+      "bytes": 58368,
+      "sha256": "81ADCFD8253C3489BE720DA7E30F16004DC9A1F02A8B418C6C3AEF4993032E6D"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+[
+  {
+    "role": "Settings Audio",
+    "reference": "M13_03_Refined/refined_Audio_720.png",
+    "capture": "settings-audio_1280.png",
+    "referenceLTRB": [
+      96.0,
+      66.0,
+      1824.0,
+      1014.0
+    ],
+    "playerLTRB": [
+      96.0,
+      64.5,
+      1824.0,
+      1015.5
+    ],
+    "deltaLTRB": [
+      0.0,
+      -1.5,
+      0.0,
+      1.5
+    ]
+  },
+  {
+    "role": "Title Load manual",
+    "reference": "M13_04/load_manual_720.png",
+    "capture": "load-manual-first_1280.png",
+    "referenceLTRB": [
+      87.0,
+      49.5,
+      1833.0,
+      1030.5
+    ],
+    "playerLTRB": [
+      87.0,
+      49.5,
+      1833.0,
+      1030.5
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Timeline",
+    "reference": "M13_05_FinalPolish/Timeline_720.png",
+    "capture": "records-timeline-focus_1280.png",
+    "referenceLTRB": [
+      93.0,
+      45.0,
+      1827.0,
+      1033.5
+    ],
+    "playerLTRB": [
+      93.0,
+      45.0,
+      1827.0,
+      1033.5
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Archive",
+    "reference": "M13_05_FinalPolish/Archive_720.png",
+    "capture": "records-archive-detail_1280.png",
+    "referenceLTRB": [
+      93.0,
+      45.0,
+      1827.0,
+      1033.5
+    ],
+    "playerLTRB": [
+      93.0,
+      45.0,
+      1827.0,
+      1033.5
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Achievements",
+    "reference": "M13_05_FinalPolish/Achievements_720.png",
+    "capture": "records-achievements_1280.png",
+    "referenceLTRB": [
+      93.0,
+      45.0,
+      1827.0,
+      1033.5
+    ],
+    "playerLTRB": [
+      93.0,
+      45.0,
+      1827.0,
+      1033.5
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Settings Audio",
+    "reference": "M13_03_Refined/refined_Audio_900.png",
+    "capture": "settings-audio_1600.png",
+    "referenceLTRB": [
+      96.0,
+      64.8,
+      1824.0,
+      1015.2
+    ],
+    "playerLTRB": [
+      96.0,
+      64.8,
+      1824.0,
+      1015.2
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Title Load manual",
+    "reference": "M13_04/load_manual_900.png",
+    "capture": "load-manual-first_1600.png",
+    "referenceLTRB": [
+      86.4,
+      49.2,
+      1833.6,
+      1030.8
+    ],
+    "playerLTRB": [
+      86.4,
+      49.2,
+      1833.6,
+      1030.8
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Timeline",
+    "reference": "M13_05_FinalPolish/Timeline_900.png",
+    "capture": "records-timeline-focus_1600.png",
+    "referenceLTRB": [
+      93.6,
+      45.6,
+      1826.4,
+      1033.2
+    ],
+    "playerLTRB": [
+      93.6,
+      45.6,
+      1826.4,
+      1033.2
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Archive",
+    "reference": "M13_05_FinalPolish/Archive_900.png",
+    "capture": "records-archive-detail_1600.png",
+    "referenceLTRB": [
+      93.6,
+      45.6,
+      1826.4,
+      1033.2
+    ],
+    "playerLTRB": [
+      93.6,
+      45.6,
+      1826.4,
+      1033.2
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Achievements",
+    "reference": "M13_05_FinalPolish/Achievements_900.png",
+    "capture": "records-achievements_1600.png",
+    "referenceLTRB": [
+      93.6,
+      45.6,
+      1826.4,
+      1033.2
+    ],
+    "playerLTRB": [
+      93.6,
+      45.6,
+      1826.4,
+      1033.2
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Settings Audio",
+    "reference": "M13_03_Refined/refined_Audio_1080.png",
+    "capture": "settings-audio_1920.png",
+    "referenceLTRB": [
+      97.0,
+      65.0,
+      1823.0,
+      1015.0
+    ],
+    "playerLTRB": [
+      97.0,
+      65.0,
+      1823.0,
+      1015.0
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Title Load manual",
+    "reference": "M13_04/load_manual_1080.png",
+    "capture": "load-manual-first_1920.png",
+    "referenceLTRB": [
+      87.0,
+      49.0,
+      1833.0,
+      1031.0
+    ],
+    "playerLTRB": [
+      87.0,
+      49.0,
+      1833.0,
+      1031.0
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Timeline",
+    "reference": "M13_05_FinalPolish/Timeline_1080.png",
+    "capture": "records-timeline-focus_1920.png",
+    "referenceLTRB": [
+      94.0,
+      46.0,
+      1826.0,
+      1033.0
+    ],
+    "playerLTRB": [
+      94.0,
+      46.0,
+      1826.0,
+      1033.0
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Archive",
+    "reference": "M13_05_FinalPolish/Archive_1080.png",
+    "capture": "records-archive-detail_1920.png",
+    "referenceLTRB": [
+      94.0,
+      46.0,
+      1826.0,
+      1033.0
+    ],
+    "playerLTRB": [
+      94.0,
+      46.0,
+      1826.0,
+      1033.0
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "role": "Records Achievements",
+    "reference": "M13_05_FinalPolish/Achievements_1080.png",
+    "capture": "records-achievements_1920.png",
+    "referenceLTRB": [
+      94.0,
+      46.0,
+      1826.0,
+      1033.0
+    ],
+    "playerLTRB": [
+      94.0,
+      46.0,
+      1826.0,
+      1033.0
+    ],
+    "deltaLTRB": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]

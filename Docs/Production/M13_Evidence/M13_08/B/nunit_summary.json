@@ -1,0 +1,43 @@
+{
+  "baseline": 618,
+  "full": {
+    "id": "2",
+    "testcasecount": "622",
+    "result": "Passed",
+    "total": "622",
+    "passed": "622",
+    "failed": "0",
+    "inconclusive": "0",
+    "skipped": "0",
+    "asserts": "0",
+    "engine-version": "3.5.0.0",
+    "clr-version": "4.0.30319.42000",
+    "start-time": "2026-12-16 06:24:39Z",
+    "end-time": "2026-12-16 06:25:03Z",
+    "duration": "23.6296394"
+  },
+  "focused": {
+    "id": "2",
+    "testcasecount": "45",
+    "result": "Passed",
+    "total": "45",
+    "passed": "45",
+    "failed": "0",
+    "inconclusive": "0",
+    "skipped": "0",
+    "asserts": "0",
+    "engine-version": "3.5.0.0",
+    "clr-version": "4.0.30319.42000",
+    "start-time": "2026-12-16 06:22:14Z",
+    "end-time": "2026-12-16 06:22:26Z",
+    "duration": "11.209502"
+  },
+  "retained": 618,
+  "additions": [
+    "M1303SettingsSceneTests.SharedSettingsSliderTrackHasReadableBoundaryWithoutChangingHitTargets",
+    "ProjectAllTime.Tests.Editor.M1305RecordsRedesignTests.ProductionRailRow_WhenFocused_ShouldContainItsFocusIndicator(\"TimelineRoot/Templates/TimelineEntryItemTemplate\")",
+    "ProjectAllTime.Tests.Editor.M1306BacklogTests.SessionCount_RemainsWithinItsBoxAndClearOfCaption(400)",
+    "ProjectAllTime.Tests.Editor.M1306BacklogTests.SessionCount_RemainsWithinItsBoxAndClearOfCaption(int.MaxValue)"
+  ],
+  "changedCaseIds": 605
+}

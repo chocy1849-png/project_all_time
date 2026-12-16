@@ -1,0 +1,956 @@
+[
+  {
+    "capture": "backlog-first_1280",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 9.293701171875,
+    "passed": true
+  },
+  {
+    "capture": "backlog-first_1280",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 9.60009765625,
+    "thumbLTRB": [
+      8.0,
+      358.39996337890625,
+      8.0,
+      6.103515625e-05
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-first_1600",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 11.6173095703125,
+    "passed": true
+  },
+  {
+    "capture": "backlog-first_1600",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 12.0,
+    "thumbLTRB": [
+      10.0,
+      448.0,
+      10.0,
+      0.0
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-first_1920",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 13.940673828125,
+    "passed": true
+  },
+  {
+    "capture": "backlog-first_1920",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 14.4000244140625,
+    "thumbLTRB": [
+      12.0,
+      537.6000366210938,
+      12.0,
+      0.0
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-last_1280",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 9.293701171875,
+    "passed": true
+  },
+  {
+    "capture": "backlog-last_1280",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 9.60009765625,
+    "thumbLTRB": [
+      8.0,
+      -3.814697265625e-05,
+      8.0,
+      358.4000549316406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-last_1600",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 11.6173095703125,
+    "passed": true
+  },
+  {
+    "capture": "backlog-last_1600",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 12.0,
+    "thumbLTRB": [
+      10.0,
+      -1.52587890625e-05,
+      10.0,
+      448.00001525878906
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-last_1920",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 13.940673828125,
+    "passed": true
+  },
+  {
+    "capture": "backlog-last_1920",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 14.4000244140625,
+    "thumbLTRB": [
+      12.0,
+      0.0,
+      12.0,
+      537.6000061035156
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-middle_1280",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 9.293701171875,
+    "passed": true
+  },
+  {
+    "capture": "backlog-middle_1280",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 9.60009765625,
+    "thumbLTRB": [
+      8.0,
+      179.20001220703125,
+      8.0,
+      179.20001220703125
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-middle_1600",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 11.6173095703125,
+    "passed": true
+  },
+  {
+    "capture": "backlog-middle_1600",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 12.0,
+    "thumbLTRB": [
+      10.0,
+      224.0,
+      10.0,
+      224.0
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-middle_1920",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 13.940673828125,
+    "passed": true
+  },
+  {
+    "capture": "backlog-middle_1920",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 14.4000244140625,
+    "thumbLTRB": [
+      12.0,
+      268.79998779296875,
+      12.0,
+      268.8000183105469
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-reopen_1280",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 9.293701171875,
+    "passed": true
+  },
+  {
+    "capture": "backlog-reopen_1280",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 9.60009765625,
+    "thumbLTRB": [
+      8.0,
+      -3.814697265625e-05,
+      8.0,
+      358.4000549316406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-reopen_1600",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 11.6173095703125,
+    "passed": true
+  },
+  {
+    "capture": "backlog-reopen_1600",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 12.0,
+    "thumbLTRB": [
+      10.0,
+      -1.52587890625e-05,
+      10.0,
+      448.00001525878906
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-reopen_1920",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 13.940673828125,
+    "passed": true
+  },
+  {
+    "capture": "backlog-reopen_1920",
+    "check": "Backlog reserved scrollbar lane",
+    "viewportToHitLane": 14.4000244140625,
+    "thumbLTRB": [
+      12.0,
+      0.0,
+      12.0,
+      537.6000061035156
+    ],
+    "passed": true
+  },
+  {
+    "capture": "backlog-short_1280",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 9.402099609375,
+    "passed": true
+  },
+  {
+    "capture": "backlog-short_1600",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 11.7525634765625,
+    "passed": true
+  },
+  {
+    "capture": "backlog-short_1920",
+    "check": "Backlog displayed count and caption gap",
+    "clearance": 14.1031494140625,
+    "passed": true
+  },
+  {
+    "capture": "load-auto_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      11.91815185546875,
+      9.513591766357422,
+      12.9207763671875,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-auto_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      14.8978271484375,
+      11.891960144042969,
+      16.15093994140625,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-auto_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      17.8773193359375,
+      14.270355224609375,
+      19.381103515625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-manual-first_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      10.84393310546875,
+      9.513591766357422,
+      10.95855712890625,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-manual-first_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      13.5550537109375,
+      11.891960144042969,
+      13.6981201171875,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-manual-first_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      16.2659912109375,
+      14.270355224609375,
+      16.437744140625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-manual-last_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "02 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      9.76971435546875,
+      9.513591766357422,
+      9.88433837890625,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-manual-last_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "02 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      12.2122802734375,
+      11.891960144042969,
+      12.3553466796875,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-manual-last_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "02 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      14.6546630859375,
+      14.270355224609375,
+      14.826416015625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-quick-populated_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      11.91815185546875,
+      9.513591766357422,
+      12.9207763671875,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-quick-populated_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      14.8978271484375,
+      11.891960144042969,
+      16.15093994140625,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-quick-populated_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      17.8773193359375,
+      14.270355224609375,
+      19.381103515625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-quick_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      11.91815185546875,
+      9.513591766357422,
+      12.9207763671875,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-quick_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      14.8978271484375,
+      11.891960144042969,
+      16.15093994140625,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "load-quick_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      17.8773193359375,
+      14.270355224609375,
+      19.381103515625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-archive-category-focus_1280",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/CategoryPane/CategoryScroll/Viewport/Content/ArchiveCategoryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      1.5999908447265625,
+      197.6000213623047,
+      1.600006103515625,
+      54.39997863769531
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-archive-category-focus_1600",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/CategoryPane/CategoryScroll/Viewport/Content/ArchiveCategoryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      2.0,
+      247.0,
+      2.0,
+      68.0
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-archive-category-focus_1920",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/CategoryPane/CategoryScroll/Viewport/Content/ArchiveCategoryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      2.399993896484375,
+      296.4000244140625,
+      2.399993896484375,
+      81.60003662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-archive-detail_1280",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      1.5999755859375,
+      127.20001983642578,
+      1.5999755859375,
+      169.5999984741211
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-archive-detail_1600",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      2.0,
+      159.00003814697266,
+      2.0,
+      211.99999237060547
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-archive-detail_1920",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/ArchiveRoot/ContentState/EntryPane/EntryScroll/Viewport/Content/ArchiveEntryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      2.39996337890625,
+      190.80001831054688,
+      2.39996337890625,
+      254.39999389648438
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-timeline-focus_1280",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      1.5999908447265625,
+      227.1999969482422,
+      1.600006103515625,
+      1.5999908447265625
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-timeline-focus_1600",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      2.0,
+      284.0000305175781,
+      2.0,
+      2.0
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-timeline-focus_1920",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/ChaptersPane/ChapterScroll/Viewport/Content/TimelineChapterItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      2.399993896484375,
+      340.8000183105469,
+      2.399993896484375,
+      2.4000244140625
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-timeline-last_1280",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      28.800018310546875,
+      1.5999374389648438,
+      1.5999755859375,
+      294.4000930786133
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-timeline-last_1600",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      36.0,
+      1.9999465942382812,
+      2.0,
+      368.00008392333984
+    ],
+    "passed": true
+  },
+  {
+    "capture": "records-timeline-last_1920",
+    "check": "Records focus stroke viewport clearance",
+    "hierarchy": "VNCanvas/ModalLayer/RecordsModal/Panel/Content/TimelineRoot/TimelinePane/ContentState/EntryScroll/Viewport/Content/TimelineEntryItemTemplate(Clone)/M13_Focus",
+    "clearanceLTRB": [
+      43.20001220703125,
+      2.3998870849609375,
+      2.39990234375,
+      441.6001434326172
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-auto_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      11.91815185546875,
+      9.513591766357422,
+      12.9207763671875,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-auto_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      14.8978271484375,
+      11.891960144042969,
+      16.15093994140625,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-auto_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      17.8773193359375,
+      14.270355224609375,
+      19.381103515625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-invalid_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      10.84393310546875,
+      9.513591766357422,
+      10.95855712890625,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-invalid_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      13.5550537109375,
+      11.891960144042969,
+      13.6981201171875,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-invalid_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      16.2659912109375,
+      14.270355224609375,
+      16.437744140625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-long-selected_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      10.84393310546875,
+      9.513591766357422,
+      10.95855712890625,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-long-selected_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      13.5550537109375,
+      11.891960144042969,
+      13.6981201171875,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-long-selected_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      16.2659912109375,
+      14.270355224609375,
+      16.437744140625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-manual-populated_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      10.84393310546875,
+      9.513591766357422,
+      10.95855712890625,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-manual-populated_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      13.5550537109375,
+      11.891960144042969,
+      13.6981201171875,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-manual-populated_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      16.2659912109375,
+      14.270355224609375,
+      16.437744140625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-manual_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      10.84393310546875,
+      9.513591766357422,
+      10.95855712890625,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-manual_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      13.5550537109375,
+      11.891960144042969,
+      13.6981201171875,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-manual_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      16.2659912109375,
+      14.270355224609375,
+      16.437744140625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-overwrite_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      10.84393310546875,
+      9.513591766357422,
+      10.95855712890625,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-overwrite_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      13.5550537109375,
+      11.891960144042969,
+      13.6981201171875,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-overwrite_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 02",
+    "lines": 1,
+    "clearanceLTRB": [
+      16.2659912109375,
+      14.270355224609375,
+      16.437744140625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-quick_1280",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      11.91815185546875,
+      9.513591766357422,
+      12.9207763671875,
+      10.637916564941406
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-quick_1600",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      14.8978271484375,
+      11.891960144042969,
+      16.15093994140625,
+      13.297386169433594
+    ],
+    "passed": true
+  },
+  {
+    "capture": "save-quick_1920",
+    "check": "Save/Load single-line page indicator",
+    "hierarchy": "VNCanvas/ModalLayer/SaveLoadModal/M13_Main/Footer/PageIndicatorText",
+    "text": "01 / 01",
+    "lines": 1,
+    "clearanceLTRB": [
+      17.8773193359375,
+      14.270355224609375,
+      19.381103515625,
+      15.956878662109375
+    ],
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-max_1280",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-max_1600",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-max_1920",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-mid_1280",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-mid_1600",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-mid_1920",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-min_1280",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-min_1600",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio-min_1920",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio_1280",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio_1600",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  },
+  {
+    "capture": "settings-audio_1920",
+    "check": "Audio peer track edge alignment in 1920 reference pixels",
+    "drift": 0.0,
+    "passed": true
+  }
+]

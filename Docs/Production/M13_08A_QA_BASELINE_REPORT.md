@@ -73,3 +73,13 @@ The executable and UnityPlayer.dll both have AMD64 PE headers. The same package 
 ## Handoff
 
 Use the [evidence index and commands](M13_Evidence/M13_08/A/README.md) on feat/m13-08-integration-qa. Phase B is pending owner direction. The [execution ledger](M13_08_EXECUTION_STATE.md) carries A–H.
+
+
+## Phase B issue dispositions
+
+| Historical item | Phase B outcome | Follow-through |
+| --- | --- | --- |
+| M13-08-04 | Visual coverage passed at all three target sizes. B-01 through B-05 record the defects, remediation and final verification. | C retains physical interaction acceptance. |
+| M13-08-05 | The isolated Windows QA Player glyph and containment audit passed. | F retains final production Player verification. |
+
+[Phase B issue details and evidence](M13_08B_VISUAL_QA_REPORT.md)

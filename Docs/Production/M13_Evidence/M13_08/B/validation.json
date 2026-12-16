@@ -1,0 +1,24 @@
+{
+  "peMachine": "AMD64",
+  "appInfoMatchesManifest": true,
+  "productionFileSha256": {
+    "Assets/_Project/Scenes/VN_Main.unity": "2dfa16f0ace65d6067e4d194e7b6c27e0f82960bb909e9686418d9f04184f185",
+    "Packages/manifest.json": "e9fe731e18f20e90461a4568083c4c68e187d178dbe3828b2f78e84cb14cf819",
+    "Packages/packages-lock.json": "c06cb741bbb6126c2a44076c12609676732834be5487a4451caa0ff9e693dcbb",
+    "ProjectSettings/ProjectSettings.asset": "0445cb149a4dbacdc686eb1e142be9b23d5a0450571481061af886fee5dfaaef",
+    "ProjectSettings/EditorBuildSettings.asset": "c588e4c13adca448fd5be71f4304c99081d5064957d223b2a7797e9cf3d0b81d"
+  },
+  "implementationSha": "c3337ebe871821b242d5494e642c60e21d6cd6ef",
+  "playableBuildReport": "[M13-08A] BuildReport Succeeded; errors=0; warnings=486; started=2026-12-16T06:19:30.1643688; ended=2026-12-16T06:19:49.1296727; target=StandaloneWindows64; options=ForceOptimizeScriptCompilation, Il2CPP, CompressTextures, StripDebugSymbols, ShaderLivelinkSupport, Development; backend=Mono2x; guid=fa1a0f4fa363470696a084c22fae0127; company=ProjectAllTime_M13_08A_QA; product=QA_c7388df84fd84b2eb7a158b44a31a480; bytes=447788719",
+  "unityVersion": "6000.3.21f1",
+  "product": "QA_c7388df84fd84b2eb7a158b44a31a480",
+  "company": "ProjectAllTime_M13_08A_QA",
+  "playerExitCode": 0,
+  "qaGuard": "[M13-08A] preflight: ProjectAllTime_M13_08A_QA/QA_c7388df84fd84b2eb7a158b44a31a480; engine path and all three roots match; mode=visual; build=fa1a0f4fa363470696a084c22fae0127",
+  "verifiedManifestFiles": 340,
+  "manifestSha256": "cc845f0e566508ede643322fd097ddad439b0b0869143e5f83a0df94b1532228",
+  "exeSha256": "c8b0d73dc40e4f2cddbf656cfb7257fcb8273da22e44e12a8694cd8e275c6fb2",
+  "productionSettingsMatchA": true,
+  "productionGameDataAndPrefsUnchanged": true,
+  "originalCheckoutAccess": "Read-only design-reference verification"
+}

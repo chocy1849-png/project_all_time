@@ -1,0 +1,13 @@
+{
+  "total": 486,
+  "groups": {
+    "Pipeline: No RuntimePipelineConfig asset found (Project Settings > Pipeline > Runtime). Pipeline will be disabled in Player builds.": 1,
+    "Hidden/Sentis/Pad": 1,
+    "Hidden/Sentis/ConvTranspose": 6,
+    "Hidden/Sentis/ScatterND": 9,
+    "Hidden/Sentis/GridSample": 3,
+    "Hidden/Sentis/ScatterElements": 2,
+    "Hidden/Sentis/SliceSet": 4,
+    "ConvGeneric": 460
+  }
+}
