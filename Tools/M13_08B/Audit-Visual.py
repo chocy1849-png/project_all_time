@@ -38,6 +38,8 @@ def visible_source(text):
 def audit(run, source):
     index, geometry, glyphs = [], [], []
     for png in sorted(run.glob("*.png")):
+        if png.name.endswith(".background.png"):
+            continue
         data = png.with_suffix(".json")
         frame = json.loads(data.read_text(encoding="utf-8"))
         size = frame["width"], frame["height"]

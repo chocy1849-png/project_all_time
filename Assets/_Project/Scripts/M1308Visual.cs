@@ -498,6 +498,9 @@ namespace ProjectAllTime.QA
             public string path, type, source, resolved, fonts, materials;
             public uint[] unicode;
             public int lines;
+            public Color color;
+            public float inheritedAlpha;
+            public bool hasSelectable, interactable;
             public Rect bounds, mask, glyphBounds;
             public Vector2 preferred;
             public float scale;
@@ -549,6 +552,29 @@ namespace ProjectAllTime.QA
                     File.WriteAllText(prefix + ".json", JsonUtility.ToJson(frame));
                 }
                 finally { Object.Destroy(screenshot); }
+
+                // Capture a paired background while preserving the same layout and graphics.
+                var labels = Object.FindObjectsByType<TMP_Text>(FindObjectsSortMode.None)
+                    .Where(label => label.isActiveAndEnabled && label.canvasRenderer != null && label.canvasRenderer.GetInheritedAlpha() > .001f)
+                    .Select(label => (renderer: label.canvasRenderer, alpha: label.canvasRenderer.GetAlpha())).ToArray();
+                try
+                {
+                    foreach (var label in labels) label.renderer.SetAlpha(0);
+                    yield return null;
+                    yield return new WaitForEndOfFrame();
+                    var backdrop = ScreenCapture.CaptureScreenshotAsTexture();
+                    try
+                    {
+                        Check(backdrop.width == frame.width && backdrop.height == frame.height, "Wrong paired-background size");
+                        File.WriteAllBytes(prefix + ".background.png", backdrop.EncodeToPNG());
+                    }
+                    finally { Object.Destroy(backdrop); }
+                }
+                finally
+                {
+                    foreach (var label in labels)
+                        if (label.renderer != null) label.renderer.SetAlpha(label.alpha);
+                }
             }
 
             private static Element[] ReadElements() => Object.FindObjectsByType<Graphic>(FindObjectsSortMode.None)
@@ -570,6 +596,9 @@ namespace ProjectAllTime.QA
                     path = parent.name + "/" + path;
                 var element = new Element { path = path, type = graphic.GetType().Name, bounds = ScreenRect(rect, camera),
                     mask = mask, scale = canvas.scaleFactor };
+                var control = graphic.GetComponentInParent<Selectable>();
+                element.hasSelectable = control != null;
+                element.interactable = control != null && control.IsInteractable();
                 if (graphic is TMP_Text text)
                 {
                     element.source = text.text;
@@ -577,6 +606,8 @@ namespace ProjectAllTime.QA
                     element.resolved = new string(characters.Select(c => c.character).ToArray());
                     element.fonts = string.Join("|", characters.Select(c => c.fontAsset == null ? "" : c.fontAsset.name).Distinct());
                     element.lines = text.textInfo.lineCount;
+                    element.color = text.color;
+                    element.inheritedAlpha = text.canvasRenderer.GetInheritedAlpha();
                     element.unicode = characters.Select(c => c.textElement == null ? 0u : c.textElement.unicode).ToArray();
                     element.materials = string.Join("|", characters.Select(c => c.material == null || c.material.mainTexture == null
                         ? "" : c.material.name + "/" + c.material.mainTexture.name).Distinct());
