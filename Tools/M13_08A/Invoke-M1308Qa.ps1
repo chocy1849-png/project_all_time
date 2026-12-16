@@ -97,8 +97,14 @@ if (Test-Path -LiteralPath $log) { throw "Existing attempt log. Preserve the att
 $playerAction = $Action -in 'PlayerWrite','PlayerRead','Visual'
 $editorPlay = $Action -in 'EditorWrite','EditorRead'
 $editorQaIdentity = $editorPlay -or $Action -in 'Discover','EditMode'
-if (!$playerAction -and (Test-Path -LiteralPath (Join-Path $project 'Temp/UnityLockfile'))) {
-    throw 'The project has a Unity lockfile. Close its Editor before running QA.'
+$lockPath = Join-Path $project 'Temp/UnityLockfile'
+if (!$playerAction -and (Test-Path -LiteralPath $lockPath)) {
+    try {
+        $lockProbe = [IO.File]::Open($lockPath, 'Open', 'Read', 'None')
+        $lockProbe.Dispose()
+    } catch [IO.IOException] {
+        throw 'Unity holds the project lock. Close its Editor before running QA.'
+    }
 }
 $root = if ($editorPlay) { Join-Path $run 'storage' } else { $persistent }
 Assert-NoReparsePoint $root
