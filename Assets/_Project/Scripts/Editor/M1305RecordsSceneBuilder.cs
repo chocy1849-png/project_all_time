@@ -237,7 +237,7 @@ public static class M1305RecordsSceneBuilder
             Role(label, 16, "SemiBold", MainText);
             Insets(label.transform, 53, 0, 85, 0);
             var tag = tab.Find("M13_TabTag").GetComponent<TMP_Text>();
-            Role(tag, 11, "Medium", SecondaryText);
+            Role(tag, 11, "Medium", new Color32(231, 235, 231, 255));
             tag.alignment = TextAlignmentOptions.MidlineRight;
             var indicator = tab.Find("SelectedIndicator").GetComponent<UnityEngine.UI.Image>();
             var underline = RecordsImage(indicator.transform, "Underline");
@@ -323,12 +323,12 @@ public static class M1305RecordsSceneBuilder
         var chapterTitle = (TMP_Text)chapter.FindProperty("titleText").objectReferenceValue;
         var chapterState = (TMP_Text)chapter.FindProperty("stateText").objectReferenceValue;
         var tag = CreateLabel(chapterTemplate, "M13_ChapterTag", "CHAPTER", 12);
-        Role(tag, 12, "Medium", Gold);
+        Role(tag, 12, "Medium", new Color32(242, 220, 181, 255));
         Band(tag.transform, 17, 27, 17, 20);
         Role(chapterTitle, 17, "SemiBold", MainText);
         chapterTitle.enableWordWrapping = true;
         Band(chapterTitle.transform, 17, 48, 17, 49);
-        Role(chapterState, 12, "Regular", SecondaryText);
+        Role(chapterState, 12, "Regular", new Color32(231, 235, 231, 255));
         Band(chapterState.transform, 17, 100, 17, 20);
         var accent = (GameObject)chapter.FindProperty("selectedIndicator").objectReferenceValue;
         if (accent != null && accent.TryGetComponent<UnityEngine.UI.Image>(out var accentImage))

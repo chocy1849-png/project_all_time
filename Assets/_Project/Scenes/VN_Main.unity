@@ -4152,8 +4152,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4290626231
-  m_fontColor: {r: 0.7176471, g: 0.7607843, b: 0.7411765, a: 1}
+    rgba: 4293389287
+  m_fontColor: {r: 0.90588235, g: 0.92156863, b: 0.90588235, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -9873,8 +9873,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4290626231
-  m_fontColor: {r: 0.7176471, g: 0.7607843, b: 0.7411765, a: 1}
+    rgba: 4293389287
+  m_fontColor: {r: 0.90588235, g: 0.92156863, b: 0.90588235, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -15301,8 +15301,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 0.84313726, g: 0.72156864, b: 0.5411765, a: 1}
+    rgba: 4290108658
+  m_fontColor: {r: 0.94901961, g: 0.8627451, b: 0.70980392, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -17433,8 +17433,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 0.7176471, g: 0.7607843, b: 0.7411765, a: 1}
+    rgba: 4293389287
+  m_fontColor: {r: 0.90588235, g: 0.92156863, b: 0.90588235, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -40094,8 +40094,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4290626231
-  m_fontColor: {r: 0.7176471, g: 0.7607843, b: 0.7411765, a: 1}
+    rgba: 4293389287
+  m_fontColor: {r: 0.90588235, g: 0.92156863, b: 0.90588235, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -83320,8 +83320,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4290626231
-  m_fontColor: {r: 0.7176471, g: 0.7607843, b: 0.7411765, a: 1}
+    rgba: 4293389287
+  m_fontColor: {r: 0.90588235, g: 0.92156863, b: 0.90588235, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:

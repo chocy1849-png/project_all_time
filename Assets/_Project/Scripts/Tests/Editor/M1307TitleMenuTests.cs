@@ -42,6 +42,10 @@ namespace ProjectAllTime.Tests.Editor
                     float Luminance(Color c) => .2126f * c.r + .7152f * c.g + .0722f * c.b;
                     Assert.That((Luminance(focus) + .05f) / (Luminance(pressed) + .05f),
                         Is.GreaterThanOrEqualTo(3f), button.name);
+                    var selected = button.colors.selectedColor.linear;
+                    var label = ((Color)new Color32(237, 234, 227, 255)).linear;
+                    Assert.That((Luminance(label) + .05f) / (Luminance(selected) + .05f),
+                        Is.GreaterThanOrEqualTo(5f), button.name);
                 }
                 var records = (RectTransform)buttons[3].transform;
                 var settings = (RectTransform)buttons[4].transform;
