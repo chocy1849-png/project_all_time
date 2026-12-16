@@ -104,17 +104,22 @@ namespace ProjectAllTime.QA
                         Field<Button>(binding, "rebindButton").onClick.Invoke();
                         yield return audit.Capture("settings-listening", width);
                         settings.PrepareForClose();
+                        var originalBackground = InputSystem.settings.backgroundBehavior;
+                        InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
                         var keyboard = InputSystem.AddDevice<Keyboard>();
                         try
                         {
                             Field<Button>(binding, "rebindButton").onClick.Invoke();
                             InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A));
+                            InputSystem.Update();
                             yield return audit.Capture("settings-conflict", width,
                                 () => !Find<VNControlsSettingsView>().IsListening);
                             InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+                            InputSystem.Update();
                             yield return null;
                             Field<Button>(binding, "rebindButton").onClick.Invoke();
                             InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.Escape));
+                            InputSystem.Update();
                             yield return audit.Capture("settings-rebind-cancel", width,
                                 () => !Find<VNControlsSettingsView>().IsListening);
                         }
@@ -122,6 +127,7 @@ namespace ProjectAllTime.QA
                         {
                             settings.PrepareForClose();
                             InputSystem.RemoveDevice(keyboard);
+                            InputSystem.settings.backgroundBehavior = originalBackground;
                         }
                     }
                 }
