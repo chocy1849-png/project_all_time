@@ -9,6 +9,9 @@ using ProjectAllTime.VN.Dialogue;
 using ProjectAllTime.VN.Records.UI;
 using ProjectAllTime.VN.Records.Gallery.UI;
 using ProjectAllTime.VN.Records.Archive.UI;
+using ProjectAllTime.VN.Records.Timeline;
+using ProjectAllTime.VN.Records.Timeline.UI;
+using ProjectAllTime.VN.Records;
 using ProjectAllTime.VN.MetaProgress;
 using ProjectAllTime.VN.Presentation;
 using ProjectAllTime.VN.SaveLoad;
@@ -16,6 +19,9 @@ using ProjectAllTime.VN.Settings;
 using ProjectAllTime.VN.Title;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using ProjectAllTime.VN.Records.Archive;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using Object = UnityEngine.Object;
@@ -81,6 +87,25 @@ namespace ProjectAllTime.QA
                         Field<Button>(binding, "rebindButton").onClick.Invoke();
                         yield return audit.Capture("settings-listening", width);
                         settings.PrepareForClose();
+                        var keyboard = InputSystem.AddDevice<Keyboard>();
+                        try
+                        {
+                            Field<Button>(binding, "rebindButton").onClick.Invoke();
+                            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.A));
+                            yield return audit.Capture("settings-conflict", width,
+                                () => !Find<VNControlsSettingsView>().IsListening);
+                            InputSystem.QueueStateEvent(keyboard, new KeyboardState());
+                            yield return null;
+                            Field<Button>(binding, "rebindButton").onClick.Invoke();
+                            InputSystem.QueueStateEvent(keyboard, new KeyboardState(Key.Escape));
+                            yield return audit.Capture("settings-rebind-cancel", width,
+                                () => !Find<VNControlsSettingsView>().IsListening);
+                        }
+                        finally
+                        {
+                            settings.PrepareForClose();
+                            InputSystem.RemoveDevice(keyboard);
+                        }
                     }
                 }
                 var control = settings.GetComponentsInChildren<Slider>().FirstOrDefault(s => s.IsInteractable());
@@ -101,6 +126,16 @@ namespace ProjectAllTime.QA
                         dropdown.Show();
                         yield return audit.Capture("settings-dropdown", width, () => dropdown.IsExpanded);
                         dropdown.Hide();
+                        var display = Find<VNDisplaySettingsView>();
+                        var mode = Field<TMP_Dropdown>(display, "displayModeDropdown");
+                        var supported = Field<TMP_Dropdown>(display, "resolutionDropdown");
+                        mode.value = 0;
+                        yield return null;
+                        yield return SetResolution(width);
+                        yield return audit.Capture("settings-disabled", width, () => !supported.interactable);
+                        mode.value = 1;
+                        yield return null;
+                        yield return SetResolution(width);
                     }
                 }
             }
@@ -140,6 +175,30 @@ namespace ProjectAllTime.QA
                 "Fixture Archive unlock");
             Check(progress.TryUnlockChapter("prologue_part_01"), "Fixture chapter unlock");
 
+            var timelineCatalog = Field<VNTimelineCatalog>(Find<VNRecordsRuntimeBootstrap>(), "timelineCatalog");
+            foreach (var entry in timelineCatalog.Entries)
+                if (!string.IsNullOrEmpty(entry.DiscoveryLineId)) progress.TryRecordReadLine(entry.DiscoveryLineId);
+            var firstEntry = timelineCatalog.Entries.First();
+            progress.TryRecordReadLine(firstEntry.CompletionLineId);
+            Check(records.TrySelectTab(VNRecordsTab.Timeline), "Switch to discovered Timeline");
+            var timeline = Find<VNTimelineView>();
+            timeline.Refresh();
+            timeline.TrySelectChapter("prologue_part_01");
+            var chapter = timeline.GetComponentsInChildren<VNTimelineChapterItem>().FirstOrDefault();
+            if (chapter != null) Field<Button>(chapter, "button").Select();
+            yield return audit.Capture("records-timeline-focus", width);
+            var entries = timeline.GetComponentsInChildren<VNTimelineEntryItem>().Where(item => item.gameObject.activeInHierarchy)
+                .Select(item => item.GetComponentInChildren<Button>()).Where(button => button != null && button.IsInteractable()).ToArray();
+            if (entries.Length > 0)
+            {
+                entries[0].onClick.Invoke();
+                yield return audit.Capture("records-timeline-replay", width);
+                entries[^1].Select();
+                entries[^1].onClick.Invoke();
+                yield return audit.Capture("records-timeline-last", width);
+            }
+
+            Check(records.TrySelectTab(VNRecordsTab.Gallery), "Return to unlocked Gallery");
             gallery.Refresh();
             Field<Button>(gallery, "unlockedFilterButton").onClick.Invoke();
             yield return audit.Capture("records-gallery-unlocked", width);
@@ -157,7 +216,24 @@ namespace ProjectAllTime.QA
             Check(records.TrySelectTab(VNRecordsTab.Archive), "Switch to Archive");
             var archive = Find<VNArchiveView>();
             Check(archive.TrySelectCategory("care") && archive.TrySelectEntry("session_conditions"), "Select fixture Archive document");
+            var categoryButton = archive.GetComponentsInChildren<VNArchiveCategoryItem>()
+                .Select(item => item.GetComponentInChildren<Button>()).LastOrDefault();
+            if (categoryButton != null) categoryButton.Select();
+            yield return audit.Capture("records-archive-category-focus", width);
+            var entryButton = archive.GetComponentsInChildren<VNArchiveEntryItem>()
+                .Select(item => item.GetComponentInChildren<Button>()).LastOrDefault();
+            if (entryButton != null) entryButton.Select();
             yield return audit.Capture("records-archive-detail", width);
+            var archiveDetail = Find<VNArchiveDetailView>();
+            var longBody = string.Join("\n\n", Enumerable.Range(1, 32)
+                .Select(i => $"QA {i:00} — 긴 문서의 첫 줄과 마지막 줄을 확인합니다. Ctrl / Right Control."));
+            var projection = new VNArchiveEntryProjection("qa_long", "care", "QA — 긴 문서", "격리된 표시 검증",
+                longBody, null, 0, true);
+            Check(archiveDetail.Bind(projection, out var archiveDiagnostic), archiveDiagnostic);
+            yield return audit.Capture("records-archive-long", width);
+            var documentScroll = Field<RectTransform>(archiveDetail, "bodyScrollRect").GetComponent<ScrollRect>();
+            documentScroll.verticalNormalizedPosition = 0;
+            yield return audit.Capture("records-archive-long-end", width);
             Check(archive.TrySelectEntry("companions"), "Switch Archive document");
             yield return audit.Capture("records-archive-switch", width);
             Check(records.TrySelectTab(VNRecordsTab.Achievements), "Switch to Achievements");
@@ -179,6 +255,30 @@ namespace ProjectAllTime.QA
             Check(modals.CloseActiveModal(), "Close Backlog");
             save.OpenSave();
             yield return audit.Capture("save-manual", width, () => save.IsModalOpen && save.CurrentMode == VNSaveLoadMode.Save);
+            var manual = new VNSaveSlotKey(VNSaveSlotType.Manual, 0);
+            yield return WaitFor(() => save.SaveManual(0).Succeeded, "isolated Manual Save");
+            yield return audit.Capture("save-manual-populated", width);
+            Check(save.SaveManual(0).Status == VNSaveLoadOperationStatus.ConfirmationRequired, "Manual overwrite prompt");
+            yield return audit.Capture("save-overwrite", width, () => save.IsOverwriteConfirmationActive);
+            save.CancelManualOverwrite();
+            var corrupt = new VNSaveSlotKey(VNSaveSlotType.Manual, 1);
+            var longTitle = new VNSaveSlotKey(VNSaveSlotType.Manual, 2);
+            Check(save.Repository.TryGetSlotPath(corrupt, out var corruptPath), "Synthetic malformed slot path");
+            File.WriteAllText(corruptPath, "{ QA malformed JSON");
+            var fixture = save.Repository.Read(manual).SaveData;
+            fixture.slotIndex = 2;
+            fixture.sceneTitle = "QA — 아주 긴 장면 제목 · M5 Technical Checkpoint A/B · 2026-12-16 · 우리가 만났던 모든 시대";
+            fixture.thumbnailFileName = "";
+            Check(save.Repository.Write(longTitle, fixture).Succeeded, "Synthetic slot content");
+            save.Close();
+            save.OpenLoad();
+            save.RefreshSlots();
+            var focusSlot = Find<VNSaveLoadModal>().GetComponentsInChildren<VNSaveSlotItem>()
+                .Select(item => Field<Button>(item, "rootButton")).FirstOrDefault(button => button.IsInteractable());
+            if (focusSlot != null) focusSlot.Select();
+            yield return audit.Capture("save-invalid", width, () => save.IsModalOpen && save.CurrentMode == VNSaveLoadMode.Load);
+            save.Close();
+            save.OpenSave();
             save.SetCategory(VNSaveLoadCategory.Auto);
             yield return audit.Capture("save-auto", width);
             save.SetCategory(VNSaveLoadCategory.Quick);
@@ -187,22 +287,29 @@ namespace ProjectAllTime.QA
 
             var convenience = Find<VNConvenienceController>();
             var presentation = Find<VNPresentationController>();
-            var originalBackground = presentation.CurrentBackgroundId;
-            Check(presentation.SetBackground("bg_family_kitchen_morning"), "Project-owned bright scene fixture");
+            yield return AdvanceTo(advancer, session, "line:prologue_s001_003");
+            Check(presentation.CurrentBackgroundId == "bg_family_kitchen_morning", "Expected real opening kitchen background");
             yield return audit.Capture("gameplay-bright", width);
             if (convenience.TryHideUi())
             {
                 yield return audit.Capture("gameplay-hidden", width);
                 convenience.ToggleUiVisibility();
             }
-            if (string.IsNullOrEmpty(originalBackground)) presentation.ClearBackground();
-            else presentation.SetBackground(originalBackground);
             Call(flow, "HandleCancel");
             yield return audit.Capture("gameplay-menu", width, () => Field<Button>(flow, "resumeButton").gameObject.activeInHierarchy);
+            var resume = Field<Button>(flow, "resumeButton");
+            var pointer = new PointerEventData(EventSystem.current) { button = PointerEventData.InputButton.Left };
+            ExecuteEvents.Execute(resume.gameObject, pointer, ExecuteEvents.pointerEnterHandler);
+            ExecuteEvents.Execute(resume.gameObject, pointer, ExecuteEvents.pointerDownHandler);
+            yield return audit.Capture("common-pressed", width);
+            ExecuteEvents.Execute(resume.gameObject, pointer, ExecuteEvents.pointerUpHandler);
+            ExecuteEvents.Execute(resume.gameObject, pointer, ExecuteEvents.pointerExitHandler);
             Field<Button>(flow, "titleButton").onClick.Invoke();
             yield return audit.Capture("gameplay-return", width, () => Field<Button>(flow, "cancelButton").gameObject.activeInHierarchy);
             Field<Button>(flow, "cancelButton").onClick.Invoke();
             Field<Button>(flow, "resumeButton").onClick.Invoke();
+            yield return AdvanceTo(advancer, session, "line:prologue_s001_009");
+            yield return audit.Capture("gameplay-narration", width, () => string.IsNullOrEmpty(session.CurrentSpeakerName));
 
             var backlog = Find<VNBacklogModal>();
             session.Backlog.ClearSession();
@@ -240,6 +347,20 @@ namespace ProjectAllTime.QA
             save.Close();
             var quick = new VNSaveSlotKey(VNSaveSlotType.Quick, 0);
             Check(save.Repository.Delete(quick).Succeeded, "Clear synthetic QuickSave between resolutions");
+            Check(save.Repository.Delete(manual).Succeeded && save.Repository.Delete(corrupt).Succeeded &&
+                save.Repository.Delete(longTitle).Succeeded, "Clear synthetic manual saves between resolutions");
+        }
+
+        private static IEnumerator AdvanceTo(VNLineAdvancerInputBridge advancer, VNDialogueSessionState session, string lineId)
+        {
+            var limit = Time.realtimeSinceStartup + 30;
+            while (session.CurrentLineId != lineId)
+            {
+                Check(Time.realtimeSinceStartup < limit, "Production dialogue could not reach " + lineId);
+                if (session.IsLineActive) advancer.TryAdvance(VNAdvanceSource.Manual);
+                yield return new WaitForSecondsRealtime(.08f);
+            }
+            yield return WaitFor(() => session.IsCurrentLineFullyDisplayed, lineId + " rendered fully");
         }
 
         internal static void PrepareDisplay(int width)

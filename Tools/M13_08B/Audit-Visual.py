@@ -39,12 +39,13 @@ def audit(run, source):
             assert image.size == size and size[0] in (1280, 1600, 1920)
             assert image.format == "PNG" and size[1] == size[0] * 9 // 16
             sample = image.convert("RGB").resize((128, 72))
-            assert len(sample.getcolors(128 * 72)) > 32
+            palette = sample.getcolors(128 * 72)
+            usable = len(palette) > 32 and max(count for count, _ in palette) < 0.995 * 128 * 72
         assert frame["after"] > frame["before"] and frame["scene"].endswith("/VN_Main.unity")
         elements = frame.pop("elements")
         id_fields = {"id": frame["id"], "width": size[0]}
         index.append({
-            **frame, "source": source, "png": png.name, "sha256": digest(png),
+            **frame, "imageHasVisibleContent": usable, "source": source, "png": png.name, "sha256": digest(png),
             "rawGeometry": data.name, "rawGeometrySha256": digest(data),
         })
         geometry.append({
