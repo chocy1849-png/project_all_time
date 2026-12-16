@@ -34,6 +34,9 @@ namespace ProjectAllTime.QA
 
         internal static IEnumerator Run(string output)
         {
+            // Expected fixture diagnostics remain in the Player log without overlaying the UI.
+            Debug.developerConsoleEnabled = false;
+            Debug.developerConsoleVisible = false;
             var audit = new Audit(output);
             foreach (var width in new[] { 1280, 1600, 1920 })
             {

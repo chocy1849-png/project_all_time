@@ -49,12 +49,12 @@ def text_sample(image, entry):
 
 def focus_sample(image, entry):
     l, t, r, b = box(entry["bounds"], image.height)
-    if l < 3 or t < 4 or r > image.width - 3 or b > image.height - 4 or r-l < 36 or b-t < 8:
+    if l < 3 or t < 8 or r > image.width - 3 or b > image.height - 4 or r-l < 36 or b-t < 8:
         return None
     start, stop = round(l+(r-l)*.25), round(r-(r-l)*.25)
-    candidates = [dominant(image, (start, y, stop, y + 1)) for y in range(t, t + 4)]
+    candidates = [dominant(image, (start, y, stop, y + 1)) for y in range(t, t + 6)]
     foreground = max(candidates, key=lambda sample: metrics.luminance(sample["rgb"]))
-    adjacent = [dominant(image, roi) for roi in [(start, t-4, stop, t-2), (start,t+5,stop,t+7)]]
+    adjacent = [dominant(image, roi) for roi in [(start, t-8, stop, t-5), (start, t+9, stop, t+12)]]
     background = max(adjacent, key=lambda sample: metrics.luminance(sample["rgb"]))
     return dict(measurement=metrics.measurement("focus indicator", foreground, background, 3), adjacent=adjacent)
 
