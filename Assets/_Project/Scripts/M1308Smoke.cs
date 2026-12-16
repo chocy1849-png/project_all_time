@@ -37,7 +37,7 @@ namespace ProjectAllTime.QA
             try
             {
                 var product = Environment.GetEnvironmentVariable("M1308_PRODUCT");
-                Require((mode == "write" || mode == "read") && Application.companyName == Company &&
+                Require((mode == "write" || mode == "read" || mode == "visual") && Application.companyName == Company &&
                     product != null && product.StartsWith(Prefix, StringComparison.Ordinal) &&
                     Guid.TryParseExact(product.Substring(Prefix.Length), "N", out _) &&
                     Application.productName == product, "Unexpected QA identity or mode");
@@ -80,7 +80,11 @@ namespace ProjectAllTime.QA
         private IEnumerator Run()
         {
             var stack = new System.Collections.Generic.Stack<IEnumerator>();
+            #if !UNITY_EDITOR
+            stack.Push(mode == "visual" ? M1308Visual.Run(output) : Smoke());
+#else
             stack.Push(Smoke());
+#endif
             while (stack.Count > 0)
             {
                 object current;

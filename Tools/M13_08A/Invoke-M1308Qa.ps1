@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory)][ValidateSet('Build','EditorWrite','EditorRead','PlayerWrite','PlayerRead','Discover','EditMode')]
+    [Parameter(Mandatory)][ValidateSet('Build','EditorWrite','EditorRead','PlayerWrite','PlayerRead','Visual','Discover','EditMode')]
     [string]$Action,
     [Parameter(Mandatory)][string]$RunDirectory,
     [string]$UnityExe = 'C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Unity.exe',
@@ -38,6 +38,18 @@ function Get-PackageInventory([string]$Root) {
             }
         }
     }
+}
+
+function Assert-PackageInventory($manifest) {
+        $current = @(Get-PackageInventory $package)
+        if ($current.Count -ne $manifest.files.Count) { throw 'Package file count changed.' }
+        for ($i = 0; $i -lt $current.Count; $i++) {
+            $expected = $manifest.files[$i]
+            $actual = $current[$i]
+            if ($expected.path -cne $actual.path -or $expected.bytes -ne $actual.bytes -or $expected.sha256 -cne $actual.sha256) {
+                throw "Package manifest mismatch at index $i."
+            }
+        }
 }
 
 function Start-CheckedProcess([string]$Executable, [string]$ArgumentLine, [string]$Log, [int]$Timeout, [switch]$Visible) {
@@ -82,7 +94,7 @@ $persistent = Join-Path (Join-Path $localLow $company) $product
 Assert-NoReparsePoint $persistent
 $log = Join-Path $run "$Action.log"
 if (Test-Path -LiteralPath $log) { throw "Existing attempt log. Preserve the attempt and create a new run: $log" }
-$playerAction = $Action -in 'PlayerWrite','PlayerRead'
+$playerAction = $Action -in 'PlayerWrite','PlayerRead','Visual'
 $editorPlay = $Action -in 'EditorWrite','EditorRead'
 $editorQaIdentity = $editorPlay -or $Action -in 'Discover','EditMode'
 if (!$playerAction -and (Test-Path -LiteralPath (Join-Path $project 'Temp/UnityLockfile'))) {
@@ -90,7 +102,7 @@ if (!$playerAction -and (Test-Path -LiteralPath (Join-Path $project 'Temp/UnityL
 }
 $root = if ($editorPlay) { Join-Path $run 'storage' } else { $persistent }
 Assert-NoReparsePoint $root
-if ($Action -in 'PlayerWrite','EditorWrite') {
+if ($Action -in 'PlayerWrite','EditorWrite','Visual') {
     $registryPath = if ($editorPlay) { "HKCU:/Software/Unity/UnityEditor/$company/$product" } else { "HKCU:/Software/$company/$product" }
     $paths = @($root,$persistent,$registryPath)
     foreach ($path in $paths) {
@@ -107,7 +119,7 @@ $values = @{
     M1308_PERSISTENT = $persistent
     M1308_ROOT = $root
     M1308_OUTPUT = $run
-    M1308_MODE = if ($Action -in 'PlayerWrite','EditorWrite') { 'write' } elseif ($Action -in 'PlayerRead','EditorRead') { 'read' } else { $null }
+    M1308_MODE = if ($Action -eq 'Visual') { 'visual' } elseif ($Action -in 'PlayerWrite','EditorWrite','Visual') { 'write' } elseif ($Action -in 'PlayerRead','EditorRead') { 'read' } else { $null }
     PROJECT_ALL_TIME_TEST_ROOT = if ($editorPlay) { $root } else { $null }
 }
 $previous = @{}
@@ -120,21 +132,14 @@ try {
         if ($manifest.company -cne $company -or $manifest.product -cne $product -or $manifest.target -ne 'StandaloneWindows64') {
             throw 'Package manifest identity does not match the QA run.'
         }
-        $current = @(Get-PackageInventory $package)
-        if ($current.Count -ne $manifest.files.Count) { throw 'Package file count changed.' }
-        for ($i = 0; $i -lt $current.Count; $i++) {
-            $expected = $manifest.files[$i]
-            $actual = $current[$i]
-            if ($expected.path -cne $actual.path -or $expected.bytes -ne $actual.bytes -or $expected.sha256 -cne $actual.sha256) {
-                throw "Package manifest mismatch at index $i."
-            }
-        }
+        Assert-PackageInventory $manifest
         $identity = @(Get-Content -LiteralPath (Join-Path $package 'M13_08A_QA_Data/app.info'))
         if ($identity.Count -ne 2 -or $identity[0] -cne $company -or $identity[1] -cne $product) {
             throw 'Packaged app.info identity does not match the QA run.'
         }
-        Write-Output "Verified $($current.Count) packaged files and QA app.info before launch."
-        Start-CheckedProcess (Join-Path $package 'M13_08A_QA.exe') "-logFile `"$log`" -screen-fullscreen 0 -popupwindow -screen-width 1280 -screen-height 720" $log 240 -Visible
+        Write-Output "Verified $($manifest.files.Count) packaged files and QA app.info before launch."
+        Start-CheckedProcess (Join-Path $package 'M13_08A_QA.exe') "-logFile `"$log`" -screen-fullscreen 0 -popupwindow -screen-width 1280 -screen-height 720" $log $(if ($Action -eq 'Visual') { 900 } else { 240 }) -Visible
+        Assert-PackageInventory $manifest
     } else {
         $method = switch ($Action) {
             'Build' { 'Build' }
