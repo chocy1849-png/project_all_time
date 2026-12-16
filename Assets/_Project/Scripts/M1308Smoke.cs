@@ -52,6 +52,9 @@ namespace ProjectAllTime.QA
                 CheckRoot(new VNSettingsRepository().StorageRoot, root, "Settings");
                 CheckRoot(new VNMetaProgressRepository().StorageRoot, root, "MetaProgress");
                 Debug.Log($"[M13-08A] preflight: {Company}/{product}; engine path and all three roots match; mode={mode}; build={Application.buildGUID}");
+#if !UNITY_EDITOR
+                if (mode == "visual") M1308Visual.PrepareDisplay(1280);
+#endif
                 var host = new GameObject("M13-08A smoke").AddComponent<M1308Smoke>();
                 host.mode = mode;
                 host.output = evidence;

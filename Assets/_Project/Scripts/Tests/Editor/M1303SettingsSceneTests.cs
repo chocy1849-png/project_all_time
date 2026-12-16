@@ -47,6 +47,26 @@ public class M1303SettingsSceneTests
         var sliders=panel.GetComponentsInChildren<Slider>(true); Assert.AreEqual(6,sliders.Length);
         foreach(var slider in sliders) {var commit=slider.GetComponent<VNSettingsSliderCommit>(); Assert.NotNull(commit,slider.name); Assert.IsTrue(commit.TryValidateWiring(out var diagnostic),diagnostic); Assert.NotNull(slider.fillRect); Assert.NotNull(slider.handleRect); var visual=slider.transform.Find("M13_Slider_Visual"); Assert.NotNull(visual); Assert.IsTrue(PrefabUtility.IsAnyPrefabInstanceRoot(visual.gameObject));}
     }
+    [Test]
+    public void SharedSettingsSliderTrackHasReadableBoundaryWithoutChangingHitTargets()
+    {
+        foreach (var slider in panel.GetComponentsInChildren<Slider>(true))
+        {
+            var track = slider.transform.Find("M13_Slider_Visual/Track");
+            Assert.That(track, Is.Not.Null, slider.name);
+            var outline = track.GetComponent<Outline>();
+            Assert.That(outline, Is.Not.Null, slider.name);
+            Assert.That(outline.effectDistance.y, Is.GreaterThanOrEqualTo(3f), slider.name);
+            var stroke = outline.effectColor.linear;
+            var surface = new Color32(34, 46, 49, 255);
+            var background = ((Color)surface).linear;
+            float Luminance(Color c) => .2126f * c.r + .7152f * c.g + .0722f * c.b;
+            Assert.That((Luminance(stroke) + .05f) / (Luminance(background) + .05f),
+                Is.GreaterThanOrEqualTo(3f), slider.name);
+            Assert.That(track.GetComponent<Image>().raycastTarget, Is.False, slider.name);
+        }
+    }
+
     [Test] public void AllControls_KeepReferencesAndNoMissingScripts()
     {
         Assert.AreEqual(6,panel.GetComponentsInChildren<VNRebindItem>(true).Length);

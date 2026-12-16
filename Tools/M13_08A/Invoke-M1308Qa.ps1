@@ -4,6 +4,7 @@ param(
     [string]$Action,
     [Parameter(Mandatory)][string]$RunDirectory,
     [string]$UnityExe = 'C:/Program Files/Unity/Hub/Editor/6000.3.21f1/Editor/Unity.exe',
+    [ValidatePattern('^[\w.,|\-]+$')][string]$TestFilter,
     [string]$Project = (Join-Path $PSScriptRoot '../..')
 )
 
@@ -166,7 +167,8 @@ try {
             }
             $arguments = if ($Action -eq 'EditMode') {
                 $xml = Join-Path $run 'editmode.xml'
-                "-runTests -testPlatform EditMode -testResults `"$xml`""
+                $filter = if ($TestFilter) { "-testFilter `"$TestFilter`"" }
+                "-runTests -testPlatform EditMode -testResults `"$xml`" $filter"
             } else {
                 "$quit -executeMethod ProjectAllTime.QA.M1308Editor.$method"
             }

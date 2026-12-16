@@ -7,6 +7,7 @@ using System.Reflection;
 using TMPro;
 using ProjectAllTime.VN.Dialogue;
 using ProjectAllTime.VN.Records.UI;
+using ProjectAllTime.VN.Records.Gallery.UI;
 using ProjectAllTime.VN.SaveLoad;
 using ProjectAllTime.VN.Settings;
 using ProjectAllTime.VN.Title;
@@ -27,7 +28,11 @@ namespace ProjectAllTime.QA
             var audit = new Audit(output);
             foreach (var width in new[] { 1280, 1600, 1920 })
             {
-                if (width != 1280) yield return SceneManager.LoadSceneAsync(ScenePath);
+                if (width != 1280)
+                {
+                    PrepareDisplay(width);
+                    yield return SceneManager.LoadSceneAsync(ScenePath);
+                }
                 yield return CaptureRoutes(audit, width);
             }
         }
@@ -61,6 +66,13 @@ namespace ProjectAllTime.QA
                 settings.ShowCategory(category);
                 var key = "settings-" + category.ToString().ToLowerInvariant();
                 yield return audit.Capture(key, width, () => settingsModal.IsOpen && settings.SelectedCategory == category);
+                if (category == VNSettingsCategory.Controls)
+                {
+                    var guide = Find<VNControlsGuide>();
+                    guide.ShowGuide();
+                    yield return audit.Capture("settings-guide", width);
+                    guide.ShowBindings();
+                }
                 var control = settings.GetComponentsInChildren<Slider>().FirstOrDefault(s => s.IsInteractable());
                 if (control != null && (category == VNSettingsCategory.Text || category == VNSettingsCategory.Audio))
                 {
@@ -106,12 +118,21 @@ namespace ProjectAllTime.QA
                 yield return audit.Capture("records-" + tab.ToString().ToLowerInvariant(), width,
                     () => records.IsOpen && records.ActiveTab == tab);
             }
+            Check(records.TrySelectTab(VNRecordsTab.Gallery), "Return to Gallery filter bar");
+            var gallery = Find<VNCGGalleryView>();
+            Field<Button>(gallery, "lockedFilterButton").onClick.Invoke();
+            yield return audit.Capture("records-gallery-locked", width);
+            Field<Button>(gallery, "allFilterButton").onClick.Invoke();
             Check(modals.CloseActiveModal(), "Close Records");
 
             newGame.onClick.Invoke();
             yield return WaitFor(() => session.IsLineActive && session.CurrentLineId == "line:prologue_s001_001", "opening production dialogue");
+            yield return WaitFor(() => session.IsCurrentLineFullyDisplayed, "opening dialogue finished rendering");
             yield return audit.Capture("gameplay", width);
             yield return WaitFor(() => save.QuickSave().Succeeded, "isolated QuickSave");
+            var advancer = Find<VNLineAdvancerInputBridge>();
+            advancer.TryAdvance(VNAdvanceSource.Manual);
+            yield return WaitFor(() => session.Backlog.Count > 0, "first consumed line in Backlog");
             Check(modals.TryOpenBacklog(), "Open Backlog from the production dialogue");
             yield return audit.Capture("backlog-short", width, () => Find<VNBacklogModal>().IsOpen);
             Check(modals.CloseActiveModal(), "Close Backlog");
@@ -159,6 +180,7 @@ namespace ProjectAllTime.QA
             yield return audit.Capture("backlog-reopen", width);
             Check(modals.CloseActiveModal(), "Close Backlog fixture");
 
+            PrepareDisplay(width);
             yield return SceneManager.LoadSceneAsync(ScenePath);
             flow = Find<VNTitleFlowController>();
             save = Find<VNSaveLoadController>();
@@ -173,11 +195,27 @@ namespace ProjectAllTime.QA
             Check(save.Repository.Delete(quick).Succeeded, "Clear synthetic QuickSave between resolutions");
         }
 
+        internal static void PrepareDisplay(int width)
+        {
+            var service = new VNSettingsService(new VNSettingsRepository());
+            var change = service.Load();
+            change.displayMode = VNSettingsDefaults.WindowedDisplayMode;
+            change.windowedWidth = width;
+            change.windowedHeight = width * 9 / 16;
+            Check(service.TrySave(change, out var diagnostic), "Isolated display fixture: " + diagnostic);
+        }
+
         private static IEnumerator SetResolution(int width)
         {
-            Screen.SetResolution(width, width * 9 / 16, FullScreenMode.Windowed);
-            yield return null;
-            yield return WaitFor(() => Screen.width == width && Screen.height == width * 9 / 16, "render dimensions");
+            var height = width * 9 / 16;
+            for (var attempt = 0; attempt < 4; attempt++)
+            {
+                if (Screen.width == width && Screen.height == height) yield break;
+                Screen.SetResolution(width, height, FullScreenMode.Windowed);
+                yield return new WaitForSecondsRealtime(.75f);
+            }
+            Check(Screen.width == width && Screen.height == height,
+                $"Requested {width}x{height}, actual {Screen.width}x{Screen.height} ({Screen.fullScreenMode})");
         }
 
         private static object Call(object owner, string name) =>
