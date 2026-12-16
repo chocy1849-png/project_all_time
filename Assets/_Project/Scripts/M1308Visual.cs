@@ -384,11 +384,13 @@ namespace ProjectAllTime.QA
                 yield return SceneManager.LoadSceneAsync(ScenePath);
                 var flow = Find<VNTitleFlowController>();
                 var button = Field<Button>(flow, "settingsButton");
-                yield return WaitFor(() => button.interactable, "read-only Settings ready");
+                var bootstrap = Find<VNSettingsRuntimeBootstrap>();
+                yield return WaitFor(() => bootstrap.IsInitialized && bootstrap.SettingsService != null &&
+                    button.interactable, "read-only Settings ready");
                 yield return SetResolution(width);
                 button.onClick.Invoke();
                 Find<VNSettingsPanel>().ShowCategory(VNSettingsCategory.Controls);
-                var settings = Find<VNSettingsRuntimeBootstrap>().SettingsService;
+                var settings = bootstrap.SettingsService;
                 yield return audit.Capture("settings-readonly", width, () => !settings.CanWrite && Find<VNSettingsModal>().IsOpen);
             }
             finally { File.WriteAllBytes(settingsPath, original); }

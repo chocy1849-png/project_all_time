@@ -103,6 +103,11 @@ namespace ProjectAllTime.QA
                 catch (Exception ex)
                 {
                     Debug.LogException(ex);
+                    while (stack.Count != 0)
+                    {
+                        try { (stack.Pop() as IDisposable)?.Dispose(); }
+                        catch (Exception cleanupError) { Debug.LogException(cleanupError); }
+                    }
                     Application.runInBackground = oldBackground;
                     Finish(3);
                     yield break;

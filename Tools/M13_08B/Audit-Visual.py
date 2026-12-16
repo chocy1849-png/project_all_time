@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from collections import Counter
+import re
 from pathlib import Path
 
 from PIL import Image
@@ -27,6 +28,11 @@ def intersects(first, second):
         first[axis] < second[axis] + second[length] and second[axis] < first[axis] + first[length]
         for axis, length in (("x", "width"), ("y", "height"))
     )
+
+
+def visible_source(text):
+    """TMP formatting tags do not emit literal glyphs."""
+    return re.sub(r"</?(?:color|b|i|size|font|material)(?:=[^>]*)?>", "", text, flags=re.IGNORECASE)
 
 
 def audit(run, source):
@@ -62,9 +68,19 @@ def audit(run, source):
         glyphs.append({
             **id_fields, "visibleLabelCount": len(labels),
             "observedFontSets": dict(Counter(e["fonts"] for e in labels)),
+            "observedMaterialTextureSets": dict(Counter(e.get("materials", "") for e in labels)),
+            "resolvedUnicodeMismatches": [
+                {k: e.get(k) for k in ("path", "source", "resolved", "fonts", "unicode", "materials")}
+                for e in labels
+                if e.get("unicode") and any(
+                    actual not in (0, ord(character))
+                    for character, actual in zip(e["resolved"], e["unicode"])
+                    if not character.isspace()
+                )
+            ],
             "candidateSubstitutions": [
                 {k: e[k] for k in ("path", "source", "resolved", "fonts")}
-                for e in labels if e["source"] != e["resolved"]
+                for e in labels if visible_source(e["source"]) != e["resolved"]
             ],
             "visibleMeshContainmentCandidates": [
                 {k: e[k] for k in ("path", "source", "glyphBounds", "bounds", "mask")}
