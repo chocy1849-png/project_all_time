@@ -9,6 +9,7 @@ using ProjectAllTime.VN.Dialogue;
 using ProjectAllTime.VN.Records.UI;
 using ProjectAllTime.VN.Records.Gallery.UI;
 using ProjectAllTime.VN.Records.Archive.UI;
+using ProjectAllTime.VN.Records.Achievements.UI;
 using ProjectAllTime.VN.Records.Timeline;
 using ProjectAllTime.VN.Records.Timeline.UI;
 using ProjectAllTime.VN.Records;
@@ -64,6 +65,19 @@ namespace ProjectAllTime.QA
 
             yield return SetResolution(width);
             yield return audit.Capture("title", width, () => !continueGame.interactable);
+            var dependency = flow.GetType().GetField("gate", BindingFlags.Instance | BindingFlags.NonPublic);
+            var gate = dependency.GetValue(flow);
+            try
+            {
+                dependency.SetValue(flow, null);
+                Call(flow, "RefreshTitle");
+                yield return audit.Capture("title-unavailable-critical-service", width, () => !newGame.interactable);
+            }
+            finally
+            {
+                dependency.SetValue(flow, gate);
+                Call(flow, "RefreshTitle");
+            }
             var settingsButton = Field<Button>(flow, "settingsButton");
             ExecuteEvents.Execute(settingsButton.gameObject, new PointerEventData(EventSystem.current), ExecuteEvents.pointerEnterHandler);
             yield return audit.Capture("title-hover", width);
@@ -250,6 +264,13 @@ namespace ProjectAllTime.QA
             yield return audit.Capture("records-archive-switch", width);
             Check(records.TrySelectTab(VNRecordsTab.Achievements), "Switch to Achievements");
             yield return audit.Capture("records-achievements-earned", width);
+            var achievements = Find<VNAchievementsView>();
+            var hidden = achievements.GetComponentsInChildren<VNAchievementItem>()
+                .FirstOrDefault(item => Field<GameObject>(item, "secretLockedIndicator") is { activeSelf: true });
+            var hiddenButton = Field<Button>(hidden, "button");
+            hiddenButton.Select();
+            hiddenButton.onClick.Invoke();
+            yield return audit.Capture("records-achievements-hidden-focus", width);
             Check(modals.CloseActiveModal(), "Close Records");
             Check(new VNMetaProgressRepository().Write(originalProgress).Succeeded, "Restore only the QA Records fixture");
             progress.Load();
@@ -258,6 +279,10 @@ namespace ProjectAllTime.QA
             yield return WaitFor(() => session.IsLineActive && session.CurrentLineId == "line:prologue_s001_001", "opening production dialogue");
             yield return WaitFor(() => session.IsCurrentLineFullyDisplayed, "opening dialogue finished rendering");
             yield return audit.Capture("gameplay", width);
+            Call(flow, "HandleCancel");
+            yield return audit.Capture("gameplay-menu-dark", width,
+                () => Field<Button>(flow, "resumeButton").gameObject.activeInHierarchy);
+            Field<Button>(flow, "resumeButton").onClick.Invoke();
             yield return WaitFor(() => save.QuickSave().Succeeded, "isolated QuickSave");
             var advancer = Find<VNLineAdvancerInputBridge>();
             advancer.TryAdvance(VNAdvanceSource.Manual);
@@ -283,8 +308,13 @@ namespace ProjectAllTime.QA
             var fixture = save.Repository.Read(manual).SaveData;
             fixture.slotIndex = 2;
             fixture.sceneTitle = "QA — 아주 긴 장면 제목 · M5 Technical Checkpoint A/B · 2026-12-16 · 우리가 만났던 모든 시대";
+            fixture.chapterId = "m5_technical";
             fixture.thumbnailFileName = "";
             Check(save.Repository.Write(longTitle, fixture).Succeeded, "Synthetic slot content");
+            var corpus = new VNSaveSlotKey(VNSaveSlotType.Manual, 4);
+            fixture.slotIndex = 4;
+            fixture.sceneTitle = "QA ? Empty slot ? ??? ??? ?? ??";
+            Check(save.Repository.Write(corpus, fixture).Succeeded, "Synthetic mixed-script corpus");
             save.Close();
             save.OpenLoad();
             save.RefreshSlots();
@@ -354,6 +384,11 @@ namespace ProjectAllTime.QA
             yield return audit.Capture("backlog-middle", width);
             Field<Button>(backlog, "latestButton").onClick.Invoke();
             yield return audit.Capture("backlog-last", width);
+            var rail = Field<VNBacklogRail>(backlog, "rail");
+            rail.Select();
+            ExecuteEvents.Execute(rail.gameObject, pointer, ExecuteEvents.pointerEnterHandler);
+            yield return audit.Capture("backlog-scrollbar-hover", width);
+            ExecuteEvents.Execute(rail.gameObject, pointer, ExecuteEvents.pointerExitHandler);
             Check(modals.CloseActiveModal() && modals.TryOpenBacklog(), "Reopen Backlog");
             yield return audit.Capture("backlog-reopen", width);
             Check(modals.CloseActiveModal(), "Close Backlog fixture");
@@ -372,7 +407,8 @@ namespace ProjectAllTime.QA
             var quick = new VNSaveSlotKey(VNSaveSlotType.Quick, 0);
             Check(save.Repository.Delete(quick).Succeeded, "Clear synthetic QuickSave between resolutions");
             Check(save.Repository.Delete(manual).Succeeded && save.Repository.Delete(corrupt).Succeeded &&
-                save.Repository.Delete(longTitle).Succeeded && save.Repository.Delete(unsupported).Succeeded,
+                save.Repository.Delete(longTitle).Succeeded && save.Repository.Delete(unsupported).Succeeded &&
+                save.Repository.Delete(corpus).Succeeded,
                 "Clear synthetic manual saves between resolutions");
             yield return CaptureReadOnly(audit, width);
         }

@@ -37,6 +37,11 @@ namespace ProjectAllTime.Tests.Editor
                     Assert.That(outline.raycastTarget, Is.False, button.name);
                     Assert.That(outline.rectTransform.anchorMin.x, Is.GreaterThan(0), button.name);
                     Assert.That(outline.rectTransform.anchorMax.x, Is.LessThan(1), button.name);
+                    var pressed = button.colors.pressedColor.linear;
+                    var focus = ((Color)new Color32(229, 202, 162, 255)).linear;
+                    float Luminance(Color c) => .2126f * c.r + .7152f * c.g + .0722f * c.b;
+                    Assert.That((Luminance(focus) + .05f) / (Luminance(pressed) + .05f),
+                        Is.GreaterThanOrEqualTo(3f), button.name);
                 }
                 var records = (RectTransform)buttons[3].transform;
                 var settings = (RectTransform)buttons[4].transform;

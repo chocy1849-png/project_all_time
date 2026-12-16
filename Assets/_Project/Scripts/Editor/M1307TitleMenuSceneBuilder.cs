@@ -181,7 +181,7 @@ internal static class M1307TitleMenuSceneBuilder
         colors.normalColor = background;
         colors.highlightedColor = Color.Lerp(background, new Color32(83, 127, 120, 255), .35f);
         colors.selectedColor = Color.Lerp(background, new Color32(83, 127, 120, 255), .22f);
-        colors.pressedColor = Color.Lerp(background, Color.black, .25f);
+        colors.pressedColor = new Color32(49, 77, 75, 255);
         colors.disabledColor = new Color32(35, 42, 44, 255);
         button.colors = colors;
     }

@@ -21,6 +21,28 @@ def scan(root):
         frame = json.loads(path.read_text(encoding="utf8"))
         if not re.match(r"^(load|save|records|backlog|settings)", frame["id"]):
             continue
+        elements = frame["elements"]
+        if frame["id"] in ("backlog-short", "backlog-first", "backlog-middle", "backlog-last", "backlog-reopen"):
+            caption = next(e["glyphBounds"] for e in elements if e["path"].endswith("ColumnHeading/CountCaption"))
+            count = next(e["glyphBounds"] for e in elements if e["path"].endswith("ColumnHeading/Count"))
+            gap = count["x"] - caption["x"] - caption["width"]
+            yield dict(capture=path.stem, check="Backlog displayed count and caption gap",
+                       clearance=gap, passed=gap > 0)
+            rail = next((e["bounds"] for e in elements if e["path"].endswith("ScrollView/Rail")), None)
+            viewport = next(e["bounds"] for e in elements if e["path"].endswith("ScrollView/Viewport"))
+            thumb = next((e["bounds"] for e in elements if e["path"].endswith("ScrollView/Rail/Thumb")), None)
+            if thumb is not None and rail is not None:
+                lane = rail["x"] - viewport["x"] - viewport["width"]
+                clearance = insets(rail, thumb)
+                yield dict(capture=path.stem, check="Backlog reserved scrollbar lane",
+                           viewportToHitLane=lane, thumbLTRB=clearance, passed=lane>0 and min(clearance)>=-1)
+        if frame["id"] in ("settings-audio", "settings-audio-mid", "settings-audio-min", "settings-audio-max"):
+            rails = [e["bounds"] for e in elements if e["path"].endswith("M13_Slider_Visual/Track")]
+            left = [e["x"] for e in rails]
+            right = [e["x"] + e["width"] for e in rails]
+            offset = max(max(left)-min(left), max(right)-min(right)) * 1920/frame["width"]
+            yield dict(capture=path.stem, check="Audio peer track edge alignment in 1920 reference pixels",
+                       drift=offset, passed=len(rails)==4 and offset<=2)
         for item in frame["elements"]:
             name = item["path"].rsplit("/",1)[-1]
             if name == "PageIndicatorText":

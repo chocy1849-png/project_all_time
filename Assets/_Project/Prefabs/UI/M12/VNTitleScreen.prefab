@@ -100,7 +100,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -409,7 +409,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -941,7 +941,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -1336,7 +1336,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -1877,7 +1877,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -2135,7 +2135,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -2256,7 +2256,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -2617,7 +2617,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -2875,7 +2875,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -3690,7 +3690,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1
@@ -4037,7 +4037,7 @@ MonoBehaviour:
   m_Colors:
     m_NormalColor: {r: 0.14509805, g: 0.16862746, b: 0.19607843, a: 0.92156863}
     m_HighlightedColor: {r: 0.25490198, g: 0.35686275, b: 0.36078432, a: 1}
-    m_PressedColor: {r: 0.40392157, g: 0.54509807, b: 0.5294118, a: 1}
+    m_PressedColor: {r: 0.19215687, g: 0.3019608, b: 0.29411766, a: 1}
     m_SelectedColor: {r: 0.25490198, g: 0.40392157, b: 0.39215687, a: 1}
     m_DisabledColor: {r: 0.105882354, g: 0.1254902, b: 0.14509805, a: 0.627451}
     m_ColorMultiplier: 1

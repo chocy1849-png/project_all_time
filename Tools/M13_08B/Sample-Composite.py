@@ -72,7 +72,7 @@ def scan(run):
             ending = path.rsplit("/", 1)[-1]
             if entry["source"] and re.search(r"Title|Subtitle|Description|Metadata|PageIndicatorText|Value|Speaker|Wordmark|StateText", ending):
                 sample = text_sample(image, entry)
-            elif ending == "M13_Focus":
+            elif ending in ("M13_Focus", "M1307_Focus", "M13_SwitchFocus"):
                 sample = focus_sample(image, entry)
             else:
                 continue
