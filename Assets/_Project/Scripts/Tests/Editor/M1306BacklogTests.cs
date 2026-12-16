@@ -187,6 +187,26 @@ namespace ProjectAllTime.Tests.Editor
             }
         }
 
+        [TestCase(400)]
+        [TestCase(int.MaxValue)]
+        public void SessionCount_RemainsWithinItsBoxAndClearOfCaption(int total)
+        {
+            var count = Field<TMP_Text>("countText");
+            var caption = Field<TMP_Text>("countCaption");
+            var update = typeof(VNBacklogModal).GetMethod("UpdateCountDisplay", BindingFlags.Instance | BindingFlags.NonPublic);
+            update.Invoke(modal, new object[] { total });
+            count.ForceMeshUpdate(true, true);
+            caption.ForceMeshUpdate(true, true);
+            var countLeft = count.rectTransform.anchoredPosition.x +
+                count.textInfo.characterInfo.Take(count.textInfo.characterCount).Where(glyph => glyph.isVisible)
+                    .Min(glyph => glyph.bottomLeft.x);
+            var captionRight = caption.rectTransform.anchoredPosition.x +
+                caption.textInfo.characterInfo.Take(caption.textInfo.characterCount).Where(glyph => glyph.isVisible)
+                    .Max(glyph => glyph.topRight.x);
+            Assert.That(countLeft - captionRight, Is.GreaterThan(4f));
+            Assert.That(count.preferredWidth, Is.LessThan(count.rectTransform.rect.width));
+        }
+
         [Test]
         public void TryOpen_WhenLargeHistoryGrows_ShouldReuseWindowAndMoveTheLatestMarker()
         {

@@ -10483,7 +10483,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 1490.4, y: -0}
+  m_AnchoredPosition: {x: 1392, y: -0}
   m_SizeDelta: {x: 88.8, y: 75.600006}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &284820980
@@ -10540,7 +10540,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 4096
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -14208,6 +14208,7 @@ MonoBehaviour:
   emptyStateText: {fileID: 0}
   sessionState: {fileID: 1444090794}
   countText: {fileID: 453342395}
+  countCaption: {fileID: 284820980}
   positionText: {fileID: 2108168397}
   firstButton: {fileID: 698806683}
   latestButton: {fileID: 1011414488}
@@ -17537,8 +17538,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 1561.2001, y: -0}
-  m_SizeDelta: {x: 42, y: 75.600006}
+  m_AnchoredPosition: {x: 1423.2001, y: -0}
+  m_SizeDelta: {x: 180, y: 75.600006}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &453342395
 MonoBehaviour:

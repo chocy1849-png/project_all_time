@@ -67,10 +67,12 @@ public static class M1306BacklogSceneBuilder
         Fill(heading, "SquareLowerCorners", 0, 9, 1376, 54, ColorOf(0x263337)).transform.SetAsFirstSibling();
         Box(Label(heading, "Speaker", "화자", 15, Pale, "SemiBold").transform, 32, 0, 174, 63);
         Box(Label(heading, "Body", "대화 내용", 15, Pale, "SemiBold").transform, 230, 0, 200, 63);
-        Box(Label(heading, "CountCaption", "현재 세션", 14, Muted).transform, 1242, 0, 74, 63);
+        var countCaption = Label(heading, "CountCaption", "현재 세션", 14, Muted);
+        countCaption.alignment = TextAlignmentOptions.MidlineRight;
+        Box(countCaption.transform, 1160, 0, 74, 63);
         var count = Label(heading, "Count", "", 16, Ivory, "SemiBold");
         count.alignment = TextAlignmentOptions.MidlineRight;
-        Box(count.transform, 1301, 0, 35, 63);
+        Box(count.transform, 1186, 0, 150, 63);
         count.textWrappingMode = TextWrappingModes.NoWrap;
         Fill(heading, "Separator", 0, 62, 1376, 1, Rule);
 
@@ -144,6 +146,7 @@ public static class M1306BacklogSceneBuilder
         Set(fields, "rail", rail);
         Set(fields, "emptyState", empty.gameObject);
         Set(fields, "countText", count);
+        Set(fields, "countCaption", countCaption);
         Set(fields, "positionText", position);
         Set(fields, "firstButton", first);
         Set(fields, "latestButton", latest);

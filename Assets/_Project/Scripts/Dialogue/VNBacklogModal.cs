@@ -20,6 +20,7 @@ namespace ProjectAllTime.VN.Dialogue
         [SerializeField] private VNDialogueSessionState sessionState;
 
         [SerializeField] private TMP_Text countText;
+        [SerializeField] private TMP_Text countCaption;
         [SerializeField] private TMP_Text positionText;
         [SerializeField] private Button firstButton;
         [SerializeField] private Button latestButton;
@@ -148,7 +149,18 @@ namespace ProjectAllTime.VN.Dialogue
 
         private void UpdateCountDisplay(int count)
         {
-            if (countText != null) countText.text = $"{count}개";
+            if (countText == null) return;
+            countText.text = $"{count}개";
+            if (countCaption == null) return;
+
+            // Both header labels share a top-left anchor. Keep the caption beside the displayed number.
+            const float gap = 12f;
+            var countRect = countText.rectTransform;
+            var captionRect = countCaption.rectTransform;
+            var position = captionRect.anchoredPosition;
+            position.x = countRect.anchoredPosition.x + countRect.rect.xMax -
+                Mathf.Ceil(countText.GetPreferredValues(countText.text).x) - gap - captionRect.rect.xMax;
+            captionRect.anchoredPosition = position;
             if (emptyState != null) emptyState.SetActive(count == 0);
             if (emptyStateText != null)
             {
