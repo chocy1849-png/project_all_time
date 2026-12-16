@@ -8,6 +8,9 @@ using TMPro;
 using ProjectAllTime.VN.Dialogue;
 using ProjectAllTime.VN.Records.UI;
 using ProjectAllTime.VN.Records.Gallery.UI;
+using ProjectAllTime.VN.Records.Archive.UI;
+using ProjectAllTime.VN.MetaProgress;
+using ProjectAllTime.VN.Presentation;
 using ProjectAllTime.VN.SaveLoad;
 using ProjectAllTime.VN.Settings;
 using ProjectAllTime.VN.Title;
@@ -72,6 +75,13 @@ namespace ProjectAllTime.QA
                     guide.ShowGuide();
                     yield return audit.Capture("settings-guide", width);
                     guide.ShowBindings();
+                    var binding = settings.GetComponentsInChildren<VNRebindItem>().FirstOrDefault();
+                    if (binding != null)
+                    {
+                        Field<Button>(binding, "rebindButton").onClick.Invoke();
+                        yield return audit.Capture("settings-listening", width);
+                        settings.PrepareForClose();
+                    }
                 }
                 var control = settings.GetComponentsInChildren<Slider>().FirstOrDefault(s => s.IsInteractable());
                 if (control != null && (category == VNSettingsCategory.Text || category == VNSettingsCategory.Audio))
@@ -123,7 +133,38 @@ namespace ProjectAllTime.QA
             Field<Button>(gallery, "lockedFilterButton").onClick.Invoke();
             yield return audit.Capture("records-gallery-locked", width);
             Field<Button>(gallery, "allFilterButton").onClick.Invoke();
+            var progress = Find<VNMetaProgressRuntimeBootstrap>().MetaProgressService;
+            var originalProgress = progress.Current;
+            Check(progress.TryUnlockCG("cg_worn_child_shoe"), "Fixture CG unlock");
+            Check(progress.TryUnlockArchiveEntry("session_conditions") && progress.TryUnlockArchiveEntry("companions"),
+                "Fixture Archive unlock");
+            Check(progress.TryUnlockChapter("prologue_part_01"), "Fixture chapter unlock");
+
+            gallery.Refresh();
+            Field<Button>(gallery, "unlockedFilterButton").onClick.Invoke();
+            yield return audit.Capture("records-gallery-unlocked", width);
+            var openCard = gallery.GetComponentsInChildren<VNCGGalleryItem>()
+                .Select(item => Field<Button>(item, "button")).FirstOrDefault(button => button.IsInteractable());
+            if (openCard != null)
+            {
+                openCard.Select();
+                openCard.onClick.Invoke();
+                var viewer = Find<VNCGGalleryViewer>();
+                yield return audit.Capture("records-gallery-viewer", width, () => viewer.IsOpen);
+                Check(records.TryDismissNested(), "Dismiss Gallery viewer");
+            }
+
+            Check(records.TrySelectTab(VNRecordsTab.Archive), "Switch to Archive");
+            var archive = Find<VNArchiveView>();
+            Check(archive.TrySelectCategory("care") && archive.TrySelectEntry("session_conditions"), "Select fixture Archive document");
+            yield return audit.Capture("records-archive-detail", width);
+            Check(archive.TrySelectEntry("companions"), "Switch Archive document");
+            yield return audit.Capture("records-archive-switch", width);
+            Check(records.TrySelectTab(VNRecordsTab.Achievements), "Switch to Achievements");
+            yield return audit.Capture("records-achievements-earned", width);
             Check(modals.CloseActiveModal(), "Close Records");
+            Check(new VNMetaProgressRepository().Write(originalProgress).Succeeded, "Restore only the QA Records fixture");
+            progress.Load();
 
             newGame.onClick.Invoke();
             yield return WaitFor(() => session.IsLineActive && session.CurrentLineId == "line:prologue_s001_001", "opening production dialogue");
@@ -145,11 +186,17 @@ namespace ProjectAllTime.QA
             save.Close();
 
             var convenience = Find<VNConvenienceController>();
+            var presentation = Find<VNPresentationController>();
+            var originalBackground = presentation.CurrentBackgroundId;
+            Check(presentation.SetBackground("bg_family_kitchen_morning"), "Project-owned bright scene fixture");
+            yield return audit.Capture("gameplay-bright", width);
             if (convenience.TryHideUi())
             {
                 yield return audit.Capture("gameplay-hidden", width);
                 convenience.ToggleUiVisibility();
             }
+            if (string.IsNullOrEmpty(originalBackground)) presentation.ClearBackground();
+            else presentation.SetBackground(originalBackground);
             Call(flow, "HandleCancel");
             yield return audit.Capture("gameplay-menu", width, () => Field<Button>(flow, "resumeButton").gameObject.activeInHierarchy);
             Field<Button>(flow, "titleButton").onClick.Invoke();
@@ -243,7 +290,9 @@ namespace ProjectAllTime.QA
         [Serializable]
         private sealed class Element
         {
-            public string path, type, source, resolved, fonts;
+            public string path, type, source, resolved, fonts, materials;
+            public uint[] unicode;
+            public int lines;
             public Rect bounds, mask, glyphBounds;
             public Vector2 preferred;
             public float scale;
@@ -322,6 +371,10 @@ namespace ProjectAllTime.QA
                     var characters = text.textInfo.characterInfo.Take(text.textInfo.characterCount).ToArray();
                     element.resolved = new string(characters.Select(c => c.character).ToArray());
                     element.fonts = string.Join("|", characters.Select(c => c.fontAsset == null ? "" : c.fontAsset.name).Distinct());
+                    element.lines = text.textInfo.lineCount;
+                    element.unicode = characters.Select(c => c.textElement == null ? 0u : c.textElement.unicode).ToArray();
+                    element.materials = string.Join("|", characters.Select(c => c.material == null || c.material.mainTexture == null
+                        ? "" : c.material.name + "/" + c.material.mainTexture.name).Distinct());
                     element.preferred = new Vector2(text.preferredWidth, text.preferredHeight);
                     var vertices = characters.Where(c => c.isVisible)
                         .SelectMany(c => new[] { c.bottomLeft, c.topRight })

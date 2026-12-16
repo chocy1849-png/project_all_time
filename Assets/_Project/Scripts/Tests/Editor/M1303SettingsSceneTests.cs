@@ -54,10 +54,13 @@ public class M1303SettingsSceneTests
         {
             var track = slider.transform.Find("M13_Slider_Visual/Track");
             Assert.That(track, Is.Not.Null, slider.name);
-            var outline = track.GetComponent<Outline>();
-            Assert.That(outline, Is.Not.Null, slider.name);
-            Assert.That(outline.effectDistance.y, Is.GreaterThanOrEqualTo(3f), slider.name);
-            var stroke = outline.effectColor.linear;
+            var boundary = track.parent.Find("TrackBoundary").GetComponent<Image>();
+            Assert.That(boundary, Is.Not.Null, slider.name);
+            Assert.That(boundary.rectTransform.sizeDelta.y - ((RectTransform)track).sizeDelta.y,
+                Is.GreaterThanOrEqualTo(6f), slider.name);
+            Assert.That(boundary.transform.GetSiblingIndex(), Is.LessThan(track.GetSiblingIndex()), slider.name);
+            Assert.That(boundary.raycastTarget, Is.False, slider.name);
+            var stroke = boundary.color.linear;
             var surface = new Color32(34, 46, 49, 255);
             var background = ((Color)surface).linear;
             float Luminance(Color c) => .2126f * c.r + .7152f * c.g + .0722f * c.b;
